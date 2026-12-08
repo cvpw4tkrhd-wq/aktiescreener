@@ -260,7 +260,57 @@ def macro_context():
     return stab, breadth
 
 
-def score_funds(funds, stab, breadth, categories=None):
+RISK_FILE = ROOT / "data" / "risk_factors.yml"
+# Hur stor andel av kategorin som ligger i vilka sektorer/länder (summa ≈ 1). eu_share = andel
+# bolag i EU/EES/Schweiz, som är de enda som berörs av faktorer med `markets` (t.ex. USA-tullar).
+_EXPO = {
+    "Sverige": {"c": {"SE": 1}, "eu": 1}, "Sverige index": {"c": {"SE": 1}, "eu": 1},
+    "Sverige småbolag": {"c": {"SE": 1}, "eu": 1}, "Norden": {"c": {"SE": .5}, "eu": 1},
+    "Europa": {"c": {"DE": .2, "FR": .17, "GB": .22, "NL": .06, "SE": .06, "IT": .05, "ES": .05, "BE": .01}, "eu": .8},
+    "Europa sektor": {"c": {"DE": .2, "FR": .17, "GB": .22, "NL": .06, "SE": .06, "IT": .05, "ES": .05, "BE": .01}, "eu": .8},
+    "USA": {"c": {"US": 1}, "eu": 0}, "USA sektor": {"c": {"US": 1}, "eu": 0},
+    "Global": {"c": {"US": .62, "DE": .02, "FR": .03, "GB": .04, "NL": .01, "SE": .01, "IT": .01, "ES": .01}, "eu": .2},
+    "Global index": {"c": {"US": .62, "DE": .02, "FR": .03, "GB": .04, "NL": .01, "SE": .01, "IT": .01, "ES": .01}, "eu": .2},
+    "Tillväxtmarknader": {"eu": 0},
+    "Tema: teknik": {"s": {"Semiconductors": .35, "Technology": .65}, "c": {"US": .8}, "eu": .1},
+    "Tema: hälsovård": {"s": {"Healthcare": 1}, "c": {"US": .6}, "eu": .3},
+    "Tema: bioteknik": {"s": {"Healthcare": 1}, "c": {"US": .9}, "eu": .05},
+    "Tema: försvar": {"s": {"Industrials": 1}, "c": {"US": .4, "DE": .1, "GB": .1}, "eu": .4},
+    "Fastigheter": {"s": {"RealEstate": 1}, "c": {"DE": .3, "GB": .2, "SE": .2, "FR": .1}, "eu": .9},
+    "Råvaror/ädelmetaller": {"s": {"Materials": 1}, "eu": 0},
+    "Dagligvaror": {"s": {"Consumer": 1}, "c": {"US": .6}, "eu": .3},
+}
+
+
+def load_geo(cfg=None):
+    try:
+        return (yaml.safe_load(RISK_FILE.read_text(encoding="utf-8")) or {}).get("factors") or []
+    except Exception as e:
+        print(f"  risk_factors: {type(e).__name__}: {e}", file=sys.stderr)
+        return []
+
+
+def _geo_weight(category, asset_class, factors):
+    """Summerad världsvikt för kategorin (samma skala som aktier, tak ±10) + kort förklaring."""
+    if asset_class == "bond" or not factors or category not in _EXPO:
+        return 0.0, ""
+    e = _EXPO[category]
+    tot, why = 0.0, []
+    for fac in factors:
+        w = 0.0
+        eu = e.get("eu", 0) if fac.get("markets") else 1
+        for sec, v in (fac.get("sectors") or {}).items():
+            w += v * e.get("s", {}).get(sec, 0) * eu
+        for ctry, v in (fac.get("countries") or {}).items():
+            w += v * e.get("c", {}).get(ctry, 0)
+        if abs(w) >= 0.3:
+            tot += w
+            why.append(f"{fac['name'].split(' (')[0].split(' /')[0]} {w:+.1f}")
+    tot = max(-10.0, min(10.0, tot))
+    return round(tot, 1), ", ".join(why[:3])
+
+
+def score_funds(funds, stab, breadth, categories=None, geo=None):
     # Momentum: blandad avkastning rankad inom jämförbar klass
     def blend(f):
         parts = [(f.get("ret_3m"), .3), (f.get("ret_6m"), .3), (f.get("ret_1y"), .4)]
@@ -290,51 +340,51 @@ def score_funds(funds, stab, breadth, categories=None):
 
     for f in funds:
         pos, neg = [], []
-        # Trend (35, v8.8): graderad i stället för ja/nej
+        # Trend (25, v11.20: sänkt från 35 – bransch och makro väger nu tyngre): graderad
         t = 0
         dist, slope = f.get("sma200_dist_pct"), f.get("sma200_slope_pct")
         if dist is not None:
-            t += _lin(dist, -5, 15, 0, 14)
+            t += _lin(dist, -5, 15, 0, 10)
             if dist > 0:
                 pos.append(f"Kursen {dist:.1f} % över SMA200 – långsiktig upptrend")
             else:
                 neg.append(f"Kursen {abs(dist):.1f} % under SMA200 – långsiktig nedtrend")
         if slope is not None:
-            t += _lin(slope, -2, 3, 0, 8)
+            t += _lin(slope, -2, 3, 0, 6)
             if slope > 0.5:
                 pos.append(f"SMA200 stiger ({slope:+.1f} % senaste månaden)")
             elif slope < -0.5:
                 neg.append(f"SMA200 faller ({slope:+.1f} % senaste månaden)")
         if f["above_sma50"]:
-            t += 6; pos.append("Kursen ligger över SMA50 – kortsiktig styrka")
+            t += 4; pos.append("Kursen ligger över SMA50 – kortsiktig styrka")
         else:
             neg.append("Kursen ligger under SMA50 – kortsiktig svaghet")
         if f["cross"] == "golden":
-            t += 3
+            t += 2
         elif f["cross"] == "death":
             neg.append("SMA50 under SMA200 (death cross-läge)")
         rsi = f.get("rsi14")
         if rsi is not None:
             if 40 <= rsi <= 70:
-                t += 4
+                t += 3
             elif rsi > 75:
                 neg.append(f"RSI {rsi:.0f} – kortsiktigt överköpt")
             elif rsi < 30:
                 pos.append(f"RSI {rsi:.0f} – kortsiktigt översåld, kan vara läge att öka")
-                t += 2
-        # Momentum (25)
+                t += 1.5
+        # Momentum (20)
         mp = f.get("_mom_pct")
-        m = 25 * mp if mp is not None else 12.5
+        m = 20 * mp if mp is not None else 10
         if mp is not None and mp >= 0.7:
             pos.append(f"Stark avkastning jämfört med andra fonder (plats {f['momentum_rank']})")
         elif mp is not None and mp <= 0.3:
             neg.append(f"Svag avkastning jämfört med andra fonder (plats {f['momentum_rank']})")
-        # Riskjusterad avkastning (25)
+        # Riskjusterad avkastning (20)
         sh, dd = f.get("sharpe"), f.get("max_drawdown_pct")
-        r_sh = _lin(sh, 0, 2.5, 0, 17) if sh is not None else 8.5
-        r_dd = _lin(-dd, 10, 30, 8, 0) if dd is not None else 4
+        r_sh = _lin(sh, 0, 2.5, 0, 14) if sh is not None else 7
+        r_dd = _lin(-dd, 10, 30, 6, 0) if dd is not None else 3
         if f["asset_class"] == "bond":
-            r_dd = _lin(-dd, 2, 8, 8, 0) if dd is not None else 4
+            r_dd = _lin(-dd, 2, 8, 6, 0) if dd is not None else 3
         r = r_sh + r_dd
         if sh is not None and sh >= 1:
             pos.append(f"Bra riskjusterad avkastning (Sharpe {sh:.2f})")
@@ -352,21 +402,28 @@ def score_funds(funds, stab, breadth, categories=None):
                 pos.append(f"Låg avgift ({fee:.2f}%)")
             elif fee > 1.5:
                 neg.append(f"Hög avgift ({fee:.2f}%)")
-        # Kategoriläge (5, v9.6): kategorins marknadsindex – medvind/motvind.
-        # Räntefonder mäts på stabilitetspoängen (via category_proxies).
+        # Bransch & makro (25, v11.20; tidigare 5): kategorins marknadsläge (0-15)
+        # + världsfaktorerna i risk_factors.yml för kategorins sektorer/länder (0-10).
+        # Räntefonder: stabilitetspoängen fångar redan ränteläget, så världsdelen är neutral.
         cc = (categories or {}).get(f.get("category"))
         if cc is not None:
-            mac = cc["score"] / 10
+            clim = cc["score"] * 0.15
             if cc["score"] >= 65:
                 pos.append(f"Medvind för kategorin ({cc['proxy']}: {cc['score']}/100)")
             elif cc["score"] < 45:
                 neg.append(f"Motvind för kategorin ({cc['proxy']}: {cc['score']}/100)")
         else:
-            mac = 5
-        mac = max(0, min(10, mac)) / 2   # väger 5 poäng
+            clim = 7.5
+        gw, gwhy = _geo_weight(f.get("category"), f["asset_class"], geo)
+        geop = max(0, min(10, 5 + gw / 2))
+        if gw <= -2:
+            neg.append(f"Världsläget drar ner kategorin ({gw:+.1f} p: {gwhy})")
+        elif gw >= 2:
+            pos.append(f"Världsläget gynnar kategorin ({gw:+.1f} p: {gwhy})")
+        mac = clim + geop
         total = round(t + m + r + c + mac)
         f["score"] = int(max(0, min(100, total)))
-        f["score_parts"] = {"trend": round(t, 1), "momentum": round(m, 1), "risk": round(r, 1), "cost": round(c, 1), "macro": round(mac, 1)}
+        f["score_parts"] = {"trend": round(t, 1), "momentum": round(m, 1), "risk": round(r, 1), "cost": round(c, 1), "macro": round(mac, 1), "macro_geo": round(gw, 1)}
         for k in ("_r_cls", "_r_cat"):
             f.pop(k, None)
         f["label"] = "Lovande" if f["score"] >= 75 else ("Neutral" if f["score"] >= 50 else "Svag")
@@ -480,7 +537,7 @@ def main():
     except Exception:
         stab_hist = []
     categories = compute_category_climate(cfg, stab, stab_hist)
-    score_funds(funds, stab, breadth, categories)
+    score_funds(funds, stab, breadth, categories, load_geo(cfg))
     reference = None
     ref_tk = cfg.get("reference_fund")
     ref = next((f for f in funds if f["ticker"] == ref_tk), None)

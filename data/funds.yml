@@ -65,6 +65,7 @@ funds:
   - {name: "AMF Aktiefond Småbolag", ticker: "0P00000T7M.ST", category: "Sverige småbolag", asset_class: equity, isin: "SE0001185000", fee_pct: 0.48}
   - {name: "Swedbank Robur Småbolagsfond Sverige A", ticker: "0P00000LEY.ST", category: "Sverige småbolag", asset_class: equity, isin: "SE0000602302", fee_pct: 1.44}
   - {name: "Handelsbanken Svenska Småbolag A1", ticker: "0P00000F8N.ST", category: "Sverige småbolag", asset_class: equity, isin: "SE0000356065", fee_pct: 1.71}
+  - {name: "Aktiespararna Småbolag Edge", ticker: "0P0001MKR5.ST", isin: "SE0011415256", category: "Sverige småbolag", asset_class: equity, fee_pct: 1.45}
   - {name: "SEB Europafond Småbolag", ticker: "0P00000LQ6.ST", category: "Europa", asset_class: equity, isin: "SE0000433252", fee_pct: 1.67}
   - {name: "Avanza Emerging Markets", ticker: "0P0001H4TL.ST", category: "Tillväxtmarknader", asset_class: equity, isin: "SE0012454338", fee_pct: 0.3}
   - {name: "Länsförsäkringar Tillväxtmarknad Index A", ticker: "0P00013668.ST", category: "Tillväxtmarknader", asset_class: equity, isin: "SE0005796331", fee_pct: 0.51}
@@ -128,3 +129,6 @@ funds:
   - {name: "XACT OMXC25 ESG (UCITS ETF)", ticker: "XACTC25.CO", category: "Norden", asset_class: equity, etf: true}
   - {name: "Xtrackers Nordic Net Zero Pathway Paris Aligned UCITS ETF 1C", ticker: "XNZN.DE", category: "Norden", asset_class: equity, etf: true, region: "Norden"}
   - {name: "Seligson & Co OMX Helsinki 25 -indeksiosuusrahasto", ticker: "SLG-OMXH25.HE", category: "Norden", asset_class: equity, etf: true, region: "Norden"}
+  - {name: "HANetf Future of Defence UCITS ETF - Acc", ticker: "ASWC.DE", isin: "IE000OJ5TQP4", category: "Tema: försvar", asset_class: equity, etf: true, region: "Global"}
+  - {name: "HANetf Harbor Health Care UCITS ETF - Acc", ticker: "W311.DE", isin: "IE00BJQTJ848", category: "Tema: hälsovård", asset_class: equity, etf: true, region: "Global"}
+  - {name: "Invesco NASDAQ Biotech UCITS ETF Acc", ticker: "NBTK.DE", isin: "IE00BQ70R696", category: "Tema: bioteknik", asset_class: equity, etf: true, region: "USA"}

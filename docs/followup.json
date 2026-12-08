@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T23:28:00.317290+00:00",
+ "generated_at": "2026-12-08T05:13:32.364761+00:00",
  "version": "11.18",
  "stocks": 377,
  "live": {
   "first_date": "2026-09-03",
-  "last_date": "2026-12-01",
-  "observations": 3718,
+  "last_date": "2026-12-08",
+  "observations": 4095,
   "horizons": [
    {
     "days": 5,
@@ -36,8 +36,8 @@
     "buckets": {
      "buy": {
       "n": 513,
-      "avg_excess": 0.31,
-      "hit_rate": 47.2
+      "avg_excess": 0.32,
+      "hit_rate": 47.4
      },
      "low": {
       "n": 744,
@@ -47,7 +47,7 @@
      "mid": {
       "n": 951,
       "avg_excess": 2.09,
-      "hit_rate": 54.9
+      "hit_rate": 54.8
      }
     }
    },
@@ -84,7 +84,7 @@
  "trend_backtest": {
   "months": 26,
   "first": "2024-09-30",
-  "last": "2026-12-04",
+  "last": "2026-12-07",
   "horizons": [
    {
     "days": 21,

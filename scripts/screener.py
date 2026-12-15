@@ -67,7 +67,7 @@ RISK_FREE_RATES_FILE = DATA_DIR / "risk_free_rates.json"
 
 RISK_FREE_FRED = {"US": "DGS10", "SE": "IRLTLT01SEM156N", "DE": "IRLTLT01DEM156N", "NL": "IRLTLT01NLM156N",
                   "FI": "IRLTLT01FIM156N", "GB": "IRLTLT01GBM156N", "NO": "IRLTLT01NOM156N", "DK": "IRLTLT01DKM156N",
-                  "CH": "IRLTLT01CHM156N", "FR": "IRLTLT01FRM156N"}
+                  "CH": "IRLTLT01CHM156N", "FR": "IRLTLT01FRM156N", "BE": "IRLTLT01BEM156N"}
 _RF_LIVE = None
 
 
@@ -847,7 +847,7 @@ _REPORT_OVERRIDES = None
 MARKET_INDEX = {"US": ("^GSPC", "S&P 500"), "SE": ("^OMXSPI", "OMX Stockholm All-Share"), "DK": ("^OMXC25", "OMX Köpenhamn 25"),
                 "FI": ("^OMXH25", "OMX Helsingfors 25"), "DE": ("^GDAXI", "DAX"), "NL": ("^AEX", "AEX"),
                 "GB": ("^FTSE", "FTSE 100"), "NO": ("^STOXX", "STOXX Europe 600"),
-                "CH": ("^SSMI", "SMI"), "FR": ("^FCHI", "CAC 40")}
+                "CH": ("^SSMI", "SMI"), "FR": ("^FCHI", "CAC 40"), "BE": ("^BFX", "BEL 20")}
 _INDEX_RET = {}
 
 
@@ -2209,6 +2209,140 @@ def stability_adjustment(bonds):
     return adj, notes
 
 
+# ===== Fear & Greed (v11.21) =====
+# Huvudkälla: CNN:s Fear & Greed Index (0 = extrem rädsla, 100 = extrem girighet, sju delindikatorer).
+# Reserv om CNN inte svarar: egen förenklad beräkning från S&P 500, VIX, aktier mot obligationer och
+# high-yield-spread. Visas bara som information i MAKRO – påverkar inga köp-/säljpoäng.
+FNG_URL = "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
+FNG_PARTS = {
+    "market_momentum_sp500": "Marknadsmomentum",
+    "stock_price_strength": "Aktiestyrka (nya toppar mot bottnar)",
+    "stock_price_breadth": "Marknadsbredd (volym i stigande mot fallande aktier)",
+    "put_call_options": "Optioner (put/call-kvot)",
+    "market_volatility_vix": "Volatilitet (VIX)",
+    "junk_bond_demand": "Efterfrågan på riskobligationer",
+    "safe_haven_demand": "Efterfrågan på säkra hamnar (aktier mot statsobligationer)",
+}
+
+
+def _fng_label(score):
+    if score is None:
+        return None
+    if score < 25:
+        return "Extrem rädsla"
+    if score < 45:
+        return "Rädsla"
+    if score <= 55:
+        return "Neutralt"
+    if score <= 75:
+        return "Girighet"
+    return "Extrem girighet"
+
+
+def _fng_lin(x, x0, x1):
+    """0-100: 0 vid x0, 100 vid x1 (x0 > x1 ger omvänd skala)."""
+    if x is None:
+        return None
+    t = (x - x0) / (x1 - x0)
+    return max(0.0, min(100.0, t * 100))
+
+
+def _fetch_cnn_fng():
+    req = urllib.request.Request(FNG_URL, headers={
+        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+        "Accept": "application/json", "Origin": "https://edition.cnn.com", "Referer": "https://edition.cnn.com/"})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        d = json.load(r)
+    fg = d["fear_and_greed"]
+    score = float(fg["score"])
+    hist = {}
+    for pt in (d.get("fear_and_greed_historical") or {}).get("data", []):
+        try:
+            hist[datetime.fromtimestamp(pt["x"] / 1000, tz=timezone.utc).date().isoformat()] = round(float(pt["y"]), 1)
+        except Exception:
+            continue
+    parts = []
+    for key, name in FNG_PARTS.items():
+        v = d.get(key) or {}
+        if v.get("score") is None:
+            continue
+        sc = round(float(v["score"]))
+        parts.append({"key": key, "name": name, "score": sc, "label": _fng_label(sc)})
+    prev = {k: (None if fg.get(src) is None else round(float(fg[src]), 1)) for k, src in
+            (("close", "previous_close"), ("week", "previous_1_week"), ("month", "previous_1_month"), ("year", "previous_1_year"))}
+    return {"source": "cnn", "score": round(score, 1), "prev": prev, "parts": parts, "hist": hist,
+            "as_of": str(fg.get("timestamp") or "")[:10] or datetime.now(timezone.utc).date().isoformat()}
+
+
+def _compute_fng_fallback(hy_spread=None):
+    parts = []
+    try:
+        sp = yf.Ticker("^GSPC").history(period="1y", auto_adjust=True)["Close"].dropna()
+        if len(sp) >= 130:
+            dist = (float(sp.iloc[-1]) / float(sp.tail(125).mean()) - 1) * 100
+            parts.append(("market_momentum_sp500", "Marknadsmomentum", _fng_lin(dist, -10, 10)))
+    except Exception as e:
+        print(f"F&G-reserv S&P: {type(e).__name__}: {e}", file=sys.stderr)
+        sp = None
+    try:
+        vx = yf.Ticker("^VIX").history(period="6mo", auto_adjust=False)["Close"].dropna()
+        if len(vx) >= 50:
+            rel = (float(vx.iloc[-1]) / float(vx.tail(50).mean()) - 1) * 100
+            parts.append(("market_volatility_vix", "Volatilitet (VIX)", _fng_lin(rel, 40, -25)))
+    except Exception as e:
+        print(f"F&G-reserv VIX: {type(e).__name__}: {e}", file=sys.stderr)
+    try:
+        tl = yf.Ticker("TLT").history(period="3mo", auto_adjust=True)["Close"].dropna()
+        if sp is not None and len(sp) > 21 and len(tl) > 21:
+            diff = ((float(sp.iloc[-1]) / float(sp.iloc[-21]) - 1) - (float(tl.iloc[-1]) / float(tl.iloc[-21]) - 1)) * 100
+            parts.append(("safe_haven_demand", "Efterfrågan på säkra hamnar (aktier mot statsobligationer)", _fng_lin(diff, -8, 8)))
+    except Exception as e:
+        print(f"F&G-reserv TLT: {type(e).__name__}: {e}", file=sys.stderr)
+    if hy_spread is not None:
+        parts.append(("junk_bond_demand", "Efterfrågan på riskobligationer", _fng_lin(float(hy_spread), 6.0, 2.5)))
+    parts = [(k, n, v) for k, n, v in parts if v is not None]
+    if len(parts) < 3:
+        return None
+    score = sum(v for _, _, v in parts) / len(parts)
+    return {"source": "own", "score": round(score, 1), "prev": {}, "hist": {},
+            "parts": [{"key": k, "name": n, "score": round(v), "label": _fng_label(round(v))} for k, n, v in parts],
+            "as_of": datetime.now(timezone.utc).date().isoformat()}
+
+
+def compute_fear_greed(hy_spread=None):
+    """Fear & Greed för MAKRO-fliken. Historiken slås ihop med föregående körning så att luckor
+    (om CNN ligger nere) fylls av egna dagsvärden. Returnerar None om inget går att hämta."""
+    out = None
+    try:
+        out = _fetch_cnn_fng()
+    except Exception as e:
+        print(f"Fear & Greed från CNN misslyckades: {type(e).__name__}: {e}", file=sys.stderr)
+    if out is None:
+        out = _compute_fng_fallback(hy_spread)
+    old = []
+    try:
+        old = (((json.loads(OUTPUT_FILE.read_text(encoding="utf-8")).get("macro") or {}).get("fear_greed") or {}).get("history")) or []
+    except Exception:
+        pass
+    if out is None:
+        # Behåll senaste kända värde (märkt som gammalt) i stället för att visa ingenting
+        try:
+            prev_fg = (json.loads(OUTPUT_FILE.read_text(encoding="utf-8")).get("macro") or {}).get("fear_greed")
+            if prev_fg:
+                prev_fg["stale"] = True
+                return prev_fg
+        except Exception:
+            pass
+        return None
+    hist = {d: v for d, v in ((h[0], h[1]) for h in old if isinstance(h, (list, tuple)) and len(h) == 2)}
+    hist.update(out.pop("hist"))
+    hist[out["as_of"]] = out["score"]
+    items = sorted(hist.items())[-400:]
+    out["history"] = [[d, v] for d, v in items]
+    out["label"] = _fng_label(out["score"])
+    return out
+
+
 def main():
     watchlist = load_watchlist()
     sector_weights, sector_factor_names, country_weights, country_factor_names = load_risk_factors()
@@ -2240,6 +2374,11 @@ def main():
         macro_notes.append(
             f"Kraftigt förhöjda kreditspreadar (high-yield {macro['credit_spread_hy_pct']}pp) – krisliknande nivå på obligationsmarknaden"
         )
+    try:
+        macro["fear_greed"] = compute_fear_greed(((macro.get("bonds") or {}).get("extras") or {}).get("hy_spread"))
+    except Exception as e:
+        print(f"Fear & Greed misslyckades: {type(e).__name__}: {e}", file=sys.stderr)
+        macro["fear_greed"] = None
     stab_adj, stab_notes = stability_adjustment(macro.get("bonds"))
     macro_weight += stab_adj
     macro_notes.extend(stab_notes)

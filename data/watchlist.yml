@@ -1941,3 +1941,49 @@ stocks:
   country: USA
   market: US
   growth_candidate: true
+- ticker: QNT
+  name: Quantinuum
+  sector: Technology
+  country: USA
+  market: US
+  growth_candidate: true
+- ticker: SNDK
+  name: Sandisk
+  sector: Semiconductors
+  country: USA
+  market: US
+- ticker: VRT
+  name: Vertiv Holdings A
+  sector: Industrials
+  country: USA
+  market: US
+- ticker: BE
+  name: Bloom Energy A
+  sector: Industrials
+  country: USA
+  market: US
+- ticker: ANET
+  name: Arista Networks
+  sector: Technology
+  country: USA
+  market: US
+- ticker: ALIV-SDB.ST
+  name: Autoliv SDB
+  sector: Consumer
+  country: Sverige
+  market: SE
+- ticker: KAR.ST
+  name: Karnov Group
+  sector: Industrials
+  country: Sverige
+  market: SE
+- ticker: AOJ-B.CO
+  name: Brdr. A & O Johansen Pref B
+  sector: Industrials
+  country: Danmark
+  market: DK
+- ticker: ARGX.BR
+  name: argenx
+  sector: Healthcare
+  country: Belgien
+  market: BE

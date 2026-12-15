@@ -1,172 +1,171 @@
 {
- "generated_at": "2026-12-15T12:55:32.046590+00:00",
- "version": "11.20",
+ "generated_at": "2026-12-15T21:19:38.964456+00:00",
+ "version": "11.21",
  "count": 96,
- "stability_score": 67.7,
+ "stability_score": 66.7,
  "categories": {
   "Sverige": {
-   "score": 68,
+   "score": 67,
    "label": "Medvind",
    "proxy": "OMX Stockholm All-Share",
    "tickers": [
     "^OMXSPI"
    ],
-   "change_1m": -6,
-   "ret_3m": 0.7,
-   "ret_1y": 11.4,
-   "sma200_dist_pct": 3.3,
-   "drawdown_pct": -2.4,
+   "change_1m": -7,
+   "ret_3m": 0.4,
+   "ret_1y": 11.1,
+   "sma200_dist_pct": 3.0,
+   "drawdown_pct": -2.7,
    "reasons_pos": [
-    "Indexet ligger 3.3 % över SMA200",
+    "Indexet ligger 3.0 % över SMA200",
     "SMA200 stiger (+0.5 % senaste månaden)",
-    "+0.7 % senaste 3 månaderna",
-    "+11.4 % senaste året"
+    "+0.4 % senaste 3 månaderna",
+    "+11.1 % senaste året"
    ],
    "reasons_neg": []
   },
   "Sverige index": {
-   "score": 57,
+   "score": 56,
    "label": "Neutralt",
    "proxy": "OMXS30",
    "tickers": [
     "^OMX"
    ],
-   "change_1m": -20,
-   "ret_3m": -0.9,
-   "ret_1y": 15.3,
-   "sma200_dist_pct": 2.3,
-   "drawdown_pct": -3.0,
+   "change_1m": -21,
+   "ret_3m": -1.3,
+   "ret_1y": 14.8,
+   "sma200_dist_pct": 1.8,
+   "drawdown_pct": -3.4,
    "reasons_pos": [
-    "Indexet ligger 2.3 % över SMA200",
-    "+15.3 % senaste året"
+    "Indexet ligger 1.8 % över SMA200",
+    "+14.8 % senaste året"
    ],
    "reasons_neg": [
-    "-0.9 % senaste 3 månaderna"
+    "-1.3 % senaste 3 månaderna"
    ]
   },
   "Sverige småbolag": {
-   "score": 80,
+   "score": 79,
    "label": "Medvind",
    "proxy": "XACT Småbolag",
    "tickers": [
     "XACT-SMABOLAG.ST"
    ],
-   "change_1m": 0,
-   "ret_3m": 4.8,
-   "ret_1y": 12.5,
-   "sma200_dist_pct": 7.5,
-   "drawdown_pct": -1.5,
+   "change_1m": -1,
+   "ret_3m": 4.6,
+   "ret_1y": 12.3,
+   "sma200_dist_pct": 7.3,
+   "drawdown_pct": -1.7,
    "reasons_pos": [
-    "Indexet ligger 7.5 % över SMA200",
+    "Indexet ligger 7.3 % över SMA200",
     "SMA200 stiger (+1.0 % senaste månaden)",
-    "+4.8 % senaste 3 månaderna",
-    "+12.5 % senaste året"
+    "+4.6 % senaste 3 månaderna",
+    "+12.3 % senaste året"
    ],
    "reasons_neg": []
   },
   "Global": {
-   "score": 30,
+   "score": 26,
    "label": "Motvind",
    "proxy": "MSCI ACWI (världen)",
    "tickers": [
     "ACWI"
    ],
-   "change_1m": -24,
-   "ret_3m": -8.4,
-   "ret_1y": 2.8,
-   "sma200_dist_pct": -5.6,
-   "drawdown_pct": -10.8,
+   "change_1m": -28,
+   "ret_3m": -9.6,
+   "ret_1y": 2.1,
+   "sma200_dist_pct": -7.2,
+   "drawdown_pct": -12.3,
    "reasons_pos": [
-    "+2.8 % senaste året"
+    "+2.1 % senaste året"
    ],
    "reasons_neg": [
-    "Indexet ligger 5.6 % under SMA200",
-    "-8.4 % senaste 3 månaderna",
-    "-11 % från årets högsta"
+    "Indexet ligger 7.2 % under SMA200",
+    "-9.6 % senaste 3 månaderna",
+    "-12 % från årets högsta"
    ]
   },
   "Global index": {
-   "score": 30,
+   "score": 26,
    "label": "Motvind",
    "proxy": "MSCI ACWI (världen)",
    "tickers": [
     "ACWI"
    ],
-   "change_1m": -24,
-   "ret_3m": -8.4,
-   "ret_1y": 2.8,
-   "sma200_dist_pct": -5.6,
-   "drawdown_pct": -10.8,
+   "change_1m": -28,
+   "ret_3m": -9.6,
+   "ret_1y": 2.1,
+   "sma200_dist_pct": -7.2,
+   "drawdown_pct": -12.3,
    "reasons_pos": [
-    "+2.8 % senaste året"
+    "+2.1 % senaste året"
    ],
    "reasons_neg": [
-    "Indexet ligger 5.6 % under SMA200",
-    "-8.4 % senaste 3 månaderna",
-    "-11 % från årets högsta"
+    "Indexet ligger 7.2 % under SMA200",
+    "-9.6 % senaste 3 månaderna",
+    "-12 % från årets högsta"
    ]
   },
   "Europa": {
-   "score": 53,
+   "score": 52,
    "label": "Neutralt",
    "proxy": "STOXX Europe 600",
    "tickers": [
     "^STOXX"
    ],
-   "change_1m": -21,
-   "ret_3m": -0.8,
-   "ret_1y": 9.7,
-   "sma200_dist_pct": 0.8,
-   "drawdown_pct": -4.0,
+   "change_1m": -22,
+   "ret_3m": -1.2,
+   "ret_1y": 9.2,
+   "sma200_dist_pct": 0.3,
+   "drawdown_pct": -4.4,
    "reasons_pos": [
-    "Indexet ligger 0.8 % över SMA200",
-    "+9.7 % senaste året"
+    "Indexet ligger 0.3 % över SMA200",
+    "+9.2 % senaste året"
    ],
    "reasons_neg": [
-    "-0.8 % senaste 3 månaderna"
+    "-1.2 % senaste 3 månaderna"
    ]
   },
   "USA": {
-   "score": 32,
+   "score": 29,
    "label": "Motvind",
    "proxy": "S&P 500",
    "tickers": [
     "^GSPC"
    ],
-   "change_1m": -25,
-   "ret_3m": -7.9,
-   "ret_1y": 1.2,
-   "sma200_dist_pct": -5.3,
-   "drawdown_pct": -10.7,
+   "change_1m": -28,
+   "ret_3m": -8.7,
+   "ret_1y": 1.0,
+   "sma200_dist_pct": -6.5,
+   "drawdown_pct": -11.8,
    "reasons_pos": [
-    "SMA200 stiger (+0.5 % senaste månaden)",
-    "+1.2 % senaste året"
+    "+1.0 % senaste året"
    ],
    "reasons_neg": [
-    "Indexet ligger 5.3 % under SMA200",
-    "-7.9 % senaste 3 månaderna",
-    "-11 % från årets högsta"
+    "Indexet ligger 6.5 % under SMA200",
+    "-8.7 % senaste 3 månaderna",
+    "-12 % från årets högsta"
    ]
   },
   "Tillväxtmarknader": {
-   "score": 13,
+   "score": 12,
    "label": "Motvind",
    "proxy": "MSCI Emerging Markets",
    "tickers": [
     "EEM"
    ],
    "change_1m": -17,
-   "ret_3m": -14.1,
-   "ret_1y": 4.9,
-   "sma200_dist_pct": -11.2,
-   "drawdown_pct": -20.7,
+   "ret_3m": -16.6,
+   "ret_1y": 3.0,
+   "sma200_dist_pct": -13.8,
+   "drawdown_pct": -23.1,
    "reasons_pos": [
-    "+4.9 % senaste året"
+    "+3.0 % senaste året"
    ],
    "reasons_neg": [
-    "Indexet ligger 11.2 % under SMA200",
-    "-14.1 % senaste 3 månaderna",
-    "-21 % från årets högsta"
+    "Indexet ligger 13.8 % under SMA200",
+    "-16.6 % senaste 3 månaderna",
+    "-23 % från årets högsta"
    ]
   },
   "Tema: teknik": {
@@ -176,77 +175,77 @@
    "tickers": [
     "XLK"
    ],
-   "change_1m": -27,
-   "ret_3m": -16.5,
-   "ret_1y": 4.1,
-   "sma200_dist_pct": -11.2,
-   "drawdown_pct": -24.2,
+   "change_1m": -22,
+   "ret_3m": -17.3,
+   "ret_1y": 6.3,
+   "sma200_dist_pct": -11.9,
+   "drawdown_pct": -24.8,
    "reasons_pos": [
     "SMA200 stiger (+1.2 % senaste månaden)",
-    "+4.1 % senaste året"
+    "+6.3 % senaste året"
    ],
    "reasons_neg": [
-    "Indexet ligger 11.2 % under SMA200",
-    "-16.5 % senaste 3 månaderna",
-    "-24 % från årets högsta"
+    "Indexet ligger 11.9 % under SMA200",
+    "-17.3 % senaste 3 månaderna",
+    "-25 % från årets högsta"
    ]
   },
   "Tema: bioteknik": {
-   "score": 74,
+   "score": 73,
    "label": "Medvind",
    "proxy": "Bioteknikaktier (XBI)",
    "tickers": [
     "XBI"
    ],
    "change_1m": 15,
-   "ret_3m": 1.2,
-   "ret_1y": 27.3,
-   "sma200_dist_pct": 6.9,
-   "drawdown_pct": -8.1,
+   "ret_3m": 0.5,
+   "ret_1y": 26.4,
+   "sma200_dist_pct": 6.2,
+   "drawdown_pct": -8.6,
    "reasons_pos": [
-    "Indexet ligger 6.9 % över SMA200",
-    "SMA200 stiger (+2.1 % senaste månaden)",
-    "+1.2 % senaste 3 månaderna",
-    "+27.3 % senaste året"
+    "Indexet ligger 6.2 % över SMA200",
+    "SMA200 stiger (+2.2 % senaste månaden)",
+    "+0.5 % senaste 3 månaderna",
+    "+26.4 % senaste året"
    ],
    "reasons_neg": []
   },
   "Tema: hälsovård": {
-   "score": 78,
+   "score": 73,
    "label": "Medvind",
    "proxy": "Hälsovårdsaktier (XLV)",
    "tickers": [
     "XLV"
    ],
-   "change_1m": -17,
-   "ret_3m": 6.8,
-   "ret_1y": 18.1,
-   "sma200_dist_pct": 10.1,
-   "drawdown_pct": -5.9,
+   "change_1m": -22,
+   "ret_3m": 5.2,
+   "ret_1y": 16.1,
+   "sma200_dist_pct": 8.5,
+   "drawdown_pct": -7.3,
    "reasons_pos": [
-    "Indexet ligger 10.1 % över SMA200",
+    "Indexet ligger 8.5 % över SMA200",
     "SMA200 stiger (+1.8 % senaste månaden)",
-    "+6.8 % senaste 3 månaderna",
-    "+18.1 % senaste året"
+    "+5.2 % senaste 3 månaderna",
+    "+16.1 % senaste året"
    ],
    "reasons_neg": []
   },
   "Tema: försvar": {
-   "score": 54,
+   "score": 53,
    "label": "Neutralt",
    "proxy": "Försvarsaktier (VanEck Defense)",
    "tickers": [
     "DFEN.DE"
    ],
-   "change_1m": 44,
-   "ret_3m": 4.6,
-   "ret_1y": 7.5,
-   "sma200_dist_pct": 2.2,
-   "drawdown_pct": -14.1,
+   "change_1m": 43,
+   "ret_3m": 4.3,
+   "ret_1y": 7.2,
+   "sma200_dist_pct": 2.0,
+   "drawdown_pct": -14.3,
    "reasons_pos": [
-    "Indexet ligger 2.2 % över SMA200",
-    "+4.6 % senaste 3 månaderna",
-    "+7.5 % senaste året"
+    "Indexet ligger 2.0 % över SMA200",
+    "+4.3 % senaste 3 månaderna",
+    "+7.2 % senaste året"
    ],
    "reasons_neg": [
     "SMA200 faller (-1.5 % senaste månaden)",
@@ -254,23 +253,23 @@
    ]
   },
   "Fastigheter": {
-   "score": 31,
+   "score": 30,
    "label": "Motvind",
    "proxy": "Europeiska fastighetsbolag (IPRP)",
    "tickers": [
     "IPRP.L"
    ],
-   "change_1m": 11,
-   "ret_3m": -0.3,
-   "ret_1y": -7.3,
-   "sma200_dist_pct": -5.3,
-   "drawdown_pct": -20.7,
+   "change_1m": 10,
+   "ret_3m": -0.7,
+   "ret_1y": -7.8,
+   "sma200_dist_pct": -5.8,
+   "drawdown_pct": -21.0,
    "reasons_pos": [],
    "reasons_neg": [
-    "Indexet ligger 5.3 % under SMA200",
+    "Indexet ligger 5.8 % under SMA200",
     "SMA200 faller (-2.0 % senaste månaden)",
-    "-0.3 % senaste 3 månaderna",
-    "-7.3 % senaste året",
+    "-0.7 % senaste 3 månaderna",
+    "-7.8 % senaste året",
     "-21 % från årets högsta"
    ]
   },
@@ -283,94 +282,93 @@
     "SI=F"
    ],
    "change_1m": -3,
-   "ret_3m": -23.9,
-   "ret_1y": -21.8,
-   "sma200_dist_pct": -23.5,
-   "drawdown_pct": -46.2,
+   "ret_3m": -24.1,
+   "ret_1y": -21.9,
+   "sma200_dist_pct": -23.6,
+   "drawdown_pct": -46.3,
    "reasons_pos": [],
    "reasons_neg": [
-    "Indexet ligger 23.5 % under SMA200",
+    "Indexet ligger 23.6 % under SMA200",
     "SMA200 faller (-4.5 % senaste månaden)",
-    "-23.9 % senaste 3 månaderna",
-    "-21.8 % senaste året",
+    "-24.1 % senaste 3 månaderna",
+    "-21.9 % senaste året",
     "-46 % från årets högsta"
    ]
   },
   "Räntefond": {
-   "score": 68,
+   "score": 67,
    "label": "Medvind",
    "proxy": "Stabilitetspoängen (räntor & kredit)",
    "tickers": [],
-   "change_1m": 0,
+   "change_1m": -1,
    "reasons_pos": [
-    "Stabilitetspoängen för räntor och kredit är 68/100"
+    "Stabilitetspoängen för räntor och kredit är 67/100"
    ],
    "reasons_neg": []
   },
   "Dagligvaror": {
-   "score": 67,
-   "label": "Medvind",
+   "score": 63,
+   "label": "Neutralt",
    "proxy": "Dagligvaruaktier (XLP)",
    "tickers": [
     "XLP"
    ],
-   "change_1m": -17,
-   "ret_3m": 7.1,
-   "ret_1y": 16.1,
-   "sma200_dist_pct": 5.3,
-   "drawdown_pct": -3.9,
+   "change_1m": -27,
+   "ret_3m": 6.2,
+   "ret_1y": 13.7,
+   "sma200_dist_pct": 3.9,
+   "drawdown_pct": -5.2,
    "reasons_pos": [
-    "Indexet ligger 5.3 % över SMA200",
-    "SMA200 stiger (+0.7 % senaste månaden)",
-    "+7.1 % senaste 3 månaderna",
-    "+16.1 % senaste året"
+    "Indexet ligger 3.9 % över SMA200",
+    "SMA200 stiger (+0.6 % senaste månaden)",
+    "+6.2 % senaste 3 månaderna",
+    "+13.7 % senaste året"
    ],
    "reasons_neg": []
   },
   "USA sektor": {
-   "score": 32,
+   "score": 29,
    "label": "Motvind",
    "proxy": "S&P 500",
    "tickers": [
     "^GSPC"
    ],
-   "change_1m": -25,
-   "ret_3m": -7.9,
-   "ret_1y": 1.2,
-   "sma200_dist_pct": -5.3,
-   "drawdown_pct": -10.7,
+   "change_1m": -28,
+   "ret_3m": -8.7,
+   "ret_1y": 1.0,
+   "sma200_dist_pct": -6.5,
+   "drawdown_pct": -11.8,
    "reasons_pos": [
-    "SMA200 stiger (+0.5 % senaste månaden)",
-    "+1.2 % senaste året"
+    "+1.0 % senaste året"
    ],
    "reasons_neg": [
-    "Indexet ligger 5.3 % under SMA200",
-    "-7.9 % senaste 3 månaderna",
-    "-11 % från årets högsta"
+    "Indexet ligger 6.5 % under SMA200",
+    "-8.7 % senaste 3 månaderna",
+    "-12 % från årets högsta"
    ]
   },
   "Europa sektor": {
-   "score": 53,
+   "score": 52,
    "label": "Neutralt",
    "proxy": "STOXX Europe 600",
    "tickers": [
     "^STOXX"
    ],
-   "change_1m": -21,
-   "ret_3m": -0.8,
-   "ret_1y": 9.7,
-   "sma200_dist_pct": 0.8,
-   "drawdown_pct": -4.0,
+   "change_1m": -22,
+   "ret_3m": -1.2,
+   "ret_1y": 9.2,
+   "sma200_dist_pct": 0.3,
+   "drawdown_pct": -4.4,
    "reasons_pos": [
-    "Indexet ligger 0.8 % över SMA200",
-    "+9.7 % senaste året"
+    "Indexet ligger 0.3 % över SMA200",
+    "+9.2 % senaste året"
    ],
    "reasons_neg": [
-    "-0.8 % senaste 3 månaderna"
+    "-1.2 % senaste 3 månaderna"
    ]
   },
   "Norden": {
-   "score": 61,
+   "score": 59,
    "label": "Neutralt",
    "proxy": "Nordiska index (Sverige, Danmark, Finland)",
    "tickers": [
@@ -378,17 +376,17 @@
     "^OMXC25",
     "^OMXH25"
    ],
-   "change_1m": -10,
-   "ret_3m": -0.5,
-   "ret_1y": 10.8,
-   "sma200_dist_pct": 2.5,
-   "drawdown_pct": -5.0,
+   "change_1m": -12,
+   "ret_3m": -1.0,
+   "ret_1y": 10.2,
+   "sma200_dist_pct": 1.9,
+   "drawdown_pct": -5.5,
    "reasons_pos": [
-    "Indexet ligger 2.5 % över SMA200",
-    "+10.8 % senaste året"
+    "Indexet ligger 1.9 % över SMA200",
+    "+10.2 % senaste året"
    ],
    "reasons_neg": [
-    "-0.5 % senaste 3 månaderna"
+    "-1.0 % senaste 3 månaderna"
    ]
   }
  },
@@ -778,13 +776,13 @@
     134.97
    ],
    "momentum_rank": "3 av 4 i kategorin",
-   "score": 34,
+   "score": 33,
    "score_parts": {
     "trend": 10.4,
     "momentum": 5.0,
     "risk": 10.1,
     "cost": 0,
-    "macro": 8.4,
+    "macro": 7.8,
     "macro_geo": -2.2
    },
    "label": "Svag",
@@ -796,7 +794,7 @@
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "Svag avkastning jämfört med andra fonder (plats 3 av 4 i kategorin)",
     "Hög avgift (1.59%)",
-    "Motvind för kategorin (MSCI ACWI (världen): 30/100)",
+    "Motvind för kategorin (MSCI ACWI (världen): 26/100)",
     "Världsläget drar ner kategorin (-2.2 p: ECB-räntehöjning -0.4, Fed och amerikanska långräntor -1.9)"
    ]
   },
@@ -1175,13 +1173,13 @@
     570.63
    ],
    "momentum_rank": "1 av 5 i kategorin",
-   "score": 68,
+   "score": 67,
    "score_parts": {
     "trend": 16.9,
-    "momentum": 17.0,
+    "momentum": 17.1,
     "risk": 11.6,
     "cost": 10,
-    "macro": 12.0,
+    "macro": 11.9,
     "macro_geo": -3.0
    },
    "label": "Neutral",
@@ -1951,14 +1949,14 @@
     307.53,
     309.97
    ],
-   "momentum_rank": "67 av 90",
-   "score": 31,
+   "momentum_rank": "61 av 90",
+   "score": 32,
    "score_parts": {
     "trend": 10.4,
-    "momentum": 5.2,
+    "momentum": 6.5,
     "risk": 4.3,
     "cost": 0,
-    "macro": 11.2,
+    "macro": 11.0,
     "macro_geo": -3.8
    },
    "label": "Svag",
@@ -1969,7 +1967,6 @@
     "Kursen 0.1 % under SMA200 – långsiktig nedtrend",
     "SMA200 faller (-1.2 % senaste månaden)",
     "SMA50 under SMA200 (death cross-läge)",
-    "Svag avkastning jämfört med andra fonder (plats 67 av 90)",
     "Hög avgift (1.91%)",
     "Världsläget drar ner kategorin (-3.8 p: USA-tullar mot Sverige/EU -2.0, ECB-räntehöjning -0.6, Fed och amerikanska långräntor -1.2)"
    ]
@@ -2015,7 +2012,7 @@
      "s": "ARGX",
      "n": "argenx SE ADR",
      "p": 0.0392,
-     "w": null,
+     "w": "ARGX.BR",
      "k": "argenx"
     },
     {
@@ -2350,14 +2347,14 @@
     193.83,
     193.88
    ],
-   "momentum_rank": "27 av 90",
+   "momentum_rank": "26 av 90",
    "score": 52,
    "score_parts": {
     "trend": 18.0,
-    "momentum": 14.2,
+    "momentum": 14.4,
     "risk": 5.3,
     "cost": 0,
-    "macro": 14.8,
+    "macro": 14.6,
     "macro_geo": -2.7
    },
    "label": "Neutral",
@@ -2365,8 +2362,8 @@
     "Kursen 4.9 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.4 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
-    "Stark avkastning jämfört med andra fonder (plats 27 av 90)",
-    "Medvind för kategorin (Bioteknikaktier (XBI): 74/100)"
+    "Stark avkastning jämfört med andra fonder (plats 26 av 90)",
+    "Medvind för kategorin (Bioteknikaktier (XBI): 73/100)"
    ],
    "reasons_neg": [
     "Hög avgift (1.90%)",
@@ -2428,7 +2425,7 @@
      "s": "SNDK",
      "n": "SanDisk Corp Ordinary Shares",
      "p": 0.0244,
-     "w": null,
+     "w": "SNDK",
      "k": "sandisk"
     },
     {
@@ -2743,13 +2740,13 @@
     191.61
    ],
    "momentum_rank": "4 av 4 i kategorin",
-   "score": 28,
+   "score": 27,
    "score_parts": {
     "trend": 6.5,
-    "momentum": 0.7,
+    "momentum": 0.8,
     "risk": 5.0,
     "cost": 7,
-    "macro": 8.4,
+    "macro": 7.8,
     "macro_geo": -2.2
    },
    "label": "Svag",
@@ -2761,7 +2758,7 @@
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "SMA50 under SMA200 (death cross-läge)",
     "Svag avkastning jämfört med andra fonder (plats 4 av 4 i kategorin)",
-    "Motvind för kategorin (MSCI ACWI (världen): 30/100)",
+    "Motvind för kategorin (MSCI ACWI (världen): 26/100)",
     "Världsläget drar ner kategorin (-2.2 p: ECB-räntehöjning -0.4, Fed och amerikanska långräntor -1.9)"
    ]
   },
@@ -3138,14 +3135,14 @@
     5930.44,
     6040.17
    ],
-   "momentum_rank": "68 av 90",
-   "score": 29,
+   "momentum_rank": "62 av 90",
+   "score": 30,
    "score_parts": {
     "trend": 11.5,
-    "momentum": 4.9,
+    "momentum": 6.3,
     "risk": 2.8,
     "cost": 4,
-    "macro": 5.9,
+    "macro": 5.8,
     "macro_geo": -7.4
    },
    "label": "Svag",
@@ -3156,9 +3153,8 @@
    "reasons_neg": [
     "SMA200 faller (-0.6 % senaste månaden)",
     "SMA50 under SMA200 (death cross-läge)",
-    "Svag avkastning jämfört med andra fonder (plats 68 av 90)",
     "Sämre än riskfri ränta senaste året (Sharpe -0.10)",
-    "Motvind för kategorin (Europeiska fastighetsbolag (IPRP): 31/100)",
+    "Motvind för kategorin (Europeiska fastighetsbolag (IPRP): 30/100)",
     "Världsläget drar ner kategorin (-7.4 p: Iran-konflikten -5.0, ECB-räntehöjning -2.4)"
    ]
   },
@@ -3533,10 +3529,10 @@
    "score": 48,
    "score_parts": {
     "trend": 14.2,
-    "momentum": 4.4,
+    "momentum": 4.9,
     "risk": 10.9,
     "cost": 10,
-    "macro": 8.4,
+    "macro": 7.8,
     "macro_geo": -2.2
    },
    "label": "Svag",
@@ -3548,7 +3544,7 @@
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "Svag avkastning jämfört med andra fonder (plats 4 av 4 i kategorin)",
-    "Motvind för kategorin (MSCI ACWI (världen): 30/100)",
+    "Motvind för kategorin (MSCI ACWI (världen): 26/100)",
     "Världsläget drar ner kategorin (-2.2 p: ECB-räntehöjning -0.4, Fed och amerikanska långräntor -1.9)"
    ]
   },
@@ -3930,10 +3926,10 @@
    "score": 61,
    "score_parts": {
     "trend": 18.4,
-    "momentum": 12.5,
+    "momentum": 12.6,
     "risk": 12.1,
     "cost": 4,
-    "macro": 13.7,
+    "macro": 13.5,
     "macro_geo": -3.0
    },
    "label": "Neutral",
@@ -3942,7 +3938,7 @@
     "SMA200 stiger (+1.0 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Bra riskjusterad avkastning (Sharpe 1.11)",
-    "Medvind för kategorin (OMX Stockholm All-Share: 68/100)"
+    "Medvind för kategorin (OMX Stockholm All-Share: 67/100)"
    ],
    "reasons_neg": [
     "Världsläget drar ner kategorin (-3.0 p: ECB-räntehöjning -3.0)"
@@ -4320,10 +4316,10 @@
    "score": 64,
    "score_parts": {
     "trend": 18.3,
-    "momentum": 18.2,
+    "momentum": 18.3,
     "risk": 13.6,
     "cost": 0,
-    "macro": 13.7,
+    "macro": 13.5,
     "macro_geo": -3.0
    },
    "label": "Neutral",
@@ -4333,7 +4329,7 @@
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 1 av 7 i kategorin)",
     "Bra riskjusterad avkastning (Sharpe 1.41)",
-    "Medvind för kategorin (OMX Stockholm All-Share: 68/100)"
+    "Medvind för kategorin (OMX Stockholm All-Share: 67/100)"
    ],
    "reasons_neg": [
     "Hög avgift (1.69%)",
@@ -4722,7 +4718,7 @@
     "momentum": 14.4,
     "risk": 11.2,
     "cost": 10,
-    "macro": 13.7,
+    "macro": 13.5,
     "macro_geo": -3.0
    },
    "label": "Neutral",
@@ -4732,7 +4728,7 @@
     "Stark avkastning jämfört med andra fonder (plats 3 av 7 i kategorin)",
     "Bra riskjusterad avkastning (Sharpe 1.04)",
     "Låg avgift (0.22%)",
-    "Medvind för kategorin (OMX Stockholm All-Share: 68/100)"
+    "Medvind för kategorin (OMX Stockholm All-Share: 67/100)"
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
@@ -5108,11 +5104,11 @@
     1630.53,
     1648.44
    ],
-   "momentum_rank": "80 av 90",
-   "score": 23,
+   "momentum_rank": "78 av 90",
+   "score": 24,
    "score_parts": {
     "trend": 10.6,
-    "momentum": 2.2,
+    "momentum": 2.7,
     "risk": 3.7,
     "cost": 4,
     "macro": 2.7,
@@ -5125,7 +5121,7 @@
    "reasons_neg": [
     "Kursen 3.9 % under SMA200 – långsiktig nedtrend",
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Svag avkastning jämfört med andra fonder (plats 80 av 90)",
+    "Svag avkastning jämfört med andra fonder (plats 78 av 90)",
     "Stort fall från toppen senaste året (-27%)",
     "Motvind för kategorin (Teknikaktier (XLK): 16/100)",
     "Världsläget drar ner kategorin (-9.4 p: Iran-konflikten -3.5, USA-Kina teknikrivalitet -3.5, Fed och amerikanska långräntor -2.4)"
@@ -5233,7 +5229,7 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 36.3,
+   "price": 35.99,
    "as_of": "2026-12-15",
    "sma50": 38.51,
    "sma200": 38.25,
@@ -5241,17 +5237,17 @@
    "above_sma200": false,
    "sma50_vs_200_pct": 0.7,
    "cross": "golden",
-   "rsi14": 36.1,
-   "sma200_dist_pct": -5.1,
+   "rsi14": 34.5,
+   "sma200_dist_pct": -5.9,
    "sma200_slope_pct": 0.84,
-   "ret_1m": -9.6,
-   "ret_3m": -14.9,
-   "ret_6m": -8.7,
-   "ret_1y": 11.2,
-   "ret_ytd": 7.0,
-   "volatility_pct": 24.2,
-   "max_drawdown_pct": -16.0,
-   "sharpe": 0.36,
+   "ret_1m": -10.4,
+   "ret_3m": -15.6,
+   "ret_6m": -9.5,
+   "ret_1y": 10.3,
+   "ret_ytd": 6.1,
+   "volatility_pct": 24.3,
+   "max_drawdown_pct": -16.2,
+   "sharpe": 0.32,
    "fee_pct": 0.46,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -5508,16 +5504,16 @@
     37.74,
     37.02,
     36.93,
-    36.3
+    35.99
    ],
    "momentum_rank": "6 av 7 i kategorin",
    "score": 32,
    "score_parts": {
     "trend": 5.4,
-    "momentum": 2.1,
-    "risk": 6.2,
+    "momentum": 2.0,
+    "risk": 5.9,
     "cost": 7,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Svag",
@@ -5525,7 +5521,7 @@
     "SMA200 stiger (+0.8 % senaste månaden)"
    ],
    "reasons_neg": [
-    "Kursen 5.1 % under SMA200 – långsiktig nedtrend",
+    "Kursen 5.9 % under SMA200 – långsiktig nedtrend",
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "Svag avkastning jämfört med andra fonder (plats 6 av 7 i kategorin)",
     "Världsläget drar ner kategorin (-2.5 p: ECB-räntehöjning -2.5)"
@@ -5551,7 +5547,7 @@
      "s": "ALIV SDB",
      "n": "Autoliv Inc SEDR",
      "p": 0.0539,
-     "w": null,
+     "w": "ALIV-SDB.ST",
      "k": "autolivsedr"
     },
     {
@@ -5910,10 +5906,10 @@
    "score": 54,
    "score_parts": {
     "trend": 16.5,
-    "momentum": 4.9,
+    "momentum": 5.3,
     "risk": 11.4,
     "cost": 7,
-    "macro": 13.7,
+    "macro": 13.5,
     "macro_geo": -3.0
    },
    "label": "Neutral",
@@ -5921,7 +5917,7 @@
     "Kursen 3.5 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+0.7 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
-    "Medvind för kategorin (OMX Stockholm All-Share: 68/100)"
+    "Medvind för kategorin (OMX Stockholm All-Share: 67/100)"
    ],
    "reasons_neg": [
     "Svag avkastning jämfört med andra fonder (plats 7 av 7 i kategorin)",
@@ -6235,10 +6231,10 @@
    "score": 56,
    "score_parts": {
     "trend": 19.5,
-    "momentum": 7.7,
+    "momentum": 8.3,
     "risk": 9.1,
     "cost": 4,
-    "macro": 15.5,
+    "macro": 15.3,
     "macro_geo": -3.0
    },
    "label": "Neutral",
@@ -6246,7 +6242,7 @@
     "Kursen 7.6 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.5 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
-    "Medvind för kategorin (XACT Småbolag: 80/100)"
+    "Medvind för kategorin (XACT Småbolag: 79/100)"
    ],
    "reasons_neg": [
     "Världsläget drar ner kategorin (-3.0 p: ECB-räntehöjning -3.0)"
@@ -6624,10 +6620,10 @@
    "score": 57,
    "score_parts": {
     "trend": 14.3,
-    "momentum": 12.1,
+    "momentum": 12.3,
     "risk": 12.2,
     "cost": 10,
-    "macro": 8.4,
+    "macro": 7.8,
     "macro_geo": -2.2
    },
    "label": "Neutral",
@@ -6639,7 +6635,7 @@
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Motvind för kategorin (MSCI ACWI (världen): 30/100)",
+    "Motvind för kategorin (MSCI ACWI (världen): 26/100)",
     "Världsläget drar ner kategorin (-2.2 p: ECB-räntehöjning -0.4, Fed och amerikanska långräntor -1.9)"
    ]
   },
@@ -7010,14 +7006,14 @@
     1192.07,
     1196.64
    ],
-   "momentum_rank": "8 av 14 i kategorin",
+   "momentum_rank": "7 av 14 i kategorin",
    "score": 51,
    "score_parts": {
     "trend": 14.4,
-    "momentum": 8.4,
+    "momentum": 9.5,
     "risk": 9.6,
     "cost": 10,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
    "label": "Neutral",
@@ -7028,7 +7024,7 @@
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -7101,7 +7097,7 @@
      "s": "KAR.ST",
      "n": "Karnov Group AB",
      "p": 0.0338,
-     "w": null,
+     "w": "KAR.ST",
      "k": "karnov"
     }
    ],
@@ -7407,13 +7403,13 @@
     3809.89
    ],
    "momentum_rank": "7 av 7 i kategorin",
-   "score": 44,
+   "score": 45,
    "score_parts": {
     "trend": 18.6,
-    "momentum": 4.3,
+    "momentum": 4.8,
     "risk": 5.8,
     "cost": 0,
-    "macro": 15.5,
+    "macro": 15.3,
     "macro_geo": -3.0
    },
    "label": "Svag",
@@ -7421,7 +7417,7 @@
     "Kursen 6.8 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.1 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
-    "Medvind för kategorin (XACT Småbolag: 80/100)"
+    "Medvind för kategorin (XACT Småbolag: 79/100)"
    ],
    "reasons_neg": [
     "Svag avkastning jämfört med andra fonder (plats 7 av 7 i kategorin)",
@@ -7807,10 +7803,10 @@
    "score": 56,
    "score_parts": {
     "trend": 17.1,
-    "momentum": 9.6,
+    "momentum": 10.2,
     "risk": 11.5,
     "cost": 4,
-    "macro": 13.7,
+    "macro": 13.5,
     "macro_geo": -3.0
    },
    "label": "Neutral",
@@ -7818,7 +7814,7 @@
     "Kursen 4.0 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.0 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
-    "Medvind för kategorin (OMX Stockholm All-Share: 68/100)"
+    "Medvind för kategorin (OMX Stockholm All-Share: 67/100)"
    ],
    "reasons_neg": [
     "Världsläget drar ner kategorin (-3.0 p: ECB-räntehöjning -3.0)"
@@ -8193,13 +8189,13 @@
     265.59
    ],
    "momentum_rank": "1 av 4 i kategorin",
-   "score": 61,
+   "score": 60,
    "score_parts": {
     "trend": 14.8,
-    "momentum": 15.6,
+    "momentum": 16.0,
     "risk": 11.9,
     "cost": 10,
-    "macro": 8.4,
+    "macro": 7.8,
     "macro_geo": -2.2
    },
    "label": "Neutral",
@@ -8212,7 +8208,7 @@
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Motvind för kategorin (MSCI ACWI (världen): 30/100)",
+    "Motvind för kategorin (MSCI ACWI (världen): 26/100)",
     "Världsläget drar ner kategorin (-2.2 p: ECB-räntehöjning -0.4, Fed och amerikanska långräntor -1.9)"
    ]
   },
@@ -8584,14 +8580,14 @@
     256.96,
     258.04
    ],
-   "momentum_rank": "6 av 14 i kategorin",
-   "score": 55,
+   "momentum_rank": "4 av 14 i kategorin",
+   "score": 57,
    "score_parts": {
     "trend": 14.9,
-    "momentum": 11.4,
+    "momentum": 13.2,
     "risk": 10.7,
     "cost": 10,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
    "label": "Neutral",
@@ -8602,7 +8598,7 @@
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -8978,10 +8974,10 @@
    "score": 53,
    "score_parts": {
     "trend": 14.3,
-    "momentum": 8.4,
+    "momentum": 8.7,
     "risk": 12.0,
     "cost": 10,
-    "macro": 8.4,
+    "macro": 7.8,
     "macro_geo": -2.2
    },
    "label": "Neutral",
@@ -8993,7 +8989,7 @@
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Motvind för kategorin (MSCI ACWI (världen): 30/100)",
+    "Motvind för kategorin (MSCI ACWI (världen): 26/100)",
     "Världsläget drar ner kategorin (-2.2 p: ECB-räntehöjning -0.4, Fed och amerikanska långräntor -1.9)"
    ]
   },
@@ -9370,10 +9366,10 @@
    "score": 51,
    "score_parts": {
     "trend": 12.8,
-    "momentum": 12.1,
+    "momentum": 12.9,
     "risk": 11.0,
     "cost": 7,
-    "macro": 8.4,
+    "macro": 7.8,
     "macro_geo": -2.2
    },
    "label": "Neutral",
@@ -9383,7 +9379,7 @@
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Motvind för kategorin (MSCI ACWI (världen): 30/100)",
+    "Motvind för kategorin (MSCI ACWI (världen): 26/100)",
     "Världsläget drar ner kategorin (-2.2 p: ECB-räntehöjning -0.4, Fed och amerikanska långräntor -1.9)"
    ]
   },
@@ -9760,10 +9756,10 @@
    "score": 44,
    "score_parts": {
     "trend": 13.0,
-    "momentum": 8.6,
+    "momentum": 9.4,
     "risk": 9.9,
     "cost": 4,
-    "macro": 8.4,
+    "macro": 7.8,
     "macro_geo": -2.2
    },
    "label": "Svag",
@@ -9773,7 +9769,7 @@
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Motvind för kategorin (MSCI ACWI (världen): 30/100)",
+    "Motvind för kategorin (MSCI ACWI (världen): 26/100)",
     "Världsläget drar ner kategorin (-2.2 p: ECB-räntehöjning -0.4, Fed och amerikanska långräntor -1.9)"
    ]
   },
@@ -10157,10 +10153,10 @@
    "score": 53,
    "score_parts": {
     "trend": 12.6,
-    "momentum": 10.7,
+    "momentum": 11.1,
     "risk": 10.7,
     "cost": 7,
-    "macro": 12.0,
+    "macro": 11.9,
     "macro_geo": -3.0
    },
    "label": "Neutral",
@@ -10550,10 +10546,10 @@
    "score": 64,
    "score_parts": {
     "trend": 16.9,
-    "momentum": 14.4,
+    "momentum": 14.5,
     "risk": 11.1,
     "cost": 10,
-    "macro": 12.0,
+    "macro": 11.9,
     "macro_geo": -3.0
    },
    "label": "Neutral",
@@ -10595,7 +10591,7 @@
      "s": "ALIV SDB",
      "n": "Autoliv Inc SEDR",
      "p": 0.0641,
-     "w": null,
+     "w": "ALIV-SDB.ST",
      "k": "autolivsedr"
     },
     {
@@ -10950,7 +10946,7 @@
     "momentum": 16.2,
     "risk": 12.2,
     "cost": 0,
-    "macro": 13.7,
+    "macro": 13.5,
     "macro_geo": -3.0
    },
    "label": "Neutral",
@@ -10960,7 +10956,7 @@
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 2 av 7 i kategorin)",
     "Bra riskjusterad avkastning (Sharpe 1.12)",
-    "Medvind för kategorin (OMX Stockholm All-Share: 68/100)"
+    "Medvind för kategorin (OMX Stockholm All-Share: 67/100)"
    ],
    "reasons_neg": [
     "Hög avgift (1.99%)",
@@ -11345,10 +11341,10 @@
    "score": 48,
    "score_parts": {
     "trend": 17.7,
-    "momentum": 7.5,
+    "momentum": 7.8,
     "risk": 9.1,
     "cost": 0,
-    "macro": 13.7,
+    "macro": 13.5,
     "macro_geo": -3.0
    },
    "label": "Svag",
@@ -11356,7 +11352,7 @@
     "Kursen 6.1 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+0.6 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
-    "Medvind för kategorin (OMX Stockholm All-Share: 68/100)"
+    "Medvind för kategorin (OMX Stockholm All-Share: 67/100)"
    ],
    "reasons_neg": [
     "Hög avgift (1.54%)",
@@ -11739,13 +11735,13 @@
     1362.51
    ],
    "momentum_rank": "2 av 7 i kategorin",
-   "score": 71,
+   "score": 70,
    "score_parts": {
     "trend": 21.8,
     "momentum": 16.8,
     "risk": 9.5,
     "cost": 7,
-    "macro": 15.5,
+    "macro": 15.3,
     "macro_geo": -3.0
    },
    "label": "Neutral",
@@ -11754,7 +11750,7 @@
     "SMA200 stiger (+1.7 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 2 av 7 i kategorin)",
-    "Medvind för kategorin (XACT Småbolag: 80/100)"
+    "Medvind för kategorin (XACT Småbolag: 79/100)"
    ],
    "reasons_neg": [
     "Världsläget drar ner kategorin (-3.0 p: ECB-räntehöjning -3.0)"
@@ -11822,7 +11818,7 @@
      "s": "ALV",
      "n": "Autoliv Inc",
      "p": 0.0325,
-     "w": "ALV.DE",
+     "w": "ALIV-SDB.ST",
      "k": "autoliv"
     },
     {
@@ -12136,13 +12132,13 @@
     262.66
    ],
    "momentum_rank": "5 av 7 i kategorin",
-   "score": 57,
+   "score": 58,
    "score_parts": {
     "trend": 18.7,
-    "momentum": 9.5,
+    "momentum": 10.1,
     "risk": 9.8,
     "cost": 4,
-    "macro": 15.5,
+    "macro": 15.3,
     "macro_geo": -3.0
    },
    "label": "Neutral",
@@ -12150,7 +12146,7 @@
     "Kursen 6.8 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.2 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
-    "Medvind för kategorin (XACT Småbolag: 80/100)"
+    "Medvind för kategorin (XACT Småbolag: 79/100)"
    ],
    "reasons_neg": [
     "Världsläget drar ner kategorin (-3.0 p: ECB-räntehöjning -3.0)"
@@ -12539,7 +12535,7 @@
     "momentum": 14.6,
     "risk": 9.2,
     "cost": 0,
-    "macro": 15.5,
+    "macro": 15.3,
     "macro_geo": -3.0
    },
    "label": "Neutral",
@@ -12548,7 +12544,7 @@
     "SMA200 stiger (+1.5 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 3 av 7 i kategorin)",
-    "Medvind för kategorin (XACT Småbolag: 80/100)"
+    "Medvind för kategorin (XACT Småbolag: 79/100)"
    ],
    "reasons_neg": [
     "Hög avgift (1.71%)",
@@ -12930,13 +12926,13 @@
     172.24
    ],
    "momentum_rank": "1 av 7 i kategorin",
-   "score": 74,
+   "score": 73,
    "score_parts": {
     "trend": 22.9,
     "momentum": 18.7,
     "risk": 12.5,
     "cost": 4,
-    "macro": 15.5,
+    "macro": 15.3,
     "macro_geo": -3.0
    },
    "label": "Neutral",
@@ -12946,7 +12942,7 @@
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 1 av 7 i kategorin)",
     "Bra riskjusterad avkastning (Sharpe 1.45)",
-    "Medvind för kategorin (XACT Småbolag: 80/100)"
+    "Medvind för kategorin (XACT Småbolag: 79/100)"
    ],
    "reasons_neg": [
     "Världsläget drar ner kategorin (-3.0 p: ECB-räntehöjning -3.0)"
@@ -13330,17 +13326,18 @@
    "score": 53,
    "score_parts": {
     "trend": 20.4,
-    "momentum": 14.0,
+    "momentum": 14.4,
     "risk": 6.7,
     "cost": 0,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Neutral",
    "reasons_pos": [
     "Kursen 9.7 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.4 % senaste månaden)",
-    "Kursen ligger över SMA50 – kortsiktig styrka"
+    "Kursen ligger över SMA50 – kortsiktig styrka",
+    "Stark avkastning jämfört med andra fonder (plats 3 av 11 i kategorin)"
    ],
    "reasons_neg": [
     "Hög avgift (1.67%)",
@@ -13618,14 +13615,14 @@
     183.27,
     179.54
    ],
-   "momentum_rank": "74 av 90",
-   "score": 40,
+   "momentum_rank": "69 av 90",
+   "score": 41,
    "score_parts": {
     "trend": 11.2,
-    "momentum": 3.6,
+    "momentum": 4.7,
     "risk": 8.0,
     "cost": 10,
-    "macro": 7.0,
+    "macro": 6.8,
     "macro_geo": 0.0
    },
    "label": "Svag",
@@ -13636,8 +13633,8 @@
    "reasons_neg": [
     "Kursen 1.4 % under SMA200 – långsiktig nedtrend",
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Svag avkastning jämfört med andra fonder (plats 74 av 90)",
-    "Motvind för kategorin (MSCI Emerging Markets: 13/100)"
+    "Svag avkastning jämfört med andra fonder (plats 69 av 90)",
+    "Motvind för kategorin (MSCI Emerging Markets: 12/100)"
    ]
   },
   {
@@ -14003,14 +14000,14 @@
     239.68,
     232.86
    ],
-   "momentum_rank": "87 av 90",
+   "momentum_rank": "86 av 90",
    "score": 25,
    "score_parts": {
     "trend": 6.0,
-    "momentum": 0.7,
+    "momentum": 0.9,
     "risk": 4.4,
     "cost": 7,
-    "macro": 7.0,
+    "macro": 6.8,
     "macro_geo": 0.0
    },
    "label": "Svag",
@@ -14019,8 +14016,8 @@
     "Kursen 4.5 % under SMA200 – långsiktig nedtrend",
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "SMA50 under SMA200 (death cross-läge)",
-    "Svag avkastning jämfört med andra fonder (plats 87 av 90)",
-    "Motvind för kategorin (MSCI Emerging Markets: 13/100)"
+    "Svag avkastning jämfört med andra fonder (plats 86 av 90)",
+    "Motvind för kategorin (MSCI Emerging Markets: 12/100)"
    ]
   },
   {
@@ -14394,11 +14391,11 @@
     1270.99,
     1269.28
    ],
-   "momentum_rank": "72 av 90",
-   "score": 31,
+   "momentum_rank": "65 av 90",
+   "score": 33,
    "score_parts": {
     "trend": 13.1,
-    "momentum": 4.0,
+    "momentum": 5.6,
     "risk": 7.5,
     "cost": 4,
     "macro": 2.7,
@@ -14411,7 +14408,7 @@
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Svag avkastning jämfört med andra fonder (plats 72 av 90)",
+    "Svag avkastning jämfört med andra fonder (plats 65 av 90)",
     "Motvind för kategorin (Teknikaktier (XLK): 16/100)",
     "Världsläget drar ner kategorin (-9.4 p: Iran-konflikten -3.5, USA-Kina teknikrivalitet -3.5, Fed och amerikanska långräntor -2.4)"
    ]
@@ -14785,13 +14782,13 @@
     515.41
    ],
    "momentum_rank": "10 av 90",
-   "score": 67,
+   "score": 66,
    "score_parts": {
     "trend": 23.8,
     "momentum": 18.0,
     "risk": 10.0,
     "cost": 0,
-    "macro": 15.0,
+    "macro": 14.3,
     "macro_geo": -3.3
    },
    "label": "Neutral",
@@ -14800,7 +14797,7 @@
     "SMA200 stiger (+2.0 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 10 av 90)",
-    "Medvind för kategorin (Hälsovårdsaktier (XLV): 78/100)"
+    "Medvind för kategorin (Hälsovårdsaktier (XLV): 73/100)"
    ],
    "reasons_neg": [
     "Hög avgift (1.60%)",
@@ -15182,14 +15179,14 @@
     282.25,
     287.62
    ],
-   "momentum_rank": "47 av 90",
+   "momentum_rank": "44 av 90",
    "score": 36,
    "score_parts": {
     "trend": 12.1,
-    "momentum": 9.7,
+    "momentum": 10.3,
     "risk": 2.9,
     "cost": 5,
-    "macro": 5.9,
+    "macro": 5.8,
     "macro_geo": -7.4
    },
    "label": "Svag",
@@ -15201,7 +15198,7 @@
     "SMA200 faller (-0.6 % senaste månaden)",
     "SMA50 under SMA200 (death cross-läge)",
     "RSI 81 – kortsiktigt överköpt",
-    "Motvind för kategorin (Europeiska fastighetsbolag (IPRP): 31/100)",
+    "Motvind för kategorin (Europeiska fastighetsbolag (IPRP): 30/100)",
     "Världsläget drar ner kategorin (-7.4 p: Iran-konflikten -5.0, ECB-räntehöjning -2.4)"
    ]
   },
@@ -15516,7 +15513,7 @@
     "momentum": 16.0,
     "risk": 20,
     "cost": 10,
-    "macro": 15.2,
+    "macro": 15.0,
     "macro_geo": 0.0
    },
    "label": "Neutral",
@@ -15526,7 +15523,7 @@
     "Stark avkastning jämfört med andra fonder (plats 2 av 6 i kategorin)",
     "Bra riskjusterad avkastning (Sharpe 4.10)",
     "Låg avgift (0.10%)",
-    "Medvind för kategorin (Stabilitetspoängen (räntor & kredit): 68/100)"
+    "Medvind för kategorin (Stabilitetspoängen (räntor & kredit): 67/100)"
    ],
    "reasons_neg": [
     "RSI 80 – kortsiktigt överköpt"
@@ -15830,7 +15827,7 @@
     "momentum": 8.0,
     "risk": 20,
     "cost": 10,
-    "macro": 15.2,
+    "macro": 15.0,
     "macro_geo": 0.0
    },
    "label": "Neutral",
@@ -15839,7 +15836,7 @@
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Bra riskjusterad avkastning (Sharpe 3.26)",
     "Låg avgift (0.20%)",
-    "Medvind för kategorin (Stabilitetspoängen (räntor & kredit): 68/100)"
+    "Medvind för kategorin (Stabilitetspoängen (räntor & kredit): 67/100)"
    ],
    "reasons_neg": [
     "RSI 97 – kortsiktigt överköpt"
@@ -16144,7 +16141,7 @@
     "momentum": 4.0,
     "risk": 13.0,
     "cost": 10,
-    "macro": 15.2,
+    "macro": 15.0,
     "macro_geo": 0.0
    },
    "label": "Neutral",
@@ -16153,7 +16150,7 @@
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Bra riskjusterad avkastning (Sharpe 1.25)",
     "Låg avgift (0.13%)",
-    "Medvind för kategorin (Stabilitetspoängen (räntor & kredit): 68/100)"
+    "Medvind för kategorin (Stabilitetspoängen (räntor & kredit): 67/100)"
    ],
    "reasons_neg": [
     "RSI 93 – kortsiktigt överköpt",
@@ -16495,7 +16492,7 @@
     "momentum": 20.0,
     "risk": 7.9,
     "cost": 10,
-    "macro": 15.2,
+    "macro": 15.0,
     "macro_geo": 0.0
    },
    "label": "Neutral",
@@ -16504,7 +16501,7 @@
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 1 av 6 i kategorin)",
     "Låg avgift (0.13%)",
-    "Medvind för kategorin (Stabilitetspoängen (räntor & kredit): 68/100)"
+    "Medvind för kategorin (Stabilitetspoängen (räntor & kredit): 67/100)"
    ],
    "reasons_neg": []
   },
@@ -16818,14 +16815,14 @@
     "momentum": 12.0,
     "risk": 8.8,
     "cost": 4,
-    "macro": 15.2,
+    "macro": 15.0,
     "macro_geo": 0.0
    },
    "label": "Neutral",
    "reasons_pos": [
     "Kursen 0.8 % över SMA200 – långsiktig upptrend",
     "Kursen ligger över SMA50 – kortsiktig styrka",
-    "Medvind för kategorin (Stabilitetspoängen (räntor & kredit): 68/100)"
+    "Medvind för kategorin (Stabilitetspoängen (räntor & kredit): 67/100)"
    ],
    "reasons_neg": []
   },
@@ -17162,14 +17159,14 @@
     "momentum": 0.0,
     "risk": 5.6,
     "cost": 5,
-    "macro": 15.2,
+    "macro": 15.0,
     "macro_geo": 0.0
    },
    "label": "Svag",
    "reasons_pos": [
     "Kursen 0.6 % över SMA200 – långsiktig upptrend",
     "Kursen ligger över SMA50 – kortsiktig styrka",
-    "Medvind för kategorin (Stabilitetspoängen (räntor & kredit): 68/100)"
+    "Medvind för kategorin (Stabilitetspoängen (räntor & kredit): 67/100)"
    ],
    "reasons_neg": [
     "SMA50 under SMA200 (death cross-läge)",
@@ -17279,25 +17276,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 50.06,
+   "price": 49.56,
    "as_of": "2026-12-15",
-   "sma50": 48.7,
+   "sma50": 48.69,
    "sma200": 44.39,
    "above_sma50": true,
    "above_sma200": true,
    "sma50_vs_200_pct": 9.7,
    "cross": "golden",
-   "rsi14": 51.9,
-   "sma200_dist_pct": 12.8,
-   "sma200_slope_pct": 1.59,
-   "ret_1m": -1.3,
-   "ret_3m": 17.4,
-   "ret_6m": 16.3,
-   "ret_1y": 27.8,
-   "ret_ytd": 29.0,
+   "rsi14": 46.9,
+   "sma200_dist_pct": 11.6,
+   "sma200_slope_pct": 1.58,
+   "ret_1m": -2.3,
+   "ret_3m": 16.3,
+   "ret_6m": 15.1,
+   "ret_1y": 26.5,
+   "ret_ytd": 27.7,
    "volatility_pct": 16.6,
    "max_drawdown_pct": -8.4,
-   "sharpe": 1.52,
+   "sharpe": 1.44,
    "fee_pct": 0.12,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -17553,27 +17550,26 @@
     50.21,
     50.32,
     49.97,
-    50.06
+    49.56
    ],
    "momentum_rank": "1 av 5 i kategorin",
-   "score": 81,
+   "score": 79,
    "score_parts": {
-    "trend": 22.2,
+    "trend": 21.6,
     "momentum": 19.7,
-    "risk": 14.5,
+    "risk": 14.1,
     "cost": 10,
-    "macro": 14.1,
+    "macro": 13.5,
     "macro_geo": -1.8
    },
    "label": "Lovande",
    "reasons_pos": [
-    "Kursen 12.8 % över SMA200 – långsiktig upptrend",
+    "Kursen 11.6 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.6 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 1 av 5 i kategorin)",
-    "Bra riskjusterad avkastning (Sharpe 1.52)",
-    "Låg avgift (0.12%)",
-    "Medvind för kategorin (Dagligvaruaktier (XLP): 67/100)"
+    "Bra riskjusterad avkastning (Sharpe 1.44)",
+    "Låg avgift (0.12%)"
    ],
    "reasons_neg": []
   },
@@ -17679,25 +17675,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 45.99,
+   "price": 45.58,
    "as_of": "2026-12-15",
-   "sma50": 44.78,
+   "sma50": 44.77,
    "sma200": 40.86,
    "above_sma50": true,
    "above_sma200": true,
    "sma50_vs_200_pct": 9.6,
    "cross": "golden",
-   "rsi14": 51.3,
-   "sma200_dist_pct": 12.5,
-   "sma200_slope_pct": 1.54,
-   "ret_1m": -1.4,
-   "ret_3m": 17.2,
-   "ret_6m": 16.0,
-   "ret_1y": 26.9,
-   "ret_ytd": 28.2,
+   "rsi14": 47.0,
+   "sma200_dist_pct": 11.5,
+   "sma200_slope_pct": 1.53,
+   "ret_1m": -2.3,
+   "ret_3m": 16.1,
+   "ret_6m": 15.0,
+   "ret_1y": 25.8,
+   "ret_ytd": 27.1,
    "volatility_pct": 16.7,
    "max_drawdown_pct": -8.7,
-   "sharpe": 1.47,
+   "sharpe": 1.4,
    "fee_pct": 0.15,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -17953,27 +17949,26 @@
     46.17,
     46.31,
     45.97,
-    45.99
+    45.58
    ],
    "momentum_rank": "2 av 5 i kategorin",
-   "score": 77,
+   "score": 76,
    "score_parts": {
-    "trend": 22.0,
+    "trend": 21.5,
     "momentum": 17.1,
-    "risk": 14.2,
+    "risk": 13.8,
     "cost": 10,
-    "macro": 14.1,
+    "macro": 13.5,
     "macro_geo": -1.8
    },
    "label": "Lovande",
    "reasons_pos": [
-    "Kursen 12.5 % över SMA200 – långsiktig upptrend",
+    "Kursen 11.5 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.5 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 2 av 5 i kategorin)",
-    "Bra riskjusterad avkastning (Sharpe 1.47)",
-    "Låg avgift (0.15%)",
-    "Medvind för kategorin (Dagligvaruaktier (XLP): 67/100)"
+    "Bra riskjusterad avkastning (Sharpe 1.40)",
+    "Låg avgift (0.15%)"
    ],
    "reasons_neg": []
   },
@@ -18079,25 +18074,25 @@
    "etf": true,
    "region": "Global",
    "currency": "EUR",
-   "price": 54.59,
+   "price": 54.09,
    "as_of": "2026-12-15",
-   "sma50": 53.12,
+   "sma50": 53.11,
    "sma200": 48.79,
    "above_sma50": true,
    "above_sma200": true,
    "sma50_vs_200_pct": 8.9,
    "cross": "golden",
-   "rsi14": 52.8,
-   "sma200_dist_pct": 11.9,
+   "rsi14": 48.2,
+   "sma200_dist_pct": 10.9,
    "sma200_slope_pct": 1.31,
-   "ret_1m": -1.1,
-   "ret_3m": 15.8,
-   "ret_6m": 15.5,
-   "ret_1y": 23.6,
-   "ret_ytd": 24.3,
+   "ret_1m": -2.0,
+   "ret_3m": 14.7,
+   "ret_6m": 14.4,
+   "ret_1y": 22.5,
+   "ret_ytd": 23.2,
    "volatility_pct": 15.0,
    "max_drawdown_pct": -8.8,
-   "sharpe": 1.41,
+   "sharpe": 1.33,
    "fee_pct": 0.25,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -18353,26 +18348,25 @@
     54.61,
     54.81,
     54.59,
-    54.59
+    54.09
    ],
    "momentum_rank": "4 av 5 i kategorin",
-   "score": 71,
+   "score": 70,
    "score_parts": {
-    "trend": 21.4,
-    "momentum": 11.8,
-    "risk": 13.9,
+    "trend": 20.9,
+    "momentum": 11.7,
+    "risk": 13.4,
     "cost": 10,
-    "macro": 14.1,
+    "macro": 13.5,
     "macro_geo": -1.8
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 11.9 % över SMA200 – långsiktig upptrend",
+    "Kursen 10.9 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.3 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
-    "Bra riskjusterad avkastning (Sharpe 1.41)",
-    "Låg avgift (0.25%)",
-    "Medvind för kategorin (Dagligvaruaktier (XLP): 67/100)"
+    "Bra riskjusterad avkastning (Sharpe 1.33)",
+    "Låg avgift (0.25%)"
    ],
    "reasons_neg": []
   },
@@ -18478,25 +18472,25 @@
    "etf": true,
    "region": "Global",
    "currency": "EUR",
-   "price": 12.5,
+   "price": 12.39,
    "as_of": "2026-12-15",
    "sma50": 12.11,
    "sma200": 11.02,
    "above_sma50": true,
    "above_sma200": true,
-   "sma50_vs_200_pct": 9.9,
+   "sma50_vs_200_pct": 9.8,
    "cross": "golden",
-   "rsi14": 53.2,
-   "sma200_dist_pct": 13.4,
-   "sma200_slope_pct": 1.46,
-   "ret_1m": -1.1,
-   "ret_3m": 17.3,
-   "ret_6m": 17.6,
-   "ret_1y": 24.3,
-   "ret_ytd": 25.4,
+   "rsi14": 48.6,
+   "sma200_dist_pct": 12.4,
+   "sma200_slope_pct": 1.45,
+   "ret_1m": -2.0,
+   "ret_3m": 16.2,
+   "ret_6m": 16.6,
+   "ret_1y": 23.2,
+   "ret_ytd": 24.3,
    "volatility_pct": 15.1,
    "max_drawdown_pct": -9.2,
-   "sharpe": 1.45,
+   "sharpe": 1.37,
    "fee_pct": 0.18,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -18753,27 +18747,26 @@
     12.52,
     12.58,
     12.5,
-    12.5
+    12.39
    ],
    "momentum_rank": "3 av 5 i kategorin",
-   "score": 75,
+   "score": 74,
    "score_parts": {
-    "trend": 22.4,
+    "trend": 21.8,
     "momentum": 14.4,
-    "risk": 14.1,
+    "risk": 13.7,
     "cost": 10,
-    "macro": 14.1,
+    "macro": 13.5,
     "macro_geo": -1.8
    },
-   "label": "Lovande",
+   "label": "Neutral",
    "reasons_pos": [
-    "Kursen 13.4 % över SMA200 – långsiktig upptrend",
-    "SMA200 stiger (+1.5 % senaste månaden)",
+    "Kursen 12.4 % över SMA200 – långsiktig upptrend",
+    "SMA200 stiger (+1.4 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 3 av 5 i kategorin)",
-    "Bra riskjusterad avkastning (Sharpe 1.45)",
-    "Låg avgift (0.18%)",
-    "Medvind för kategorin (Dagligvaruaktier (XLP): 67/100)"
+    "Bra riskjusterad avkastning (Sharpe 1.37)",
+    "Låg avgift (0.18%)"
    ],
    "reasons_neg": []
   },
@@ -18879,25 +18872,25 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 265.85,
+   "price": 264.75,
    "as_of": "2026-12-15",
-   "sma50": 257.17,
-   "sma200": 238.43,
+   "sma50": 257.15,
+   "sma200": 238.42,
    "above_sma50": true,
    "above_sma200": true,
    "sma50_vs_200_pct": 7.9,
    "cross": "golden",
-   "rsi14": 55.9,
-   "sma200_dist_pct": 11.5,
+   "rsi14": 53.7,
+   "sma200_dist_pct": 11.0,
    "sma200_slope_pct": 0.86,
-   "ret_1m": -0.8,
-   "ret_3m": 14.9,
-   "ret_6m": 15.6,
-   "ret_1y": 17.0,
-   "ret_ytd": 16.8,
+   "ret_1m": -1.2,
+   "ret_3m": 14.4,
+   "ret_6m": 15.1,
+   "ret_1y": 16.5,
+   "ret_ytd": 16.3,
    "volatility_pct": 16.4,
    "max_drawdown_pct": -12.5,
-   "sharpe": 0.88,
+   "sharpe": 0.85,
    "fee_pct": 0.18,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -19153,25 +19146,24 @@
     264.1,
     265.9,
     266.45,
-    265.85
+    264.75
    ],
    "momentum_rank": "5 av 5 i kategorin",
-   "score": 64,
+   "score": 63,
    "score_parts": {
-    "trend": 20.7,
-    "momentum": 8.8,
-    "risk": 10.2,
+    "trend": 20.4,
+    "momentum": 8.9,
+    "risk": 10.0,
     "cost": 10,
-    "macro": 14.1,
+    "macro": 13.5,
     "macro_geo": -1.8
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 11.5 % över SMA200 – långsiktig upptrend",
+    "Kursen 11.0 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+0.9 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
-    "Låg avgift (0.18%)",
-    "Medvind för kategorin (Dagligvaruaktier (XLP): 67/100)"
+    "Låg avgift (0.18%)"
    ],
    "reasons_neg": []
   },
@@ -19277,25 +19269,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 127.14,
+   "price": 125.43,
    "as_of": "2026-12-15",
-   "sma50": 131.04,
-   "sma200": 125.07,
+   "sma50": 131.0,
+   "sma200": 125.06,
    "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 4.8,
    "cross": "golden",
-   "rsi14": 42.7,
-   "sma200_dist_pct": 1.7,
-   "sma200_slope_pct": 1.41,
-   "ret_1m": -3.4,
-   "ret_3m": -1.1,
-   "ret_6m": 0.8,
-   "ret_1y": 14.1,
-   "ret_ytd": 12.7,
-   "volatility_pct": 13.4,
+   "rsi14": 38.7,
+   "sma200_dist_pct": 0.3,
+   "sma200_slope_pct": 1.4,
+   "ret_1m": -4.8,
+   "ret_3m": -2.5,
+   "ret_6m": -0.6,
+   "ret_1y": 12.5,
+   "ret_ytd": 11.2,
+   "volatility_pct": 13.5,
    "max_drawdown_pct": -8.6,
-   "sharpe": 0.86,
+   "sharpe": 0.74,
    "fee_pct": null,
    "fee_source": null,
    "price_history_1y": [
@@ -19551,26 +19543,27 @@
     128.0,
     127.9,
     127.53,
-    127.14
+    125.43
    ],
-   "momentum_rank": "9 av 14 i kategorin",
-   "score": 43,
+   "momentum_rank": "10 av 14 i kategorin",
+   "score": 37,
    "score_parts": {
-    "trend": 12.4,
-    "momentum": 6.9,
-    "risk": 10.8,
+    "trend": 8.7,
+    "momentum": 5.1,
+    "risk": 10.1,
     "cost": 5,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
    "label": "Svag",
    "reasons_pos": [
-    "Kursen 1.7 % över SMA200 – långsiktig upptrend",
+    "Kursen 0.3 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.4 % senaste månaden)"
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Svag avkastning jämfört med andra fonder (plats 10 av 14 i kategorin)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -19676,25 +19669,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 709.02,
+   "price": 699.46,
    "as_of": "2026-12-15",
-   "sma50": 730.82,
-   "sma200": 697.49,
+   "sma50": 730.63,
+   "sma200": 697.44,
    "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 4.8,
    "cross": "golden",
-   "rsi14": 42.7,
-   "sma200_dist_pct": 1.7,
-   "sma200_slope_pct": 1.41,
-   "ret_1m": -3.5,
-   "ret_3m": -1.1,
-   "ret_6m": 0.8,
-   "ret_1y": 14.0,
-   "ret_ytd": 12.7,
-   "volatility_pct": 13.3,
+   "rsi14": 38.8,
+   "sma200_dist_pct": 0.3,
+   "sma200_slope_pct": 1.4,
+   "ret_1m": -4.8,
+   "ret_3m": -2.5,
+   "ret_6m": -0.6,
+   "ret_1y": 12.5,
+   "ret_ytd": 11.2,
+   "volatility_pct": 13.5,
    "max_drawdown_pct": -8.6,
-   "sharpe": 0.86,
+   "sharpe": 0.74,
    "fee_pct": 0.07,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -19950,28 +19943,28 @@
     713.34,
     713.62,
     711.34,
-    709.02
+    699.46
    ],
-   "momentum_rank": "10 av 14 i kategorin",
-   "score": 47,
+   "momentum_rank": "11 av 14 i kategorin",
+   "score": 41,
    "score_parts": {
-    "trend": 12.4,
-    "momentum": 5.9,
-    "risk": 10.8,
+    "trend": 8.7,
+    "momentum": 4.2,
+    "risk": 10.1,
     "cost": 10,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
    "label": "Svag",
    "reasons_pos": [
-    "Kursen 1.7 % över SMA200 – långsiktig upptrend",
+    "Kursen 0.3 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.4 % senaste månaden)",
     "Låg avgift (0.07%)"
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Svag avkastning jämfört med andra fonder (plats 10 av 14 i kategorin)",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Svag avkastning jämfört med andra fonder (plats 11 av 14 i kategorin)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -20077,25 +20070,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 1404.4,
+   "price": 1391.8,
    "as_of": "2026-12-15",
-   "sma50": 1459.17,
-   "sma200": 1423.66,
+   "sma50": 1458.92,
+   "sma200": 1423.59,
    "above_sma50": false,
    "above_sma200": false,
    "sma50_vs_200_pct": 2.5,
    "cross": "golden",
-   "rsi14": 46.6,
-   "sma200_dist_pct": -1.4,
+   "rsi14": 44.8,
+   "sma200_dist_pct": -2.2,
    "sma200_slope_pct": 1.44,
-   "ret_1m": -2.3,
-   "ret_3m": -4.6,
-   "ret_6m": -7.6,
-   "ret_1y": 15.3,
-   "ret_ytd": 12.8,
+   "ret_1m": -3.1,
+   "ret_3m": -5.4,
+   "ret_6m": -8.4,
+   "ret_1y": 14.3,
+   "ret_ytd": 11.8,
    "volatility_pct": 21.3,
    "max_drawdown_pct": -17.7,
-   "sharpe": 0.6,
+   "sharpe": 0.55,
    "fee_pct": 0.3,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -20352,16 +20345,16 @@
     1403.2,
     1410.4,
     1412.4,
-    1404.4
+    1391.8
    ],
    "momentum_rank": "12 av 14 i kategorin",
-   "score": 39,
+   "score": 38,
    "score_parts": {
-    "trend": 10.9,
+    "trend": 10.5,
     "momentum": 3.1,
-    "risk": 7.1,
+    "risk": 6.8,
     "cost": 10,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
    "label": "Svag",
@@ -20370,10 +20363,10 @@
     "Låg avgift (0.30%)"
    ],
    "reasons_neg": [
-    "Kursen 1.4 % under SMA200 – långsiktig nedtrend",
+    "Kursen 2.2 % under SMA200 – långsiktig nedtrend",
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "Svag avkastning jämfört med andra fonder (plats 12 av 14 i kategorin)",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -20479,25 +20472,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 56.76,
+   "price": 56.21,
    "as_of": "2026-12-15",
-   "sma50": 58.95,
+   "sma50": 58.93,
    "sma200": 57.5,
    "above_sma50": false,
    "above_sma200": false,
    "sma50_vs_200_pct": 2.5,
    "cross": "golden",
-   "rsi14": 46.7,
-   "sma200_dist_pct": -1.3,
-   "sma200_slope_pct": 1.46,
-   "ret_1m": -2.2,
-   "ret_3m": -4.6,
-   "ret_6m": -7.6,
-   "ret_1y": 14.5,
-   "ret_ytd": 12.9,
+   "rsi14": 44.7,
+   "sma200_dist_pct": -2.2,
+   "sma200_slope_pct": 1.45,
+   "ret_1m": -3.1,
+   "ret_3m": -5.5,
+   "ret_6m": -8.5,
+   "ret_1y": 13.4,
+   "ret_ytd": 11.8,
    "volatility_pct": 21.3,
    "max_drawdown_pct": -17.7,
-   "sharpe": 0.56,
+   "sharpe": 0.51,
    "fee_pct": 0.2,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -20753,28 +20746,28 @@
     56.67,
     57.02,
     57.06,
-    56.76
+    56.21
    ],
    "momentum_rank": "13 av 14 i kategorin",
-   "score": 38,
+   "score": 37,
    "score_parts": {
-    "trend": 11.0,
-    "momentum": 2.2,
-    "risk": 6.8,
+    "trend": 10.5,
+    "momentum": 1.9,
+    "risk": 6.5,
     "cost": 10,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
    "label": "Svag",
    "reasons_pos": [
-    "SMA200 stiger (+1.5 % senaste månaden)",
+    "SMA200 stiger (+1.4 % senaste månaden)",
     "Låg avgift (0.20%)"
    ],
    "reasons_neg": [
-    "Kursen 1.3 % under SMA200 – långsiktig nedtrend",
+    "Kursen 2.2 % under SMA200 – långsiktig nedtrend",
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "Svag avkastning jämfört med andra fonder (plats 13 av 14 i kategorin)",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -20880,25 +20873,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 194.35,
+   "price": 192.01,
    "as_of": "2026-12-15",
-   "sma50": 200.32,
-   "sma200": 191.25,
+   "sma50": 200.28,
+   "sma200": 191.24,
    "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 4.7,
    "cross": "golden",
-   "rsi14": 42.7,
-   "sma200_dist_pct": 1.6,
-   "sma200_slope_pct": 1.42,
-   "ret_1m": -3.4,
-   "ret_3m": -1.2,
-   "ret_6m": 0.8,
-   "ret_1y": 13.8,
-   "ret_ytd": 12.5,
-   "volatility_pct": 13.5,
+   "rsi14": 39.2,
+   "sma200_dist_pct": 0.4,
+   "sma200_slope_pct": 1.41,
+   "ret_1m": -4.5,
+   "ret_3m": -2.4,
+   "ret_6m": -0.4,
+   "ret_1y": 12.5,
+   "ret_ytd": 11.1,
+   "volatility_pct": 13.6,
    "max_drawdown_pct": -8.8,
-   "sharpe": 0.84,
+   "sharpe": 0.73,
    "fee_pct": 0.07,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -21154,28 +21147,28 @@
     195.82,
     195.7,
     195.15,
-    194.35
+    192.01
    ],
-   "momentum_rank": "11 av 14 i kategorin",
-   "score": 46,
+   "momentum_rank": "9 av 14 i kategorin",
+   "score": 43,
    "score_parts": {
-    "trend": 12.4,
-    "momentum": 5.0,
-    "risk": 10.7,
+    "trend": 8.8,
+    "momentum": 6.0,
+    "risk": 10.1,
     "cost": 10,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
    "label": "Svag",
    "reasons_pos": [
-    "Kursen 1.6 % över SMA200 – långsiktig upptrend",
+    "Kursen 0.4 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.4 % senaste månaden)",
     "Låg avgift (0.07%)"
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Svag avkastning jämfört med andra fonder (plats 11 av 14 i kategorin)",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Svag avkastning jämfört med andra fonder (plats 9 av 14 i kategorin)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -21281,25 +21274,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 16.4,
+   "price": 16.16,
    "as_of": "2026-12-15",
-   "sma50": 16.86,
+   "sma50": 16.85,
    "sma200": 15.89,
    "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 6.1,
    "cross": "golden",
-   "rsi14": 40.3,
-   "sma200_dist_pct": 3.2,
-   "sma200_slope_pct": 1.51,
-   "ret_1m": -4.0,
-   "ret_3m": 2.1,
-   "ret_6m": 3.4,
-   "ret_1y": 15.3,
-   "ret_ytd": 14.6,
-   "volatility_pct": 11.9,
+   "rsi14": 35.7,
+   "sma200_dist_pct": 1.7,
+   "sma200_slope_pct": 1.5,
+   "ret_1m": -5.3,
+   "ret_3m": 0.6,
+   "ret_6m": 1.9,
+   "ret_1y": 13.6,
+   "ret_ytd": 12.9,
+   "volatility_pct": 12.0,
    "max_drawdown_pct": -6.7,
-   "sharpe": 1.08,
+   "sharpe": 0.92,
    "fee_pct": 0.2,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -21555,28 +21548,27 @@
     16.55,
     16.57,
     16.46,
-    16.4
+    16.16
    ],
-   "momentum_rank": "7 av 14 i kategorin",
-   "score": 54,
+   "momentum_rank": "8 av 14 i kategorin",
+   "score": 47,
    "score_parts": {
-    "trend": 13.3,
-    "momentum": 10.6,
-    "risk": 12.0,
+    "trend": 9.6,
+    "momentum": 8.5,
+    "risk": 11.2,
     "cost": 10,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
-   "label": "Neutral",
+   "label": "Svag",
    "reasons_pos": [
-    "Kursen 3.2 % över SMA200 – långsiktig upptrend",
+    "Kursen 1.7 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.5 % senaste månaden)",
-    "Bra riskjusterad avkastning (Sharpe 1.08)",
     "Låg avgift (0.20%)"
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -21682,25 +21674,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 16.51,
+   "price": 16.34,
    "as_of": "2026-12-15",
-   "sma50": 17.31,
+   "sma50": 17.3,
    "sma200": 17.79,
    "above_sma50": false,
    "above_sma200": false,
    "sma50_vs_200_pct": -2.7,
    "cross": "death",
-   "rsi14": 47.0,
-   "sma200_dist_pct": -7.2,
+   "rsi14": 45.1,
+   "sma200_dist_pct": -8.1,
    "sma200_slope_pct": 0.98,
-   "ret_1m": -1.0,
-   "ret_3m": -10.8,
-   "ret_6m": -21.1,
-   "ret_1y": 12.4,
-   "ret_ytd": 10.8,
-   "volatility_pct": 29.8,
+   "ret_1m": -2.0,
+   "ret_3m": -11.7,
+   "ret_6m": -21.9,
+   "ret_1y": 11.2,
+   "ret_ytd": 9.6,
+   "volatility_pct": 29.9,
    "max_drawdown_pct": -29.5,
-   "sharpe": 0.33,
+   "sharpe": 0.29,
    "fee_pct": 0.2,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -21956,16 +21948,16 @@
     16.75,
     16.62,
     16.61,
-    16.51
+    16.34
    ],
    "momentum_rank": "14 av 14 i kategorin",
-   "score": 27,
+   "score": 26,
    "score_parts": {
     "trend": 6.6,
     "momentum": 0.1,
-    "risk": 2.0,
+    "risk": 1.8,
     "cost": 10,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
    "label": "Svag",
@@ -21974,12 +21966,12 @@
     "Låg avgift (0.20%)"
    ],
    "reasons_neg": [
-    "Kursen 7.2 % under SMA200 – långsiktig nedtrend",
+    "Kursen 8.1 % under SMA200 – långsiktig nedtrend",
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "SMA50 under SMA200 (death cross-läge)",
     "Svag avkastning jämfört med andra fonder (plats 14 av 14 i kategorin)",
     "Stort fall från toppen senaste året (-30%)",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -22085,25 +22077,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 58.47,
+   "price": 57.44,
    "as_of": "2026-12-15",
-   "sma50": 59.71,
-   "sma200": 56.32,
+   "sma50": 59.69,
+   "sma200": 56.31,
    "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 6.0,
    "cross": "golden",
-   "rsi14": 41.7,
-   "sma200_dist_pct": 3.8,
-   "sma200_slope_pct": 1.6,
-   "ret_1m": -3.4,
-   "ret_3m": 1.7,
-   "ret_6m": 2.9,
-   "ret_1y": 20.0,
-   "ret_ytd": 19.6,
-   "volatility_pct": 11.8,
+   "rsi14": 36.0,
+   "sma200_dist_pct": 2.0,
+   "sma200_slope_pct": 1.59,
+   "ret_1m": -5.1,
+   "ret_3m": -0.1,
+   "ret_6m": 1.1,
+   "ret_1y": 17.9,
+   "ret_ytd": 17.5,
+   "volatility_pct": 12.0,
    "max_drawdown_pct": -6.2,
-   "sharpe": 1.49,
+   "sharpe": 1.29,
    "fee_pct": 0.35,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -22359,28 +22351,27 @@
     59.16,
     59.23,
     58.69,
-    58.47
+    57.44
    ],
-   "momentum_rank": "4 av 14 i kategorin",
-   "score": 57,
+   "momentum_rank": "5 av 14 i kategorin",
+   "score": 50,
    "score_parts": {
-    "trend": 13.7,
-    "momentum": 14.1,
-    "risk": 14.3,
+    "trend": 9.8,
+    "momentum": 12.0,
+    "risk": 13.2,
     "cost": 7,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 3.8 % över SMA200 – långsiktig upptrend",
+    "Kursen 2.0 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.6 % senaste månaden)",
-    "Stark avkastning jämfört med andra fonder (plats 4 av 14 i kategorin)",
-    "Bra riskjusterad avkastning (Sharpe 1.49)"
+    "Bra riskjusterad avkastning (Sharpe 1.29)"
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -22432,7 +22423,7 @@
      "s": "BE",
      "n": "Bloom Energy Corp Class A",
      "p": 0.0041,
-     "w": null,
+     "w": "BE",
      "k": "bloomenergy"
     },
     {
@@ -22486,25 +22477,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 12.16,
+   "price": 12.01,
    "as_of": "2026-12-15",
    "sma50": 12.11,
    "sma200": 11.53,
-   "above_sma50": true,
+   "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 5.0,
    "cross": "golden",
-   "rsi14": 47.5,
-   "sma200_dist_pct": 5.4,
-   "sma200_slope_pct": 1.37,
-   "ret_1m": -0.9,
-   "ret_3m": 5.2,
-   "ret_6m": 5.4,
-   "ret_1y": 15.8,
-   "ret_ytd": 15.1,
+   "rsi14": 42.5,
+   "sma200_dist_pct": 4.2,
+   "sma200_slope_pct": 1.36,
+   "ret_1m": -2.1,
+   "ret_3m": 3.9,
+   "ret_6m": 4.1,
+   "ret_1y": 14.4,
+   "ret_ytd": 13.7,
    "volatility_pct": 12.4,
    "max_drawdown_pct": -7.7,
-   "sharpe": 1.07,
+   "sharpe": 0.96,
    "fee_pct": 0.2,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -22760,29 +22751,28 @@
     12.22,
     12.26,
     12.17,
-    12.16
+    12.01
    ],
-   "momentum_rank": "3 av 14 i kategorin",
-   "score": 64,
+   "momentum_rank": "2 av 14 i kategorin",
+   "score": 58,
    "score_parts": {
-    "trend": 18.2,
-    "momentum": 15.2,
-    "risk": 12.0,
+    "trend": 13.6,
+    "momentum": 15.1,
+    "risk": 11.4,
     "cost": 10,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 5.4 % över SMA200 – långsiktig upptrend",
+    "Kursen 4.2 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.4 % senaste månaden)",
-    "Kursen ligger över SMA50 – kortsiktig styrka",
-    "Stark avkastning jämfört med andra fonder (plats 3 av 14 i kategorin)",
-    "Bra riskjusterad avkastning (Sharpe 1.07)",
+    "Stark avkastning jämfört med andra fonder (plats 2 av 14 i kategorin)",
     "Låg avgift (0.20%)"
    ],
    "reasons_neg": [
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Kursen ligger under SMA50 – kortsiktig svaghet",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -22888,25 +22878,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 81.57,
+   "price": 80.25,
    "as_of": "2026-12-15",
-   "sma50": 82.66,
-   "sma200": 78.84,
+   "sma50": 82.64,
+   "sma200": 78.83,
    "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 4.8,
    "cross": "golden",
-   "rsi14": 40.5,
-   "sma200_dist_pct": 3.5,
-   "sma200_slope_pct": 1.49,
-   "ret_1m": -3.4,
-   "ret_3m": 1.6,
-   "ret_6m": 3.0,
-   "ret_1y": 21.0,
-   "ret_ytd": 21.5,
-   "volatility_pct": 13.5,
+   "rsi14": 35.0,
+   "sma200_dist_pct": 1.8,
+   "sma200_slope_pct": 1.48,
+   "ret_1m": -5.0,
+   "ret_3m": -0.0,
+   "ret_6m": 1.3,
+   "ret_1y": 19.0,
+   "ret_ytd": 19.5,
+   "volatility_pct": 13.6,
    "max_drawdown_pct": -6.1,
-   "sharpe": 1.37,
+   "sharpe": 1.22,
    "fee_pct": 0.3,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -23162,29 +23152,29 @@
     82.64,
     82.68,
     81.67,
-    81.57
+    80.25
    ],
-   "momentum_rank": "2 av 14 i kategorin",
-   "score": 62,
+   "momentum_rank": "3 av 14 i kategorin",
+   "score": 54,
    "score_parts": {
-    "trend": 13.4,
-    "momentum": 16.4,
-    "risk": 13.7,
+    "trend": 9.6,
+    "momentum": 14.2,
+    "risk": 12.8,
     "cost": 10,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 3.5 % över SMA200 – långsiktig upptrend",
+    "Kursen 1.8 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.5 % senaste månaden)",
-    "Stark avkastning jämfört med andra fonder (plats 2 av 14 i kategorin)",
-    "Bra riskjusterad avkastning (Sharpe 1.37)",
+    "Stark avkastning jämfört med andra fonder (plats 3 av 14 i kategorin)",
+    "Bra riskjusterad avkastning (Sharpe 1.22)",
     "Låg avgift (0.30%)"
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -23290,25 +23280,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 87.29,
+   "price": 85.72,
    "as_of": "2026-12-15",
-   "sma50": 89.41,
+   "sma50": 89.38,
    "sma200": 83.39,
    "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 7.2,
    "cross": "golden",
-   "rsi14": 41.8,
-   "sma200_dist_pct": 4.7,
-   "sma200_slope_pct": 2.4,
-   "ret_1m": -3.2,
-   "ret_3m": -1.9,
-   "ret_6m": 2.3,
-   "ret_1y": 33.7,
-   "ret_ytd": 32.0,
-   "volatility_pct": 15.0,
+   "rsi14": 36.4,
+   "sma200_dist_pct": 2.8,
+   "sma200_slope_pct": 2.39,
+   "ret_1m": -4.9,
+   "ret_3m": -3.6,
+   "ret_6m": 0.5,
+   "ret_1y": 31.3,
+   "ret_ytd": 29.6,
+   "volatility_pct": 15.1,
    "max_drawdown_pct": -6.9,
-   "sharpe": 2.09,
+   "sharpe": 1.91,
    "fee_pct": 0.2,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -23564,29 +23554,29 @@
     88.4,
     88.35,
     87.5,
-    87.29
+    85.72
    ],
    "momentum_rank": "1 av 14 i kategorin",
-   "score": 69,
+   "score": 64,
    "score_parts": {
-    "trend": 15.1,
-    "momentum": 18.3,
-    "risk": 17.7,
+    "trend": 11.2,
+    "momentum": 18.1,
+    "risk": 16.7,
     "cost": 10,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 4.7 % över SMA200 – långsiktig upptrend",
+    "Kursen 2.8 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+2.4 % senaste månaden)",
     "Stark avkastning jämfört med andra fonder (plats 1 av 14 i kategorin)",
-    "Bra riskjusterad avkastning (Sharpe 2.09)",
+    "Bra riskjusterad avkastning (Sharpe 1.91)",
     "Låg avgift (0.20%)"
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -23692,25 +23682,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 52.14,
+   "price": 51.34,
    "as_of": "2026-12-15",
-   "sma50": 53.16,
-   "sma200": 50.16,
+   "sma50": 53.15,
+   "sma200": 50.15,
    "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 6.0,
    "cross": "golden",
-   "rsi14": 40.8,
-   "sma200_dist_pct": 3.9,
-   "sma200_slope_pct": 1.32,
-   "ret_1m": -3.9,
-   "ret_3m": 2.7,
-   "ret_6m": 5.3,
-   "ret_1y": 14.3,
-   "ret_ytd": 13.5,
-   "volatility_pct": 10.1,
-   "max_drawdown_pct": -5.5,
-   "sharpe": 1.17,
+   "rsi14": 35.1,
+   "sma200_dist_pct": 2.4,
+   "sma200_slope_pct": 1.31,
+   "ret_1m": -5.4,
+   "ret_3m": 1.1,
+   "ret_6m": 3.7,
+   "ret_1y": 12.6,
+   "ret_ytd": 11.8,
+   "volatility_pct": 10.3,
+   "max_drawdown_pct": -6.0,
+   "sharpe": 0.97,
    "fee_pct": 0.33,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -23966,27 +23956,26 @@
     52.6,
     52.38,
     52.51,
-    52.14
+    51.34
    ],
-   "momentum_rank": "5 av 14 i kategorin",
-   "score": 54,
+   "momentum_rank": "6 av 14 i kategorin",
+   "score": 46,
    "score_parts": {
-    "trend": 13.4,
-    "momentum": 12.4,
-    "risk": 12.6,
+    "trend": 9.7,
+    "momentum": 10.4,
+    "risk": 11.4,
     "cost": 7,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
-   "label": "Neutral",
+   "label": "Svag",
    "reasons_pos": [
-    "Kursen 3.9 % över SMA200 – långsiktig upptrend",
-    "SMA200 stiger (+1.3 % senaste månaden)",
-    "Bra riskjusterad avkastning (Sharpe 1.17)"
+    "Kursen 2.4 % över SMA200 – långsiktig upptrend",
+    "SMA200 stiger (+1.3 % senaste månaden)"
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -24092,25 +24081,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 39.65,
+   "price": 39.22,
    "as_of": "2026-12-15",
-   "sma50": 43.44,
+   "sma50": 43.43,
    "sma200": 41.97,
    "above_sma50": false,
    "above_sma200": false,
    "sma50_vs_200_pct": 3.5,
    "cross": "golden",
-   "rsi14": 41.5,
-   "sma200_dist_pct": -5.5,
-   "sma200_slope_pct": 1.68,
-   "ret_1m": -6.4,
-   "ret_3m": -12.0,
-   "ret_6m": -10.7,
-   "ret_1y": 12.8,
-   "ret_ytd": 10.3,
-   "volatility_pct": 26.5,
+   "rsi14": 39.9,
+   "sma200_dist_pct": -6.5,
+   "sma200_slope_pct": 1.67,
+   "ret_1m": -7.4,
+   "ret_3m": -12.9,
+   "ret_6m": -11.6,
+   "ret_1y": 11.6,
+   "ret_ytd": 9.1,
+   "volatility_pct": 26.6,
    "max_drawdown_pct": -22.5,
-   "sharpe": 0.39,
+   "sharpe": 0.34,
    "fee_pct": 0.15,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -24366,16 +24355,16 @@
     40.08,
     40.01,
     40.07,
-    39.65
+    39.22
    ],
    "momentum_rank": "5 av 5 i kategorin",
-   "score": 33,
+   "score": 29,
    "score_parts": {
-    "trend": 9.4,
-    "momentum": 0.8,
-    "risk": 4.4,
+    "trend": 6.4,
+    "momentum": 0.7,
+    "risk": 4.2,
     "cost": 10,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
    "label": "Svag",
@@ -24384,10 +24373,10 @@
     "Låg avgift (0.15%)"
    ],
    "reasons_neg": [
-    "Kursen 5.5 % under SMA200 – långsiktig nedtrend",
+    "Kursen 6.5 % under SMA200 – långsiktig nedtrend",
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "Svag avkastning jämfört med andra fonder (plats 5 av 5 i kategorin)",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -24493,25 +24482,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 13.56,
+   "price": 13.27,
    "as_of": "2026-12-15",
    "sma50": 13.28,
    "sma200": 11.54,
-   "above_sma50": true,
+   "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 15.1,
    "cross": "golden",
-   "rsi14": 51.5,
-   "sma200_dist_pct": 17.5,
-   "sma200_slope_pct": 2.7,
-   "ret_1m": -2.6,
-   "ret_3m": 14.6,
-   "ret_6m": 28.4,
-   "ret_1y": 28.5,
-   "ret_ytd": 27.8,
-   "volatility_pct": 16.8,
+   "rsi14": 43.7,
+   "sma200_dist_pct": 15.0,
+   "sma200_slope_pct": 2.69,
+   "ret_1m": -4.6,
+   "ret_3m": 12.2,
+   "ret_6m": 25.7,
+   "ret_1y": 25.8,
+   "ret_ytd": 25.1,
+   "volatility_pct": 17.0,
    "max_drawdown_pct": -10.7,
-   "sharpe": 1.54,
+   "sharpe": 1.37,
    "fee_pct": 0.15,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -24767,29 +24756,29 @@
     13.55,
     13.6,
     13.52,
-    13.56
+    13.27
    ],
    "momentum_rank": "1 av 5 i kategorin",
-   "score": 77,
+   "score": 72,
    "score_parts": {
-    "trend": 24.6,
+    "trend": 20.6,
     "momentum": 19.9,
-    "risk": 14.4,
+    "risk": 13.5,
     "cost": 10,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
-   "label": "Lovande",
+   "label": "Neutral",
    "reasons_pos": [
-    "Kursen 17.5 % över SMA200 – långsiktig upptrend",
+    "Kursen 15.0 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+2.7 % senaste månaden)",
-    "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 1 av 5 i kategorin)",
-    "Bra riskjusterad avkastning (Sharpe 1.54)",
+    "Bra riskjusterad avkastning (Sharpe 1.37)",
     "Låg avgift (0.15%)"
    ],
    "reasons_neg": [
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Kursen ligger under SMA50 – kortsiktig svaghet",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -24895,25 +24884,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 14.93,
+   "price": 14.61,
    "as_of": "2026-12-15",
-   "sma50": 15.12,
+   "sma50": 15.11,
    "sma200": 14.1,
    "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 7.2,
    "cross": "golden",
-   "rsi14": 40.2,
-   "sma200_dist_pct": 5.9,
-   "sma200_slope_pct": 1.72,
-   "ret_1m": -5.3,
-   "ret_3m": 3.6,
-   "ret_6m": 7.2,
-   "ret_1y": 8.9,
-   "ret_ytd": 7.9,
-   "volatility_pct": 14.5,
+   "rsi14": 33.7,
+   "sma200_dist_pct": 3.6,
+   "sma200_slope_pct": 1.71,
+   "ret_1m": -7.3,
+   "ret_3m": 1.4,
+   "ret_6m": 4.9,
+   "ret_1y": 6.6,
+   "ret_ytd": 5.6,
+   "volatility_pct": 14.7,
    "max_drawdown_pct": -12.8,
-   "sharpe": 0.44,
+   "sharpe": 0.28,
    "fee_pct": 0.15,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -25169,27 +25158,27 @@
     15.15,
     15.08,
     14.92,
-    14.93
+    14.61
    ],
    "momentum_rank": "3 av 5 i kategorin",
-   "score": 50,
+   "score": 43,
    "score_parts": {
-    "trend": 14.9,
-    "momentum": 9.0,
-    "risk": 7.6,
+    "trend": 10.8,
+    "momentum": 7.2,
+    "risk": 6.7,
     "cost": 10,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
-   "label": "Neutral",
+   "label": "Svag",
    "reasons_pos": [
-    "Kursen 5.9 % över SMA200 – långsiktig upptrend",
+    "Kursen 3.6 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.7 % senaste månaden)",
     "Låg avgift (0.15%)"
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -25295,25 +25284,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 12.89,
+   "price": 12.69,
    "as_of": "2026-12-15",
    "sma50": 12.8,
-   "sma200": 12.8,
-   "above_sma50": true,
-   "above_sma200": true,
+   "sma200": 12.79,
+   "above_sma50": false,
+   "above_sma200": false,
    "sma50_vs_200_pct": 0.1,
    "cross": "golden",
-   "rsi14": 49.6,
-   "sma200_dist_pct": 0.8,
-   "sma200_slope_pct": 0.32,
-   "ret_1m": 0.1,
-   "ret_3m": 3.4,
-   "ret_6m": -4.2,
-   "ret_1y": 14.7,
-   "ret_ytd": 14.5,
-   "volatility_pct": 17.4,
+   "rsi14": 45.4,
+   "sma200_dist_pct": -0.8,
+   "sma200_slope_pct": 0.31,
+   "ret_1m": -1.5,
+   "ret_3m": 1.7,
+   "ret_6m": -5.7,
+   "ret_1y": 12.9,
+   "ret_ytd": 12.7,
+   "volatility_pct": 17.5,
    "max_drawdown_pct": -10.8,
-   "sharpe": 0.7,
+   "sharpe": 0.6,
    "fee_pct": 0.15,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -25569,27 +25558,27 @@
     12.92,
     12.98,
     12.89,
-    12.89
+    12.69
    ],
    "momentum_rank": "4 av 5 i kategorin",
-   "score": 48,
+   "score": 41,
    "score_parts": {
-    "trend": 14.7,
-    "momentum": 5.8,
-    "risk": 9.7,
+    "trend": 9.9,
+    "momentum": 4.3,
+    "risk": 9.1,
     "cost": 10,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
    "label": "Svag",
    "reasons_pos": [
-    "Kursen 0.8 % över SMA200 – långsiktig upptrend",
-    "Kursen ligger över SMA50 – kortsiktig styrka",
     "Låg avgift (0.15%)"
    ],
    "reasons_neg": [
+    "Kursen 0.8 % under SMA200 – långsiktig nedtrend",
+    "Kursen ligger under SMA50 – kortsiktig svaghet",
     "Svag avkastning jämfört med andra fonder (plats 4 av 5 i kategorin)",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -25695,25 +25684,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 56.41,
+   "price": 55.66,
    "as_of": "2026-12-15",
-   "sma50": 60.46,
-   "sma200": 54.67,
+   "sma50": 60.44,
+   "sma200": 54.66,
    "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 10.6,
    "cross": "golden",
-   "rsi14": 35.2,
-   "sma200_dist_pct": 3.2,
-   "sma200_slope_pct": 2.23,
-   "ret_1m": -6.9,
-   "ret_3m": -2.1,
-   "ret_6m": 16.9,
-   "ret_1y": 45.3,
-   "ret_ytd": 44.1,
-   "volatility_pct": 27.1,
+   "rsi14": 32.7,
+   "sma200_dist_pct": 1.8,
+   "sma200_slope_pct": 2.22,
+   "ret_1m": -8.2,
+   "ret_3m": -3.4,
+   "ret_6m": 15.3,
+   "ret_1y": 43.3,
+   "ret_ytd": 42.2,
+   "volatility_pct": 27.2,
    "max_drawdown_pct": -17.1,
-   "sharpe": 1.57,
+   "sharpe": 1.5,
    "fee_pct": 0.12,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -25969,29 +25958,29 @@
     59.81,
     57.08,
     56.69,
-    56.41
+    55.66
    ],
    "momentum_rank": "2 av 5 i kategorin",
-   "score": 59,
+   "score": 58,
    "score_parts": {
-    "trend": 11.2,
+    "trend": 10.5,
     "momentum": 17.3,
-    "risk": 12.7,
+    "risk": 12.3,
     "cost": 10,
-    "macro": 8.3,
+    "macro": 7.8,
     "macro_geo": -3.0
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 3.2 % över SMA200 – långsiktig upptrend",
+    "Kursen 1.8 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+2.2 % senaste månaden)",
     "Stark avkastning jämfört med andra fonder (plats 2 av 5 i kategorin)",
-    "Bra riskjusterad avkastning (Sharpe 1.57)",
+    "Bra riskjusterad avkastning (Sharpe 1.50)",
     "Låg avgift (0.12%)"
    ],
    "reasons_neg": [
     "Kursen ligger under SMA50 – kortsiktig svaghet",
-    "Motvind för kategorin (S&P 500: 32/100)",
+    "Motvind för kategorin (S&P 500: 29/100)",
     "Världsläget drar ner kategorin (-3.0 p: Fed och amerikanska långräntor -3.0)"
    ]
   },
@@ -26097,25 +26086,25 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 104.16,
+   "price": 103.7,
    "as_of": "2026-12-15",
-   "sma50": 105.14,
+   "sma50": 105.13,
    "sma200": 102.35,
    "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 2.7,
    "cross": "golden",
-   "rsi14": 42.5,
-   "sma200_dist_pct": 1.8,
+   "rsi14": 40.7,
+   "sma200_dist_pct": 1.3,
    "sma200_slope_pct": 0.66,
-   "ret_1m": -3.5,
-   "ret_3m": -0.2,
-   "ret_6m": 0.7,
-   "ret_1y": 12.7,
-   "ret_ytd": 10.8,
-   "volatility_pct": 13.5,
+   "ret_1m": -3.9,
+   "ret_3m": -0.6,
+   "ret_6m": 0.2,
+   "ret_1y": 12.2,
+   "ret_ytd": 10.3,
+   "volatility_pct": 13.6,
    "max_drawdown_pct": -9.5,
-   "sharpe": 0.76,
+   "sharpe": 0.72,
    "fee_pct": 0.2,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -26371,21 +26360,21 @@
     105.78,
     105.18,
     104.92,
-    104.16
+    103.7
    ],
    "momentum_rank": "8 av 11 i kategorin",
    "score": 49,
    "score_parts": {
-    "trend": 11.6,
-    "momentum": 5.4,
-    "risk": 10.3,
+    "trend": 11.3,
+    "momentum": 5.6,
+    "risk": 10.0,
     "cost": 10,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Svag",
    "reasons_pos": [
-    "Kursen 1.8 % över SMA200 – långsiktig upptrend",
+    "Kursen 1.3 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+0.7 % senaste månaden)",
     "Låg avgift (0.20%)"
    ],
@@ -26497,25 +26486,25 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 166.98,
+   "price": 166.3,
    "as_of": "2026-12-15",
-   "sma50": 168.75,
-   "sma200": 164.45,
+   "sma50": 168.74,
+   "sma200": 164.44,
    "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 2.6,
    "cross": "golden",
-   "rsi14": 42.6,
-   "sma200_dist_pct": 1.5,
+   "rsi14": 40.9,
+   "sma200_dist_pct": 1.1,
    "sma200_slope_pct": 0.64,
-   "ret_1m": -3.6,
-   "ret_3m": -0.4,
-   "ret_6m": 0.5,
-   "ret_1y": 12.9,
-   "ret_ytd": 10.5,
+   "ret_1m": -4.0,
+   "ret_3m": -0.8,
+   "ret_6m": 0.1,
+   "ret_1y": 12.4,
+   "ret_ytd": 10.0,
    "volatility_pct": 13.7,
    "max_drawdown_pct": -9.5,
-   "sharpe": 0.76,
+   "sharpe": 0.72,
    "fee_pct": 0.2,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -26772,21 +26761,21 @@
     169.48,
     168.74,
     168.12,
-    166.98
+    166.3
    ],
    "momentum_rank": "9 av 11 i kategorin",
-   "score": 48,
+   "score": 47,
    "score_parts": {
-    "trend": 11.4,
-    "momentum": 4.2,
-    "risk": 10.3,
+    "trend": 11.2,
+    "momentum": 4.5,
+    "risk": 10.0,
     "cost": 10,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Svag",
    "reasons_pos": [
-    "Kursen 1.5 % över SMA200 – långsiktig upptrend",
+    "Kursen 1.1 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+0.6 % senaste månaden)",
     "Låg avgift (0.20%)"
    ],
@@ -26898,25 +26887,25 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 236.2,
+   "price": 235.45,
    "as_of": "2026-12-15",
-   "sma50": 240.94,
+   "sma50": 240.92,
    "sma200": 238.43,
    "above_sma50": false,
    "above_sma200": false,
-   "sma50_vs_200_pct": 1.1,
+   "sma50_vs_200_pct": 1.0,
    "cross": "golden",
-   "rsi14": 42.0,
-   "sma200_dist_pct": -0.9,
+   "rsi14": 40.9,
+   "sma200_dist_pct": -1.2,
    "sma200_slope_pct": 0.37,
-   "ret_1m": -4.8,
-   "ret_3m": -4.1,
-   "ret_6m": -3.7,
-   "ret_1y": 7.7,
-   "ret_ytd": 6.8,
+   "ret_1m": -5.1,
+   "ret_3m": -4.4,
+   "ret_6m": -4.1,
+   "ret_1y": 7.3,
+   "ret_ytd": 6.4,
    "volatility_pct": 17.0,
    "max_drawdown_pct": -10.9,
-   "sharpe": 0.3,
+   "sharpe": 0.28,
    "fee_pct": 0.1,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -27172,16 +27161,16 @@
     239.65,
     237.9,
     238.0,
-    236.2
+    235.45
    ],
    "momentum_rank": "10 av 11 i kategorin",
    "score": 41,
    "score_parts": {
-    "trend": 9.9,
+    "trend": 9.7,
     "momentum": 2.0,
-    "risk": 7.4,
+    "risk": 7.3,
     "cost": 10,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Svag",
@@ -27189,7 +27178,7 @@
     "Låg avgift (0.10%)"
    ],
    "reasons_neg": [
-    "Kursen 0.9 % under SMA200 – långsiktig nedtrend",
+    "Kursen 1.2 % under SMA200 – långsiktig nedtrend",
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "Svag avkastning jämfört med andra fonder (plats 10 av 11 i kategorin)",
     "Världsläget drar ner kategorin (-2.5 p: ECB-räntehöjning -2.5)"
@@ -27297,25 +27286,25 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 79.15,
+   "price": 78.57,
    "as_of": "2026-12-15",
-   "sma50": 78.98,
+   "sma50": 78.97,
    "sma200": 76.11,
-   "above_sma50": true,
+   "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 3.8,
    "cross": "golden",
-   "rsi14": 45.3,
-   "sma200_dist_pct": 4.0,
+   "rsi14": 42.1,
+   "sma200_dist_pct": 3.2,
    "sma200_slope_pct": 1.13,
-   "ret_1m": -2.8,
-   "ret_3m": 0.1,
-   "ret_6m": 4.6,
-   "ret_1y": 20.1,
-   "ret_ytd": 17.8,
-   "volatility_pct": 14.2,
+   "ret_1m": -3.5,
+   "ret_3m": -0.6,
+   "ret_6m": 3.8,
+   "ret_1y": 19.2,
+   "ret_ytd": 17.0,
+   "volatility_pct": 14.3,
    "max_drawdown_pct": -9.3,
-   "sharpe": 1.24,
+   "sharpe": 1.17,
    "fee_pct": 0.2,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -27572,28 +27561,28 @@
     80.21,
     79.59,
     79.65,
-    79.15
+    78.57
    ],
    "momentum_rank": "2 av 11 i kategorin",
-   "score": 68,
+   "score": 62,
    "score_parts": {
-    "trend": 17.3,
-    "momentum": 15.6,
-    "risk": 12.9,
+    "trend": 12.9,
+    "momentum": 15.5,
+    "risk": 12.6,
     "cost": 10,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 4.0 % över SMA200 – långsiktig upptrend",
+    "Kursen 3.2 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.1 % senaste månaden)",
-    "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 2 av 11 i kategorin)",
-    "Bra riskjusterad avkastning (Sharpe 1.24)",
+    "Bra riskjusterad avkastning (Sharpe 1.17)",
     "Låg avgift (0.20%)"
    ],
    "reasons_neg": [
+    "Kursen ligger under SMA50 – kortsiktig svaghet",
     "Världsläget drar ner kategorin (-2.5 p: ECB-räntehöjning -2.5)"
    ]
   },
@@ -27699,7 +27688,7 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 12.37,
+   "price": 12.31,
    "as_of": "2026-12-15",
    "sma50": 12.39,
    "sma200": 11.93,
@@ -27707,17 +27696,17 @@
    "above_sma200": true,
    "sma50_vs_200_pct": 3.8,
    "cross": "golden",
-   "rsi14": 44.4,
-   "sma200_dist_pct": 3.6,
+   "rsi14": 42.1,
+   "sma200_dist_pct": 3.2,
    "sma200_slope_pct": 0.78,
-   "ret_1m": -2.2,
-   "ret_3m": 3.3,
-   "ret_6m": 3.5,
-   "ret_1y": 13.1,
-   "ret_ytd": 11.0,
+   "ret_1m": -2.6,
+   "ret_3m": 2.8,
+   "ret_6m": 3.1,
+   "ret_1y": 12.6,
+   "ret_ytd": 10.5,
    "volatility_pct": 12.0,
    "max_drawdown_pct": -8.4,
-   "sharpe": 0.88,
+   "sharpe": 0.84,
    "fee_pct": 0.25,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -27974,21 +27963,21 @@
     12.52,
     12.47,
     12.43,
-    12.37
+    12.31
    ],
-   "momentum_rank": "4 av 11 i kategorin",
-   "score": 57,
+   "momentum_rank": "5 av 11 i kategorin",
+   "score": 55,
    "score_parts": {
-    "trend": 12.6,
-    "momentum": 11.6,
-    "risk": 10.9,
+    "trend": 12.4,
+    "momentum": 10.6,
+    "risk": 10.7,
     "cost": 10,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 3.6 % över SMA200 – långsiktig upptrend",
+    "Kursen 3.2 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+0.8 % senaste månaden)",
     "Låg avgift (0.25%)"
    ],
@@ -28099,7 +28088,7 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 14.83,
+   "price": 14.77,
    "as_of": "2026-12-15",
    "sma50": 15.46,
    "sma200": 15.53,
@@ -28107,17 +28096,17 @@
    "above_sma200": false,
    "sma50_vs_200_pct": -0.4,
    "cross": "death",
-   "rsi14": 36.8,
-   "sma200_dist_pct": -4.5,
+   "rsi14": 35.6,
+   "sma200_dist_pct": -4.9,
    "sma200_slope_pct": -0.16,
-   "ret_1m": -5.9,
-   "ret_3m": -6.6,
-   "ret_6m": -7.5,
-   "ret_1y": 4.5,
-   "ret_ytd": 1.8,
+   "ret_1m": -6.3,
+   "ret_3m": -7.0,
+   "ret_6m": -7.9,
+   "ret_1y": 4.0,
+   "ret_ytd": 1.4,
    "volatility_pct": 17.9,
    "max_drawdown_pct": -11.7,
-   "sharpe": 0.11,
+   "sharpe": 0.09,
    "fee_pct": 0.25,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -28374,16 +28363,16 @@
     15.19,
     14.98,
     14.94,
-    14.83
+    14.77
    ],
    "momentum_rank": "11 av 11 i kategorin",
-   "score": 31,
+   "score": 30,
    "score_parts": {
-    "trend": 2.5,
+    "trend": 2.3,
     "momentum": 0.6,
-    "risk": 6.1,
+    "risk": 6.0,
     "cost": 10,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Svag",
@@ -28391,7 +28380,7 @@
     "Låg avgift (0.25%)"
    ],
    "reasons_neg": [
-    "Kursen 4.5 % under SMA200 – långsiktig nedtrend",
+    "Kursen 4.9 % under SMA200 – långsiktig nedtrend",
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "SMA50 under SMA200 (death cross-läge)",
     "Svag avkastning jämfört med andra fonder (plats 11 av 11 i kategorin)",
@@ -28500,7 +28489,7 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 13.63,
+   "price": 13.55,
    "as_of": "2026-12-15",
    "sma50": 13.64,
    "sma200": 13.44,
@@ -28508,17 +28497,17 @@
    "above_sma200": true,
    "sma50_vs_200_pct": 1.5,
    "cross": "golden",
-   "rsi14": 44.6,
-   "sma200_dist_pct": 1.4,
+   "rsi14": 42.4,
+   "sma200_dist_pct": 0.8,
    "sma200_slope_pct": 0.73,
-   "ret_1m": -3.1,
-   "ret_3m": -2.0,
-   "ret_6m": -0.6,
-   "ret_1y": 16.6,
-   "ret_ytd": 14.5,
-   "volatility_pct": 15.0,
+   "ret_1m": -3.6,
+   "ret_3m": -2.5,
+   "ret_6m": -1.1,
+   "ret_1y": 16.0,
+   "ret_ytd": 13.9,
+   "volatility_pct": 15.1,
    "max_drawdown_pct": -10.0,
-   "sharpe": 0.94,
+   "sharpe": 0.89,
    "fee_pct": 0.25,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -28774,21 +28763,21 @@
     13.82,
     13.74,
     13.73,
-    13.63
+    13.55
    ],
    "momentum_rank": "6 av 11 i kategorin",
-   "score": 53,
+   "score": 52,
    "score_parts": {
-    "trend": 11.5,
-    "momentum": 8.4,
-    "risk": 11.3,
+    "trend": 11.2,
+    "momentum": 8.5,
+    "risk": 11.0,
     "cost": 10,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 1.4 % över SMA200 – långsiktig upptrend",
+    "Kursen 0.8 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+0.7 % senaste månaden)",
     "Låg avgift (0.25%)"
    ],
@@ -28899,7 +28888,7 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 7.38,
+   "price": 7.35,
    "as_of": "2026-12-15",
    "sma50": 7.42,
    "sma200": 6.98,
@@ -28907,17 +28896,17 @@
    "above_sma200": true,
    "sma50_vs_200_pct": 6.3,
    "cross": "golden",
-   "rsi14": 41.3,
-   "sma200_dist_pct": 5.8,
+   "rsi14": 39.0,
+   "sma200_dist_pct": 5.4,
    "sma200_slope_pct": 1.35,
-   "ret_1m": -3.6,
-   "ret_3m": 3.6,
-   "ret_6m": 7.4,
-   "ret_1y": 18.0,
-   "ret_ytd": 16.5,
+   "ret_1m": -4.0,
+   "ret_3m": 3.2,
+   "ret_6m": 7.0,
+   "ret_1y": 17.5,
+   "ret_ytd": 16.0,
    "volatility_pct": 11.1,
    "max_drawdown_pct": -8.2,
-   "sharpe": 1.4,
+   "sharpe": 1.35,
    "fee_pct": 0.28,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -29174,24 +29163,24 @@
     7.47,
     7.43,
     7.43,
-    7.38
+    7.35
    ],
    "momentum_rank": "1 av 11 i kategorin",
-   "score": 67,
+   "score": 64,
    "score_parts": {
-    "trend": 14.4,
+    "trend": 11.2,
     "momentum": 17.4,
-    "risk": 13.8,
+    "risk": 13.6,
     "cost": 10,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 5.8 % över SMA200 – långsiktig upptrend",
+    "Kursen 5.4 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.4 % senaste månaden)",
     "Stark avkastning jämfört med andra fonder (plats 1 av 11 i kategorin)",
-    "Bra riskjusterad avkastning (Sharpe 1.40)",
+    "Bra riskjusterad avkastning (Sharpe 1.35)",
     "Låg avgift (0.28%)"
    ],
    "reasons_neg": [
@@ -29301,25 +29290,25 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 74.41,
+   "price": 74.2,
    "as_of": "2026-12-15",
-   "sma50": 74.77,
+   "sma50": 74.76,
    "sma200": 72.94,
    "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 2.5,
    "cross": "golden",
-   "rsi14": 46.1,
-   "sma200_dist_pct": 2.0,
-   "sma200_slope_pct": 0.51,
-   "ret_1m": -2.1,
-   "ret_3m": -0.1,
-   "ret_6m": 2.2,
-   "ret_1y": 12.4,
-   "ret_ytd": 9.3,
+   "rsi14": 44.8,
+   "sma200_dist_pct": 1.7,
+   "sma200_slope_pct": 0.5,
+   "ret_1m": -2.4,
+   "ret_3m": -0.4,
+   "ret_6m": 1.9,
+   "ret_1y": 12.1,
+   "ret_ytd": 9.0,
    "volatility_pct": 14.0,
    "max_drawdown_pct": -9.7,
-   "sharpe": 0.71,
+   "sharpe": 0.68,
    "fee_pct": 0.3,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -29575,22 +29564,21 @@
     75.12,
     74.83,
     74.82,
-    74.41
+    74.2
    ],
    "momentum_rank": "7 av 11 i kategorin",
    "score": 50,
    "score_parts": {
-    "trend": 11.5,
-    "momentum": 7.1,
-    "risk": 10.0,
+    "trend": 11.3,
+    "momentum": 7.4,
+    "risk": 9.8,
     "cost": 10,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 2.0 % över SMA200 – långsiktig upptrend",
-    "SMA200 stiger (+0.5 % senaste månaden)",
+    "Kursen 1.7 % över SMA200 – långsiktig upptrend",
     "Låg avgift (0.30%)"
    ],
    "reasons_neg": [
@@ -29700,7 +29688,7 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 25.79,
+   "price": 25.75,
    "as_of": "2026-12-15",
    "sma50": 25.95,
    "sma200": 25.09,
@@ -29708,17 +29696,17 @@
    "above_sma200": true,
    "sma50_vs_200_pct": 3.4,
    "cross": "golden",
-   "rsi14": 45.7,
-   "sma200_dist_pct": 2.8,
+   "rsi14": 44.8,
+   "sma200_dist_pct": 2.6,
    "sma200_slope_pct": 0.68,
-   "ret_1m": -2.2,
-   "ret_3m": -0.2,
-   "ret_6m": 4.7,
-   "ret_1y": 14.4,
-   "ret_ytd": 11.5,
-   "volatility_pct": 12.7,
+   "ret_1m": -2.4,
+   "ret_3m": -0.4,
+   "ret_6m": 4.5,
+   "ret_1y": 14.2,
+   "ret_ytd": 11.3,
+   "volatility_pct": 12.8,
    "max_drawdown_pct": -8.6,
-   "sharpe": 0.93,
+   "sharpe": 0.92,
    "fee_pct": 0.38,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -29974,21 +29962,21 @@
     26.08,
     25.93,
     25.89,
-    25.79
+    25.75
    ],
-   "momentum_rank": "5 av 11 i kategorin",
+   "momentum_rank": "4 av 11 i kategorin",
    "score": 53,
    "score_parts": {
-    "trend": 12.1,
-    "momentum": 10.5,
+    "trend": 12.0,
+    "momentum": 11.7,
     "risk": 11.2,
     "cost": 7,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 2.8 % över SMA200 – långsiktig upptrend",
+    "Kursen 2.6 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+0.7 % senaste månaden)"
    ],
    "reasons_neg": [
@@ -30044,7 +30032,7 @@
      "s": "ARGX.BR",
      "n": "argenx SE",
      "p": 0.0302,
-     "w": null,
+     "w": "ARGX.BR",
      "k": "argenx"
     },
     {
@@ -30098,25 +30086,25 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 127.9,
+   "price": 126.64,
    "as_of": "2026-12-15",
-   "sma50": 122.99,
+   "sma50": 122.96,
    "sma200": 114.34,
    "above_sma50": true,
    "above_sma200": true,
-   "sma50_vs_200_pct": 7.6,
+   "sma50_vs_200_pct": 7.5,
    "cross": "golden",
-   "rsi14": 54.0,
-   "sma200_dist_pct": 11.9,
-   "sma200_slope_pct": 0.91,
-   "ret_1m": -0.2,
-   "ret_3m": 15.8,
-   "ret_6m": 16.6,
-   "ret_1y": 17.1,
-   "ret_ytd": 14.0,
+   "rsi14": 49.4,
+   "sma200_dist_pct": 10.8,
+   "sma200_slope_pct": 0.9,
+   "ret_1m": -1.2,
+   "ret_3m": 14.7,
+   "ret_6m": 15.4,
+   "ret_1y": 15.9,
+   "ret_ytd": 12.9,
    "volatility_pct": 17.4,
    "max_drawdown_pct": -12.6,
-   "sharpe": 0.84,
+   "sharpe": 0.77,
    "fee_pct": 0.46,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -30191,7 +30179,7 @@
     108.23,
     108.31,
     109.61,
-    109.62,
+    109.63,
     111.61,
     112.11,
     109.49,
@@ -30373,21 +30361,21 @@
     128.3,
     128.74,
     127.44,
-    127.9
+    126.64
    ],
    "momentum_rank": "1 av 7 i kategorin",
-   "score": 68,
+   "score": 67,
    "score_parts": {
-    "trend": 20.9,
-    "momentum": 18.9,
-    "risk": 9.9,
+    "trend": 20.4,
+    "momentum": 18.8,
+    "risk": 9.5,
     "cost": 7,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 11.9 % över SMA200 – långsiktig upptrend",
+    "Kursen 10.8 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+0.9 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 1 av 7 i kategorin)"
@@ -30498,7 +30486,7 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 113.14,
+   "price": 112.98,
    "as_of": "2026-12-15",
    "sma50": 113.2,
    "sma200": 114.27,
@@ -30506,14 +30494,14 @@
    "above_sma200": false,
    "sma50_vs_200_pct": -0.9,
    "cross": "death",
-   "rsi14": 48.9,
-   "sma200_dist_pct": -1.0,
+   "rsi14": 48.4,
+   "sma200_dist_pct": -1.1,
    "sma200_slope_pct": -0.14,
-   "ret_1m": -1.0,
-   "ret_3m": -3.2,
-   "ret_6m": -3.7,
-   "ret_1y": 8.9,
-   "ret_ytd": 7.2,
+   "ret_1m": -1.2,
+   "ret_3m": -3.4,
+   "ret_6m": -3.8,
+   "ret_1y": 8.8,
+   "ret_ytd": 7.0,
    "volatility_pct": 21.3,
    "max_drawdown_pct": -13.3,
    "sharpe": 0.3,
@@ -30773,22 +30761,22 @@
     115.12,
     114.56,
     114.12,
-    113.14
+    112.98
    ],
    "momentum_rank": "4 av 7 i kategorin",
    "score": 39,
    "score_parts": {
     "trend": 7.2,
-    "momentum": 6.2,
+    "momentum": 6.5,
     "risk": 6.7,
     "cost": 7,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Svag",
    "reasons_pos": [],
    "reasons_neg": [
-    "Kursen 1.0 % under SMA200 – långsiktig nedtrend",
+    "Kursen 1.1 % under SMA200 – långsiktig nedtrend",
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "SMA50 under SMA200 (death cross-läge)",
     "Världsläget drar ner kategorin (-2.5 p: ECB-räntehöjning -2.5)"
@@ -30896,7 +30884,7 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 88.68,
+   "price": 88.61,
    "as_of": "2026-12-15",
    "sma50": 94.46,
    "sma200": 92.78,
@@ -30904,14 +30892,14 @@
    "above_sma200": false,
    "sma50_vs_200_pct": 1.8,
    "cross": "golden",
-   "rsi14": 41.1,
-   "sma200_dist_pct": -4.4,
+   "rsi14": 40.9,
+   "sma200_dist_pct": -4.5,
    "sma200_slope_pct": 0.97,
-   "ret_1m": -7.2,
-   "ret_3m": -6.1,
-   "ret_6m": -12.5,
-   "ret_1y": 12.3,
-   "ret_ytd": 11.2,
+   "ret_1m": -7.3,
+   "ret_3m": -6.2,
+   "ret_6m": -12.6,
+   "ret_1y": 12.2,
+   "ret_ytd": 11.1,
    "volatility_pct": 26.6,
    "max_drawdown_pct": -17.3,
    "sharpe": 0.37,
@@ -31171,16 +31159,16 @@
     88.96,
     89.3,
     89.47,
-    88.68
+    88.61
    ],
    "momentum_rank": "5 av 7 i kategorin",
-   "score": 38,
+   "score": 37,
    "score_parts": {
-    "trend": 8.9,
+    "trend": 8.8,
     "momentum": 4.2,
     "risk": 5.9,
     "cost": 7,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Svag",
@@ -31188,7 +31176,7 @@
     "SMA200 stiger (+1.0 % senaste månaden)"
    ],
    "reasons_neg": [
-    "Kursen 4.4 % under SMA200 – långsiktig nedtrend",
+    "Kursen 4.5 % under SMA200 – långsiktig nedtrend",
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "Svag avkastning jämfört med andra fonder (plats 5 av 7 i kategorin)",
     "Världsläget drar ner kategorin (-2.5 p: ECB-räntehöjning -2.5)"
@@ -31296,7 +31284,7 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 56.51,
+   "price": 56.37,
    "as_of": "2026-12-15",
    "sma50": 56.31,
    "sma200": 52.47,
@@ -31304,17 +31292,17 @@
    "above_sma200": true,
    "sma50_vs_200_pct": 7.3,
    "cross": "golden",
-   "rsi14": 43.6,
-   "sma200_dist_pct": 7.7,
+   "rsi14": 42.7,
+   "sma200_dist_pct": 7.4,
    "sma200_slope_pct": 2.03,
-   "ret_1m": -3.7,
-   "ret_3m": 2.4,
-   "ret_6m": 9.9,
-   "ret_1y": 17.8,
-   "ret_ytd": 15.0,
-   "volatility_pct": 14.9,
+   "ret_1m": -3.9,
+   "ret_3m": 2.1,
+   "ret_6m": 9.7,
+   "ret_1y": 17.5,
+   "ret_ytd": 14.7,
+   "volatility_pct": 15.0,
    "max_drawdown_pct": -7.4,
-   "sharpe": 1.03,
+   "sharpe": 1.01,
    "fee_pct": 0.46,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -31571,25 +31559,25 @@
     57.89,
     56.76,
     56.8,
-    56.51
+    56.37
    ],
    "momentum_rank": "3 av 7 i kategorin",
-   "score": 65,
+   "score": 64,
    "score_parts": {
-    "trend": 20.2,
-    "momentum": 14.3,
-    "risk": 11.8,
+    "trend": 20.0,
+    "momentum": 14.2,
+    "risk": 11.7,
     "cost": 7,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 7.7 % över SMA200 – långsiktig upptrend",
+    "Kursen 7.4 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+2.0 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 3 av 7 i kategorin)",
-    "Bra riskjusterad avkastning (Sharpe 1.03)"
+    "Bra riskjusterad avkastning (Sharpe 1.01)"
    ],
    "reasons_neg": [
     "Världsläget drar ner kategorin (-2.5 p: ECB-räntehöjning -2.5)"
@@ -31697,7 +31685,7 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 59.96,
+   "price": 59.85,
    "as_of": "2026-12-15",
    "sma50": 58.3,
    "sma200": 56.55,
@@ -31705,17 +31693,17 @@
    "above_sma200": true,
    "sma50_vs_200_pct": 3.1,
    "cross": "golden",
-   "rsi14": 55.4,
-   "sma200_dist_pct": 6.0,
+   "rsi14": 54.3,
+   "sma200_dist_pct": 5.8,
    "sma200_slope_pct": 0.77,
-   "ret_1m": 0.2,
-   "ret_3m": 8.1,
-   "ret_6m": 6.5,
-   "ret_1y": 25.1,
-   "ret_ytd": 22.5,
+   "ret_1m": -0.0,
+   "ret_3m": 7.9,
+   "ret_6m": 6.3,
+   "ret_1y": 24.9,
+   "ret_ytd": 22.3,
    "volatility_pct": 16.2,
    "max_drawdown_pct": -9.3,
-   "sharpe": 1.4,
+   "sharpe": 1.38,
    "fee_pct": 0.46,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -31972,25 +31960,25 @@
     60.48,
     59.89,
     59.88,
-    59.96
+    59.85
    ],
    "momentum_rank": "2 av 7 i kategorin",
    "score": 67,
    "score_parts": {
-    "trend": 17.8,
+    "trend": 17.7,
     "momentum": 16.9,
-    "risk": 13.8,
+    "risk": 13.7,
     "cost": 7,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 6.0 % över SMA200 – långsiktig upptrend",
+    "Kursen 5.8 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+0.8 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 2 av 7 i kategorin)",
-    "Bra riskjusterad avkastning (Sharpe 1.40)"
+    "Bra riskjusterad avkastning (Sharpe 1.38)"
    ],
    "reasons_neg": [
     "Världsläget drar ner kategorin (-2.5 p: ECB-räntehöjning -2.5)"
@@ -32098,25 +32086,25 @@
    "etf": true,
    "region": "Europa",
    "currency": "EUR",
-   "price": 68.98,
+   "price": 68.32,
    "as_of": "2026-12-15",
-   "sma50": 74.8,
+   "sma50": 74.79,
    "sma200": 79.21,
    "above_sma50": false,
    "above_sma200": false,
    "sma50_vs_200_pct": -5.6,
    "cross": "death",
-   "rsi14": 39.1,
-   "sma200_dist_pct": -12.9,
-   "sma200_slope_pct": -1.05,
-   "ret_1m": -6.9,
-   "ret_3m": -18.6,
-   "ret_6m": -16.1,
-   "ret_1y": 11.4,
-   "ret_ytd": 4.4,
+   "rsi14": 37.5,
+   "sma200_dist_pct": -13.7,
+   "sma200_slope_pct": -1.06,
+   "ret_1m": -7.8,
+   "ret_3m": -19.3,
+   "ret_6m": -16.9,
+   "ret_1y": 10.3,
+   "ret_ytd": 3.4,
    "volatility_pct": 30.8,
    "max_drawdown_pct": -27.2,
-   "sharpe": 0.29,
+   "sharpe": 0.25,
    "fee_pct": 0.46,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -32373,22 +32361,22 @@
     71.67,
     71.2,
     69.23,
-    68.98
+    68.32
    ],
    "momentum_rank": "7 av 7 i kategorin",
    "score": 22,
    "score_parts": {
     "trend": 1.1,
     "momentum": 0.0,
-    "risk": 2.5,
+    "risk": 2.2,
     "cost": 7,
-    "macro": 11.7,
+    "macro": 11.6,
     "macro_geo": -2.5
    },
    "label": "Svag",
    "reasons_pos": [],
    "reasons_neg": [
-    "Kursen 12.9 % under SMA200 – långsiktig nedtrend",
+    "Kursen 13.7 % under SMA200 – långsiktig nedtrend",
     "SMA200 faller (-1.1 % senaste månaden)",
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "SMA50 under SMA200 (death cross-läge)",
@@ -32417,25 +32405,25 @@
    "etf": true,
    "region": "Norden",
    "currency": "SEK",
-   "price": 300.55,
+   "price": 298.0,
    "as_of": "2026-12-15",
-   "sma50": 300.86,
-   "sma200": 290.71,
+   "sma50": 300.81,
+   "sma200": 290.69,
    "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 3.5,
    "cross": "golden",
-   "rsi14": 44.8,
-   "sma200_dist_pct": 3.4,
-   "sma200_slope_pct": 1.09,
-   "ret_1m": -2.5,
-   "ret_3m": -1.0,
-   "ret_6m": 5.8,
-   "ret_1y": 15.0,
-   "ret_ytd": 13.3,
-   "volatility_pct": 15.0,
+   "rsi14": 41.6,
+   "sma200_dist_pct": 2.5,
+   "sma200_slope_pct": 1.08,
+   "ret_1m": -3.3,
+   "ret_3m": -1.8,
+   "ret_6m": 4.9,
+   "ret_1y": 14.1,
+   "ret_ytd": 12.3,
+   "volatility_pct": 15.1,
    "max_drawdown_pct": -10.8,
-   "sharpe": 0.89,
+   "sharpe": 0.82,
    "fee_pct": null,
    "fee_source": null,
    "price_history_1y": [
@@ -32689,21 +32677,21 @@
     305.6,
     302.85,
     302.65,
-    300.55
+    298.0
    ],
    "momentum_rank": "3 av 8 i kategorin",
-   "score": 54,
+   "score": 53,
    "score_parts": {
-    "trend": 12.9,
-    "momentum": 11.9,
-    "risk": 10.7,
+    "trend": 12.4,
+    "momentum": 11.6,
+    "risk": 10.4,
     "cost": 5,
-    "macro": 13.4,
+    "macro": 13.1,
     "macro_geo": -1.5
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 3.4 % över SMA200 – långsiktig upptrend",
+    "Kursen 2.5 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.1 % senaste månaden)"
    ],
    "reasons_neg": [
@@ -32812,7 +32800,7 @@
    "etf": true,
    "region": "Norden",
    "currency": "EUR",
-   "price": 53.86,
+   "price": 53.72,
    "as_of": "2026-12-15",
    "sma50": 54.52,
    "sma200": 52.93,
@@ -32820,17 +32808,17 @@
    "above_sma200": true,
    "sma50_vs_200_pct": 3.0,
    "cross": "golden",
-   "rsi14": 41.4,
-   "sma200_dist_pct": 1.7,
-   "sma200_slope_pct": 0.74,
-   "ret_1m": -3.6,
-   "ret_3m": -0.7,
-   "ret_6m": 2.2,
-   "ret_1y": 13.7,
-   "ret_ytd": 10.0,
-   "volatility_pct": 15.2,
+   "rsi14": 40.5,
+   "sma200_dist_pct": 1.5,
+   "sma200_slope_pct": 0.73,
+   "ret_1m": -3.8,
+   "ret_3m": -1.0,
+   "ret_6m": 1.9,
+   "ret_1y": 13.4,
+   "ret_ytd": 9.7,
+   "volatility_pct": 15.3,
    "max_drawdown_pct": -9.6,
-   "sharpe": 0.74,
+   "sharpe": 0.72,
    "fee_pct": 0.3,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -33087,21 +33075,21 @@
     55.17,
     54.82,
     54.35,
-    53.86
+    53.72
    ],
    "momentum_rank": "6 av 8 i kategorin",
-   "score": 52,
+   "score": 51,
    "score_parts": {
-    "trend": 11.6,
-    "momentum": 6.3,
-    "risk": 10.1,
+    "trend": 11.5,
+    "momentum": 6.5,
+    "risk": 10.0,
     "cost": 10,
-    "macro": 13.4,
+    "macro": 13.1,
     "macro_geo": -1.5
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 1.7 % över SMA200 – långsiktig upptrend",
+    "Kursen 1.5 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+0.7 % senaste månaden)",
     "Låg avgift (0.30%)"
    ],
@@ -33211,7 +33199,7 @@
    "etf": true,
    "region": "Norden",
    "currency": "EUR",
-   "price": 10.35,
+   "price": 10.32,
    "as_of": "2026-12-15",
    "sma50": 10.47,
    "sma200": 10.17,
@@ -33219,17 +33207,17 @@
    "above_sma200": true,
    "sma50_vs_200_pct": 3.0,
    "cross": "golden",
-   "rsi14": 41.5,
-   "sma200_dist_pct": 1.8,
+   "rsi14": 40.3,
+   "sma200_dist_pct": 1.5,
    "sma200_slope_pct": 0.74,
-   "ret_1m": -3.5,
-   "ret_3m": -0.5,
-   "ret_6m": 2.3,
-   "ret_1y": 13.8,
-   "ret_ytd": 10.1,
+   "ret_1m": -3.8,
+   "ret_3m": -0.8,
+   "ret_6m": 1.9,
+   "ret_1y": 13.4,
+   "ret_ytd": 9.7,
    "volatility_pct": 15.0,
    "max_drawdown_pct": -9.6,
-   "sharpe": 0.75,
+   "sharpe": 0.73,
    "fee_pct": 0.3,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -33486,21 +33474,21 @@
     10.6,
     10.53,
     10.43,
-    10.35
+    10.32
    ],
    "momentum_rank": "5 av 8 i kategorin",
    "score": 53,
    "score_parts": {
-    "trend": 11.7,
-    "momentum": 7.9,
-    "risk": 10.2,
+    "trend": 11.5,
+    "momentum": 8.0,
+    "risk": 10.1,
     "cost": 10,
-    "macro": 13.4,
+    "macro": 13.1,
     "macro_geo": -1.5
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 1.8 % över SMA200 – långsiktig upptrend",
+    "Kursen 1.5 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+0.7 % senaste månaden)",
     "Låg avgift (0.30%)"
    ],
@@ -33610,25 +33598,25 @@
    "etf": true,
    "region": "Norden",
    "currency": "EUR",
-   "price": 717.6,
+   "price": 715.2,
    "as_of": "2026-12-15",
-   "sma50": 726.37,
-   "sma200": 705.3,
+   "sma50": 726.32,
+   "sma200": 705.28,
    "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 3.0,
    "cross": "golden",
-   "rsi14": 41.6,
-   "sma200_dist_pct": 1.7,
+   "rsi14": 40.4,
+   "sma200_dist_pct": 1.4,
    "sma200_slope_pct": 0.71,
-   "ret_1m": -3.6,
-   "ret_3m": -0.6,
-   "ret_6m": 2.3,
-   "ret_1y": 12.6,
-   "ret_ytd": 9.9,
+   "ret_1m": -3.9,
+   "ret_3m": -1.0,
+   "ret_6m": 1.9,
+   "ret_1y": 12.2,
+   "ret_ytd": 9.5,
    "volatility_pct": 15.0,
    "max_drawdown_pct": -9.4,
-   "sharpe": 0.67,
+   "sharpe": 0.65,
    "fee_pct": 0.25,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -33884,21 +33872,21 @@
     735.0,
     730.5,
     723.5,
-    717.6
+    715.2
    ],
    "momentum_rank": "7 av 8 i kategorin",
    "score": 49,
    "score_parts": {
-    "trend": 11.6,
-    "momentum": 4.3,
-    "risk": 9.8,
+    "trend": 11.5,
+    "momentum": 4.5,
+    "risk": 9.6,
     "cost": 10,
-    "macro": 13.4,
+    "macro": 13.1,
     "macro_geo": -1.5
    },
    "label": "Svag",
    "reasons_pos": [
-    "Kursen 1.7 % över SMA200 – långsiktig upptrend",
+    "Kursen 1.4 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+0.7 % senaste månaden)",
     "Låg avgift (0.25%)"
    ],
@@ -33927,25 +33915,25 @@
    "etf": true,
    "region": "Norden",
    "currency": "SEK",
-   "price": 180.14,
+   "price": 179.32,
    "as_of": "2026-12-15",
-   "sma50": 177.62,
-   "sma200": 168.28,
+   "sma50": 177.61,
+   "sma200": 168.27,
    "above_sma50": true,
    "above_sma200": true,
-   "sma50_vs_200_pct": 5.6,
+   "sma50_vs_200_pct": 5.5,
    "cross": "golden",
-   "rsi14": 49.9,
-   "sma200_dist_pct": 7.0,
-   "sma200_slope_pct": 1.22,
-   "ret_1m": -1.5,
-   "ret_3m": 2.2,
-   "ret_6m": 10.9,
-   "ret_1y": 20.8,
-   "ret_ytd": 17.5,
+   "rsi14": 47.2,
+   "sma200_dist_pct": 6.6,
+   "sma200_slope_pct": 1.21,
+   "ret_1m": -2.0,
+   "ret_3m": 1.7,
+   "ret_6m": 10.4,
+   "ret_1y": 20.2,
+   "ret_ytd": 17.0,
    "volatility_pct": 10.4,
    "max_drawdown_pct": -7.1,
-   "sharpe": 1.83,
+   "sharpe": 1.77,
    "fee_pct": null,
    "fee_source": null,
    "price_history_1y": [
@@ -34199,25 +34187,25 @@
     181.24,
     180.1,
     181.4,
-    180.14
+    179.32
    ],
    "momentum_rank": "1 av 8 i kategorin",
-   "score": 72,
+   "score": 71,
    "score_parts": {
-    "trend": 18.9,
-    "momentum": 18.1,
-    "risk": 16.2,
+    "trend": 18.7,
+    "momentum": 18.2,
+    "risk": 15.9,
     "cost": 5,
-    "macro": 13.4,
+    "macro": 13.1,
     "macro_geo": -1.5
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 7.0 % över SMA200 – långsiktig upptrend",
+    "Kursen 6.6 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.2 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 1 av 8 i kategorin)",
-    "Bra riskjusterad avkastning (Sharpe 1.83)"
+    "Bra riskjusterad avkastning (Sharpe 1.77)"
    ],
    "reasons_neg": []
   },
@@ -34241,25 +34229,25 @@
    "etf": true,
    "region": null,
    "currency": "SEK",
-   "price": 767.2,
+   "price": 764.2,
    "as_of": "2026-12-15",
-   "sma50": 774.06,
-   "sma200": 752.31,
+   "sma50": 774.0,
+   "sma200": 752.3,
    "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 2.9,
    "cross": "golden",
-   "rsi14": 42.9,
-   "sma200_dist_pct": 2.0,
+   "rsi14": 41.5,
+   "sma200_dist_pct": 1.6,
    "sma200_slope_pct": 0.67,
-   "ret_1m": -2.8,
-   "ret_3m": -0.8,
-   "ret_6m": 1.9,
-   "ret_1y": 14.9,
-   "ret_ytd": 12.6,
-   "volatility_pct": 16.3,
+   "ret_1m": -3.1,
+   "ret_3m": -1.2,
+   "ret_6m": 1.5,
+   "ret_1y": 14.4,
+   "ret_ytd": 12.2,
+   "volatility_pct": 16.4,
    "max_drawdown_pct": -11.4,
-   "sharpe": 0.8,
+   "sharpe": 0.77,
    "fee_pct": null,
    "fee_source": null,
    "price_history_1y": [
@@ -34513,21 +34501,21 @@
     779.4,
     773.5,
     776.7,
-    767.2
+    764.2
    ],
    "momentum_rank": "5 av 5 i kategorin",
-   "score": 43,
+   "score": 42,
    "score_parts": {
-    "trend": 11.7,
-    "momentum": 3.7,
-    "risk": 10.1,
+    "trend": 11.5,
+    "momentum": 3.8,
+    "risk": 9.9,
     "cost": 5,
-    "macro": 12.0,
+    "macro": 11.9,
     "macro_geo": -3.0
    },
    "label": "Svag",
    "reasons_pos": [
-    "Kursen 2.0 % över SMA200 – långsiktig upptrend",
+    "Kursen 1.6 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+0.7 % senaste månaden)"
    ],
    "reasons_neg": [
@@ -34556,25 +34544,25 @@
    "etf": true,
    "region": null,
    "currency": "SEK",
-   "price": 483.6,
+   "price": 481.75,
    "as_of": "2026-12-15",
-   "sma50": 489.12,
-   "sma200": 474.64,
+   "sma50": 489.09,
+   "sma200": 474.63,
    "above_sma50": false,
    "above_sma200": true,
-   "sma50_vs_200_pct": 3.1,
+   "sma50_vs_200_pct": 3.0,
    "cross": "golden",
-   "rsi14": 42.4,
-   "sma200_dist_pct": 1.9,
+   "rsi14": 41.0,
+   "sma200_dist_pct": 1.5,
    "sma200_slope_pct": 0.69,
-   "ret_1m": -3.1,
-   "ret_3m": -1.4,
-   "ret_6m": 1.1,
-   "ret_1y": 16.8,
-   "ret_ytd": 14.6,
+   "ret_1m": -3.5,
+   "ret_3m": -1.7,
+   "ret_6m": 0.8,
+   "ret_1y": 16.3,
+   "ret_ytd": 14.1,
    "volatility_pct": 17.0,
    "max_drawdown_pct": -11.5,
-   "sharpe": 0.89,
+   "sharpe": 0.86,
    "fee_pct": null,
    "fee_source": null,
    "price_history_1y": [
@@ -34828,21 +34816,21 @@
     492.25,
     488.05,
     489.8,
-    483.6
+    481.75
    ],
    "momentum_rank": "4 av 5 i kategorin",
-   "score": 46,
+   "score": 45,
    "score_parts": {
-    "trend": 11.7,
-    "momentum": 6.4,
-    "risk": 10.5,
+    "trend": 11.5,
+    "momentum": 6.5,
+    "risk": 10.4,
     "cost": 5,
-    "macro": 12.0,
+    "macro": 11.9,
     "macro_geo": -3.0
    },
    "label": "Svag",
    "reasons_pos": [
-    "Kursen 1.9 % över SMA200 – långsiktig upptrend",
+    "Kursen 1.5 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+0.7 % senaste månaden)"
    ],
    "reasons_neg": [
@@ -34870,25 +34858,25 @@
    "etf": true,
    "region": null,
    "currency": "SEK",
-   "price": 300.35,
+   "price": 299.7,
    "as_of": "2026-12-15",
-   "sma50": 293.4,
+   "sma50": 293.38,
    "sma200": 279.35,
    "above_sma50": true,
    "above_sma200": true,
    "sma50_vs_200_pct": 5.0,
    "cross": "golden",
-   "rsi14": 54.5,
-   "sma200_dist_pct": 7.5,
+   "rsi14": 53.2,
+   "sma200_dist_pct": 7.3,
    "sma200_slope_pct": 1.02,
-   "ret_1m": 0.7,
-   "ret_3m": 4.8,
-   "ret_6m": 12.2,
-   "ret_1y": 12.5,
-   "ret_ytd": 11.0,
+   "ret_1m": 0.4,
+   "ret_3m": 4.6,
+   "ret_6m": 11.9,
+   "ret_1y": 12.3,
+   "ret_ytd": 10.7,
    "volatility_pct": 15.8,
    "max_drawdown_pct": -11.2,
-   "sharpe": 0.68,
+   "sharpe": 0.67,
    "fee_pct": null,
    "fee_source": null,
    "price_history_1y": [
@@ -35142,24 +35130,24 @@
     301.0,
     300.85,
     303.1,
-    300.35
+    299.7
    ],
    "momentum_rank": "4 av 7 i kategorin",
    "score": 61,
    "score_parts": {
-    "trend": 18.9,
+    "trend": 18.8,
     "momentum": 12.3,
     "risk": 9.4,
     "cost": 5,
-    "macro": 15.5,
+    "macro": 15.3,
     "macro_geo": -3.0
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 7.5 % över SMA200 – långsiktig upptrend",
+    "Kursen 7.3 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.0 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
-    "Medvind för kategorin (XACT Småbolag: 80/100)"
+    "Medvind för kategorin (XACT Småbolag: 79/100)"
    ],
    "reasons_neg": [
     "Världsläget drar ner kategorin (-3.0 p: ECB-räntehöjning -3.0)"
@@ -35267,25 +35255,25 @@
    "etf": true,
    "region": "Norden",
    "currency": "DKK",
-   "price": 217.9,
+   "price": 216.15,
    "as_of": "2026-12-15",
-   "sma50": 216.85,
-   "sma200": 203.26,
-   "above_sma50": true,
+   "sma50": 216.82,
+   "sma200": 203.25,
+   "above_sma50": false,
    "above_sma200": true,
    "sma50_vs_200_pct": 6.7,
    "cross": "golden",
-   "rsi14": 45.3,
-   "sma200_dist_pct": 7.2,
-   "sma200_slope_pct": 1.23,
-   "ret_1m": -3.0,
-   "ret_3m": 3.9,
-   "ret_6m": 10.3,
-   "ret_1y": 12.9,
-   "ret_ytd": 10.2,
-   "volatility_pct": 16.4,
+   "rsi14": 42.4,
+   "sma200_dist_pct": 6.3,
+   "sma200_slope_pct": 1.22,
+   "ret_1m": -3.8,
+   "ret_3m": 3.0,
+   "ret_6m": 9.4,
+   "ret_1y": 12.0,
+   "ret_ytd": 9.3,
+   "volatility_pct": 16.5,
    "max_drawdown_pct": -15.8,
-   "sharpe": 0.66,
+   "sharpe": 0.6,
    "fee_pct": null,
    "fee_source": null,
    "price_history_1y": [
@@ -35538,26 +35526,27 @@
     222.8,
     220.25,
     218.3,
-    217.9
+    216.15
    ],
    "momentum_rank": "2 av 8 i kategorin",
-   "score": 60,
+   "score": 55,
    "score_parts": {
-    "trend": 19.0,
-    "momentum": 15.1,
-    "risk": 8.0,
+    "trend": 14.5,
+    "momentum": 14.9,
+    "risk": 7.6,
     "cost": 5,
-    "macro": 13.4,
+    "macro": 13.1,
     "macro_geo": -1.5
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 7.2 % över SMA200 – långsiktig upptrend",
+    "Kursen 6.3 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.2 % senaste månaden)",
-    "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 2 av 8 i kategorin)"
    ],
-   "reasons_neg": []
+   "reasons_neg": [
+    "Kursen ligger under SMA50 – kortsiktig svaghet"
+   ]
   },
   {
    "top_holdings": [
@@ -35661,7 +35650,7 @@
    "etf": true,
    "region": "Norden",
    "currency": "EUR",
-   "price": 36.91,
+   "price": 36.78,
    "as_of": "2026-12-15",
    "sma50": 36.76,
    "sma200": 35.26,
@@ -35669,17 +35658,17 @@
    "above_sma200": true,
    "sma50_vs_200_pct": 4.3,
    "cross": "golden",
-   "rsi14": 45.1,
-   "sma200_dist_pct": 4.7,
+   "rsi14": 43.4,
+   "sma200_dist_pct": 4.3,
    "sma200_slope_pct": 0.91,
-   "ret_1m": -2.3,
-   "ret_3m": 2.9,
-   "ret_6m": 7.1,
-   "ret_1y": 9.7,
-   "ret_ytd": 6.6,
+   "ret_1m": -2.6,
+   "ret_3m": 2.6,
+   "ret_6m": 6.7,
+   "ret_1y": 9.3,
+   "ret_ytd": 6.2,
    "volatility_pct": 15.0,
    "max_drawdown_pct": -13.1,
-   "sharpe": 0.48,
+   "sharpe": 0.45,
    "fee_pct": 0.15,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -35936,21 +35925,21 @@
     37.41,
     37.37,
     37.12,
-    36.91
+    36.78
    ],
    "momentum_rank": "4 av 8 i kategorin",
    "score": 58,
    "score_parts": {
-    "trend": 17.3,
-    "momentum": 9.9,
-    "risk": 7.8,
+    "trend": 17.1,
+    "momentum": 10.1,
+    "risk": 7.6,
     "cost": 10,
-    "macro": 13.4,
+    "macro": 13.1,
     "macro_geo": -1.5
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 4.7 % över SMA200 – långsiktig upptrend",
+    "Kursen 4.3 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+0.9 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Låg avgift (0.15%)"
@@ -36059,25 +36048,25 @@
    "etf": true,
    "region": "Norden",
    "currency": "EUR",
-   "price": 95.79,
+   "price": 95.28,
    "as_of": "2026-12-15",
-   "sma50": 97.99,
-   "sma200": 97.97,
+   "sma50": 97.98,
+   "sma200": 97.96,
    "above_sma50": false,
    "above_sma200": false,
    "sma50_vs_200_pct": 0.0,
    "cross": "golden",
-   "rsi14": 44.5,
-   "sma200_dist_pct": -2.2,
+   "rsi14": 42.9,
+   "sma200_dist_pct": -2.7,
    "sma200_slope_pct": 0.47,
-   "ret_1m": -3.6,
-   "ret_3m": -7.7,
-   "ret_6m": -3.3,
-   "ret_1y": 12.7,
-   "ret_ytd": 9.9,
+   "ret_1m": -4.1,
+   "ret_3m": -8.2,
+   "ret_6m": -3.8,
+   "ret_1y": 12.1,
+   "ret_ytd": 9.3,
    "volatility_pct": 16.4,
    "max_drawdown_pct": -11.4,
-   "sharpe": 0.62,
+   "sharpe": 0.59,
    "fee_pct": 0.17,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -36331,16 +36320,16 @@
     96.8,
     95.58,
     96.49,
-    95.79
+    95.28
    ],
    "momentum_rank": "8 av 8 i kategorin",
-   "score": 43,
+   "score": 42,
    "score_parts": {
-    "trend": 9.4,
-    "momentum": 1.3,
-    "risk": 9.1,
+    "trend": 9.1,
+    "momentum": 1.2,
+    "risk": 8.9,
     "cost": 10,
-    "macro": 13.4,
+    "macro": 13.1,
     "macro_geo": -1.5
    },
    "label": "Svag",
@@ -36348,7 +36337,7 @@
     "Låg avgift (0.17%)"
    ],
    "reasons_neg": [
-    "Kursen 2.2 % under SMA200 – långsiktig nedtrend",
+    "Kursen 2.7 % under SMA200 – långsiktig nedtrend",
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "Svag avkastning jämfört med andra fonder (plats 8 av 8 i kategorin)"
    ]
@@ -36455,7 +36444,7 @@
    "etf": true,
    "region": "Global",
    "currency": "EUR",
-   "price": 20.16,
+   "price": 20.07,
    "as_of": "2026-12-15",
    "sma50": 18.5,
    "sma200": 18.0,
@@ -36463,17 +36452,17 @@
    "above_sma200": true,
    "sma50_vs_200_pct": 2.8,
    "cross": "golden",
-   "rsi14": 66.9,
-   "sma200_dist_pct": 12.0,
+   "rsi14": 66.1,
+   "sma200_dist_pct": 11.5,
    "sma200_slope_pct": 1.09,
-   "ret_1m": 14.2,
-   "ret_3m": 9.0,
-   "ret_6m": 15.1,
-   "ret_1y": 28.5,
-   "ret_ytd": 27.2,
+   "ret_1m": 13.7,
+   "ret_3m": 8.5,
+   "ret_6m": 14.6,
+   "ret_1y": 27.9,
+   "ret_ytd": 26.7,
    "volatility_pct": 23.7,
    "max_drawdown_pct": -13.9,
-   "sharpe": 1.09,
+   "sharpe": 1.07,
    "fee_pct": 0.49,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -36729,25 +36718,25 @@
     20.17,
     20.2,
     20.05,
-    20.16
+    20.07
    ],
-   "momentum_rank": "8 av 90",
-   "score": 69,
+   "momentum_rank": "7 av 90",
+   "score": 68,
    "score_parts": {
-    "trend": 21.2,
-    "momentum": 18.4,
-    "risk": 10.9,
+    "trend": 21.0,
+    "momentum": 18.7,
+    "risk": 10.8,
     "cost": 7,
-    "macro": 11.2,
+    "macro": 11.0,
     "macro_geo": -3.8
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 12.0 % över SMA200 – långsiktig upptrend",
+    "Kursen 11.5 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+1.1 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
-    "Stark avkastning jämfört med andra fonder (plats 8 av 90)",
-    "Bra riskjusterad avkastning (Sharpe 1.09)"
+    "Stark avkastning jämfört med andra fonder (plats 7 av 90)",
+    "Bra riskjusterad avkastning (Sharpe 1.07)"
    ],
    "reasons_neg": [
     "Världsläget drar ner kategorin (-3.8 p: USA-tullar mot Sverige/EU -2.0, ECB-räntehöjning -0.6, Fed och amerikanska långräntor -1.2)"
@@ -36773,7 +36762,7 @@
      "s": "ARGX",
      "n": "argenx SE ADR",
      "p": 0.053,
-     "w": null,
+     "w": "ARGX.BR",
      "k": "argenx"
     },
     {
@@ -36855,7 +36844,7 @@
    "etf": true,
    "region": "Global",
    "currency": "EUR",
-   "price": 8.16,
+   "price": 8.12,
    "as_of": "2026-12-15",
    "sma50": 7.7,
    "sma200": 7.07,
@@ -36863,17 +36852,17 @@
    "above_sma200": true,
    "sma50_vs_200_pct": 8.9,
    "cross": "golden",
-   "rsi14": 59.4,
-   "sma200_dist_pct": 15.4,
-   "sma200_slope_pct": 2.12,
-   "ret_1m": 4.0,
-   "ret_3m": 12.4,
-   "ret_6m": 21.9,
-   "ret_1y": 19.0,
-   "ret_ytd": 19.5,
+   "rsi14": 57.6,
+   "sma200_dist_pct": 14.8,
+   "sma200_slope_pct": 2.11,
+   "ret_1m": 3.4,
+   "ret_3m": 11.9,
+   "ret_6m": 21.3,
+   "ret_1y": 18.4,
+   "ret_ytd": 18.9,
    "volatility_pct": 20.3,
    "max_drawdown_pct": -14.0,
-   "sharpe": 0.81,
+   "sharpe": 0.78,
    "fee_pct": 0.59,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -37129,25 +37118,25 @@
     8.04,
     8.11,
     8.13,
-    8.16
+    8.12
    ],
    "momentum_rank": "9 av 90",
-   "score": 74,
+   "score": 73,
    "score_parts": {
-    "trend": 23.9,
+    "trend": 23.8,
     "momentum": 18.2,
-    "risk": 9.3,
+    "risk": 9.2,
     "cost": 7,
-    "macro": 15.0,
+    "macro": 14.3,
     "macro_geo": -3.3
    },
    "label": "Neutral",
    "reasons_pos": [
-    "Kursen 15.4 % över SMA200 – långsiktig upptrend",
+    "Kursen 14.8 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+2.1 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 9 av 90)",
-    "Medvind för kategorin (Hälsovårdsaktier (XLV): 78/100)"
+    "Medvind för kategorin (Hälsovårdsaktier (XLV): 73/100)"
    ],
    "reasons_neg": [
     "Världsläget drar ner kategorin (-3.3 p: USA-tullar mot Sverige/EU -1.5, Fed och amerikanska långräntor -1.8)"
@@ -37184,25 +37173,25 @@
    "etf": true,
    "region": "USA",
    "currency": "EUR",
-   "price": 72.32,
+   "price": 71.43,
    "as_of": "2026-12-15",
-   "sma50": 68.26,
+   "sma50": 68.24,
    "sma200": 60.11,
    "above_sma50": true,
    "above_sma200": true,
    "sma50_vs_200_pct": 13.5,
    "cross": "golden",
-   "rsi14": 58.2,
-   "sma200_dist_pct": 20.3,
-   "sma200_slope_pct": 3.3,
-   "ret_1m": 6.5,
-   "ret_3m": 12.8,
-   "ret_6m": 30.3,
-   "ret_1y": 43.1,
-   "ret_ytd": 41.6,
-   "volatility_pct": 21.4,
+   "rsi14": 53.7,
+   "sma200_dist_pct": 18.8,
+   "sma200_slope_pct": 3.29,
+   "ret_1m": 5.2,
+   "ret_3m": 11.5,
+   "ret_6m": 28.7,
+   "ret_1y": 41.4,
+   "ret_ytd": 39.9,
+   "volatility_pct": 21.5,
    "max_drawdown_pct": -6.6,
-   "sharpe": 1.9,
+   "sharpe": 1.81,
    "fee_pct": 0.4,
    "fee_source": "Yahoo Finance",
    "price_history_1y": [
@@ -37458,26 +37447,26 @@
     72.43,
     72.76,
     72.2,
-    72.32
+    71.43
    ],
    "momentum_rank": "1 av 90",
    "score": 83,
    "score_parts": {
     "trend": 25,
     "momentum": 20.0,
-    "risk": 16.6,
+    "risk": 16.1,
     "cost": 7,
-    "macro": 14.8,
+    "macro": 14.6,
     "macro_geo": -2.7
    },
    "label": "Lovande",
    "reasons_pos": [
-    "Kursen 20.3 % över SMA200 – långsiktig upptrend",
+    "Kursen 18.8 % över SMA200 – långsiktig upptrend",
     "SMA200 stiger (+3.3 % senaste månaden)",
     "Kursen ligger över SMA50 – kortsiktig styrka",
     "Stark avkastning jämfört med andra fonder (plats 1 av 90)",
-    "Bra riskjusterad avkastning (Sharpe 1.90)",
-    "Medvind för kategorin (Bioteknikaktier (XBI): 74/100)"
+    "Bra riskjusterad avkastning (Sharpe 1.81)",
+    "Medvind för kategorin (Bioteknikaktier (XBI): 73/100)"
    ],
    "reasons_neg": [
     "Världsläget drar ner kategorin (-2.7 p: Fed och amerikanska långräntor -2.7)"

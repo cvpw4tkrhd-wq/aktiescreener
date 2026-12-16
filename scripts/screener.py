@@ -2343,6 +2343,72 @@ def compute_fear_greed(hy_spread=None):
     return out
 
 
+# ===== Cboe VIX (v11.22) =====
+# Visas i MAKRO-fliken VIX. Ren information – påverkar inga köp-/säljpoäng.
+def _vix_level(v):
+    if v is None:
+        return None, "neutral"
+    if v < 15:
+        return "Lugnt", "good"
+    if v < 20:
+        return "Normalt", "good"
+    if v < 30:
+        return "Förhöjd oro", "neutral"
+    if v < 40:
+        return "Hög stress", "bad"
+    return "Panik", "bad"
+
+
+def _yf_close(sym, period):
+    h = yf.Ticker(sym).history(period=period, auto_adjust=False)["Close"].dropna()
+    return [(str(i.date()), float(v)) for i, v in h.items()]
+
+
+def compute_vix():
+    """Cboe VIX (30-dagars implicit S&P 500-volatilitet) med förändring, 1-årsläge och terminskurva
+    (VIX mot VIX3M). Vid fel behålls senaste kända värde märkt som gammalt."""
+    try:
+        rows = _yf_close("^VIX", "2y")
+        if len(rows) < 30:
+            raise ValueError("för få VIX-värden")
+        vals = [v for _, v in rows]
+        last = vals[-1]
+        ago = lambda n: vals[-1 - n] if len(vals) > n else None
+        yr = vals[-252:]
+        rank = round(100 * sum(1 for v in yr if v <= last) / len(yr))
+        out = {"value": round(last, 2), "as_of": rows[-1][0],
+               "chg_1d": round(last - ago(1), 2) if ago(1) is not None else None,
+               "chg_1w": round(last - ago(5), 2) if ago(5) is not None else None,
+               "chg_1m": round(last - ago(21), 2) if ago(21) is not None else None,
+               "pct_1w": round((last / ago(5) - 1) * 100, 1) if ago(5) else None,
+               "hi_52w": round(max(yr), 2), "lo_52w": round(min(yr), 2), "avg_1y": round(sum(yr) / len(yr), 2),
+               "percentile_1y": rank, "history": [[d, round(v, 2)] for d, v in rows[-260:]]}
+        out["label"], out["status"] = _vix_level(last)
+        extra = {}
+        for key, sym in (("vix3m", "^VIX3M"), ("vix9d", "^VIX9D"), ("vvix", "^VVIX")):
+            try:
+                r = _yf_close(sym, "1mo")
+                if r:
+                    extra[key] = round(r[-1][1], 2)
+            except Exception as e:
+                print(f"{sym}-hämtning misslyckades: {type(e).__name__}: {e}", file=sys.stderr)
+        out.update(extra)
+        if extra.get("vix3m"):
+            out["term_ratio"] = round(last / extra["vix3m"], 3)
+            out["backwardation"] = out["term_ratio"] > 1.0
+        return out
+    except Exception as e:
+        print(f"VIX-hämtning misslyckades: {type(e).__name__}: {e}", file=sys.stderr)
+        try:
+            prev = (json.loads(OUTPUT_FILE.read_text(encoding="utf-8")).get("macro") or {}).get("vix")
+            if prev:
+                prev["stale"] = True
+                return prev
+        except Exception:
+            pass
+        return None
+
+
 def main():
     watchlist = load_watchlist()
     sector_weights, sector_factor_names, country_weights, country_factor_names = load_risk_factors()
@@ -2374,6 +2440,11 @@ def main():
         macro_notes.append(
             f"Kraftigt förhöjda kreditspreadar (high-yield {macro['credit_spread_hy_pct']}pp) – krisliknande nivå på obligationsmarknaden"
         )
+    try:
+        macro["vix"] = compute_vix()
+    except Exception as e:
+        print(f"VIX misslyckades: {type(e).__name__}: {e}", file=sys.stderr)
+        macro["vix"] = None
     try:
         macro["fear_greed"] = compute_fear_greed(((macro.get("bonds") or {}).get("extras") or {}).get("hy_spread"))
     except Exception as e:

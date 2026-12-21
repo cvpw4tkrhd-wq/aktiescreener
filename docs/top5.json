@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T00:57:48Z",
-  "price_date": "2026-12-14",
+  "generated_at": "2026-12-21T14:35:38Z",
+  "price_date": "2026-12-21",
   "ranking_year": 2025,
   "buy_year": 2026,
   "universe_size": 503,
@@ -12,8 +12,8 @@
       "sector": "Information Technology",
       "ret_prev_year_pct": 283.7,
       "base_price": 172.09,
-      "price": 315.35,
-      "ytd_pct": 83.2,
+      "price": 359.86,
+      "ytd_pct": 109.1,
       "rank": 1
     },
     {
@@ -22,8 +22,8 @@
       "sector": "Information Technology",
       "ret_prev_year_pct": 240.2,
       "base_price": 285.25,
-      "price": 739.65,
-      "ytd_pct": 159.3,
+      "price": 795.17,
+      "ytd_pct": 178.8,
       "rank": 2
     },
     {
@@ -32,8 +32,8 @@
       "sector": "Information Technology",
       "ret_prev_year_pct": 225.3,
       "base_price": 274.71,
-      "price": 525.71,
-      "ytd_pct": 91.4,
+      "price": 602.0,
+      "ytd_pct": 119.1,
       "rank": 3
     },
     {
@@ -42,8 +42,8 @@
       "sector": "Financials",
       "ret_prev_year_pct": 203.5,
       "base_price": 113.1,
-      "price": 66.95,
-      "ytd_pct": -40.8,
+      "price": 74.78,
+      "ytd_pct": -33.9,
       "rank": 4
     },
     {
@@ -52,8 +52,8 @@
       "sector": "Materials",
       "ret_prev_year_pct": 172.8,
       "base_price": 99.21,
-      "price": 103.45,
-      "ytd_pct": 4.3,
+      "price": 106.17,
+      "ytd_pct": 7.0,
       "rank": 5
     }
   ]

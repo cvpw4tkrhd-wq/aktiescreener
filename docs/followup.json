@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:14:22.154376+00:00",
+ "generated_at": "2026-12-22T21:40:32.249253+00:00",
  "version": "11.22",
  "stocks": 385,
  "live": {
@@ -10,22 +10,22 @@
    {
     "days": 5,
     "label": "1 vecka",
-    "dates": 23,
+    "dates": 24,
     "buckets": {
      "buy": {
-      "n": 983,
-      "avg_excess": 0.05,
-      "hit_rate": 47.7
+      "n": 1043,
+      "avg_excess": 0.06,
+      "hit_rate": 48.1
      },
      "low": {
-      "n": 1202,
-      "avg_excess": -0.48,
-      "hit_rate": 47.9
+      "n": 1297,
+      "avg_excess": -0.38,
+      "hit_rate": 47.8
      },
      "mid": {
-      "n": 1900,
-      "avg_excess": 0.28,
-      "hit_rate": 51.6
+      "n": 2130,
+      "avg_excess": 0.2,
+      "hit_rate": 51.4
      }
     }
    },
@@ -84,7 +84,7 @@
  "trend_backtest": {
   "months": 25,
   "first": "2024-10-31",
-  "last": "2026-12-21",
+  "last": "2026-12-22",
   "horizons": [
    {
     "days": 21,

@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T21:31:13.500419+00:00",
+ "generated_at": "2026-12-25T21:30:42.165516+00:00",
  "version": "11.22",
  "count": 96,
- "stability_score": 68.9,
+ "stability_score": 69.0,
  "categories": {
   "Sverige": {
    "score": 78,
@@ -280,16 +280,16 @@
     "SI=F"
    ],
    "change_1m": 0,
-   "ret_3m": -24.5,
-   "ret_1y": -29.2,
-   "sma200_dist_pct": -23.4,
-   "drawdown_pct": -47.1,
+   "ret_3m": -24.8,
+   "ret_1y": -29.4,
+   "sma200_dist_pct": -23.7,
+   "drawdown_pct": -47.3,
    "reasons_pos": [],
    "reasons_neg": [
-    "Indexet ligger 23.4 % under SMA200",
+    "Indexet ligger 23.7 % under SMA200",
     "SMA200 faller (-4.8 % senaste månaden)",
-    "-24.5 % senaste 3 månaderna",
-    "-29.2 % senaste året",
+    "-24.8 % senaste 3 månaderna",
+    "-29.4 % senaste året",
     "-47 % från årets högsta"
    ]
   },
@@ -2072,29 +2072,28 @@
    "etf": false,
    "region": null,
    "currency": "USD",
-   "price": 179.38,
-   "as_of": "2026-12-23",
-   "sma50": 187.02,
-   "sma200": 185.63,
+   "price": 179.6,
+   "as_of": "2026-12-24",
+   "sma50": 187.18,
+   "sma200": 185.68,
    "above_sma50": false,
    "above_sma200": false,
-   "sma50_vs_200_pct": 0.7,
+   "sma50_vs_200_pct": 0.8,
    "cross": "golden",
-   "rsi14": 37.9,
-   "sma200_dist_pct": -3.4,
-   "sma200_slope_pct": 1.49,
-   "ret_1m": -1.4,
-   "ret_3m": -4.4,
-   "ret_6m": -5.1,
-   "ret_1y": 6.6,
-   "ret_ytd": 8.2,
+   "rsi14": 38.2,
+   "sma200_dist_pct": -3.3,
+   "sma200_slope_pct": 1.44,
+   "ret_1m": -7.2,
+   "ret_3m": -3.7,
+   "ret_6m": -7.0,
+   "ret_1y": 7.0,
+   "ret_ytd": 8.4,
    "volatility_pct": 28.5,
    "max_drawdown_pct": -20.2,
-   "sharpe": 0.08,
+   "sharpe": 0.09,
    "fee_pct": 1.9,
    "fee_source": "Avanza (2026-09)",
    "price_history_1y": [
-    167.79,
     168.98,
     167.58,
     166.88,
@@ -2345,7 +2344,8 @@
     197.66,
     178.63,
     177.59,
-    179.38
+    179.38,
+    179.6
    ],
    "momentum_rank": "86 av 90",
    "score": 25,
@@ -2359,11 +2359,11 @@
    },
    "label": "Svag",
    "reasons_pos": [
-    "SMA200 stiger (+1.5 % senaste månaden)",
+    "SMA200 stiger (+1.4 % senaste månaden)",
     "Medvind för kategorin (Bioteknikaktier (XBI): 70/100)"
    ],
    "reasons_neg": [
-    "Kursen 3.4 % under SMA200 – långsiktig nedtrend",
+    "Kursen 3.3 % under SMA200 – långsiktig nedtrend",
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "Svag avkastning jämfört med andra fonder (plats 86 av 90)",
     "Hög avgift (1.90%)",
@@ -12183,18 +12183,18 @@
      "k": "trelleborg"
     },
     {
-     "s": "INDT.ST",
-     "n": "Indutrade AB",
-     "p": 0.0253,
-     "w": null,
-     "k": "indutrade"
-    },
-    {
      "s": "BALD-B.ST",
      "n": "Fastighets AB Balder Class B",
      "p": 0.0253,
      "w": "BALD-B.ST",
      "k": "fastighetsbalder"
+    },
+    {
+     "s": "INDT.ST",
+     "n": "Indutrade AB",
+     "p": 0.0253,
+     "w": null,
+     "k": "indutrade"
     },
     {
      "s": "SAGA B",
@@ -30098,7 +30098,7 @@
     108.23,
     108.31,
     109.61,
-    109.62,
+    109.63,
     111.61,
     112.11,
     109.49,

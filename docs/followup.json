@@ -1,77 +1,29 @@
 {
- "generated_at": "2026-12-25T21:30:51.945480+00:00",
+ "generated_at": "2026-12-29T00:49:12.367556+00:00",
  "version": "11.22",
  "stocks": 385,
  "live": {
   "first_date": "2026-09-03",
-  "last_date": "2026-12-21",
-  "observations": 4857,
+  "last_date": "2026-12-29",
+  "observations": 5242,
   "horizons": [
    {
     "days": 5,
     "label": "1 vecka",
-    "dates": 24,
-    "buckets": {
-     "buy": {
-      "n": 1043,
-      "avg_excess": 0.06,
-      "hit_rate": 48.1
-     },
-     "low": {
-      "n": 1297,
-      "avg_excess": -0.38,
-      "hit_rate": 47.8
-     },
-     "mid": {
-      "n": 2130,
-      "avg_excess": 0.2,
-      "hit_rate": 51.4
-     }
-    }
+    "dates": 0,
+    "buckets": {}
    },
    {
     "days": 21,
     "label": "1 månad",
-    "dates": 21,
-    "buckets": {
-     "buy": {
-      "n": 853,
-      "avg_excess": -0.34,
-      "hit_rate": 46.0
-     },
-     "low": {
-      "n": 996,
-      "avg_excess": -2.2,
-      "hit_rate": 44.2
-     },
-     "mid": {
-      "n": 1484,
-      "avg_excess": 1.67,
-      "hit_rate": 55.2
-     }
-    }
+    "dates": 0,
+    "buckets": {}
    },
    {
     "days": 63,
     "label": "3 månader",
-    "dates": 10,
-    "buckets": {
-     "buy": {
-      "n": 120,
-      "avg_excess": 0.56,
-      "hit_rate": 49.2
-     },
-     "low": {
-      "n": 338,
-      "avg_excess": -2.35,
-      "hit_rate": 47.6
-     },
-     "mid": {
-      "n": 318,
-      "avg_excess": 2.28,
-      "hit_rate": 50.6
-     }
-    }
+    "dates": 0,
+    "buckets": {}
    },
    {
     "days": 126,
@@ -82,121 +34,25 @@
   ]
  },
  "trend_backtest": {
-  "months": 25,
-  "first": "2024-10-31",
-  "last": "2026-12-24",
+  "months": 0,
+  "first": null,
+  "last": null,
   "horizons": [
    {
     "days": 21,
     "label": "1 månad",
-    "months": 25,
-    "buckets": {
-     "neg": {
-      "n": 2719,
-      "avg_excess": 0.16,
-      "hit_rate": 50.5
-     },
-     "neu": {
-      "n": 2838,
-      "avg_excess": -0.1,
-      "hit_rate": 49.2
-     },
-     "pos": {
-      "n": 3829,
-      "avg_excess": -0.04,
-      "hit_rate": 50.0
-     }
-    },
-    "trend_only": {
-     "neg": {
-      "n": 2701,
-      "avg_excess": -0.44,
-      "hit_rate": 48.7
-     },
-     "neu": {
-      "n": 2303,
-      "avg_excess": 0.13,
-      "hit_rate": 49.9
-     },
-     "pos": {
-      "n": 4382,
-      "avg_excess": 0.2,
-      "hit_rate": 50.7
-     }
-    },
-    "rsi_only": {
-     "neg": {
-      "n": 694,
-      "avg_excess": 1.33,
-      "hit_rate": 53.7
-     },
-     "neu": {
-      "n": 7893,
-      "avg_excess": -0.02,
-      "hit_rate": 49.9
-     },
-     "pos": {
-      "n": 799,
-      "avg_excess": -0.97,
-      "hit_rate": 46.8
-     }
-    }
+    "months": 0,
+    "buckets": {},
+    "trend_only": {},
+    "rsi_only": {}
    },
    {
     "days": 63,
     "label": "3 månader",
-    "months": 23,
-    "buckets": {
-     "neg": {
-      "n": 2506,
-      "avg_excess": -0.2,
-      "hit_rate": 50.9
-     },
-     "neu": {
-      "n": 2590,
-      "avg_excess": -0.33,
-      "hit_rate": 48.6
-     },
-     "pos": {
-      "n": 3526,
-      "avg_excess": 0.39,
-      "hit_rate": 50.1
-     }
-    },
-    "trend_only": {
-     "neg": {
-      "n": 2459,
-      "avg_excess": -0.71,
-      "hit_rate": 49.7
-     },
-     "neu": {
-      "n": 2127,
-      "avg_excess": 0.23,
-      "hit_rate": 49.5
-     },
-     "pos": {
-      "n": 4036,
-      "avg_excess": 0.31,
-      "hit_rate": 50.2
-     }
-    },
-    "rsi_only": {
-     "neg": {
-      "n": 637,
-      "avg_excess": -0.29,
-      "hit_rate": 51.8
-     },
-     "neu": {
-      "n": 7286,
-      "avg_excess": 0.22,
-      "hit_rate": 49.9
-     },
-     "pos": {
-      "n": 699,
-      "avg_excess": -1.99,
-      "hit_rate": 48.6
-     }
-    }
+    "months": 0,
+    "buckets": {},
+    "trend_only": {},
+    "rsi_only": {}
    }
   ]
  }

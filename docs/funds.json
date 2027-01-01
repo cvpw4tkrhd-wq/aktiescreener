@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T22:03:33.525972+00:00",
+ "generated_at": "2027-01-01T22:28:34.209167+00:00",
  "version": "11.22",
  "count": 96,
- "stability_score": 63.3,
+ "stability_score": 63.6,
  "categories": {
   "Sverige": {
    "score": 78,
@@ -282,27 +282,27 @@
     "SI=F"
    ],
    "change_1m": 0,
-   "ret_3m": -22.4,
-   "ret_1y": -31.7,
-   "sma200_dist_pct": -23.6,
-   "drawdown_pct": -47.8,
+   "ret_3m": -22.3,
+   "ret_1y": -31.6,
+   "sma200_dist_pct": -23.5,
+   "drawdown_pct": -47.7,
    "reasons_pos": [],
    "reasons_neg": [
-    "Indexet ligger 23.6 % under SMA200",
+    "Indexet ligger 23.5 % under SMA200",
     "SMA200 faller (-4.9 % senaste månaden)",
-    "-22.4 % senaste 3 månaderna",
-    "-31.7 % senaste året",
+    "-22.3 % senaste 3 månaderna",
+    "-31.6 % senaste året",
     "-48 % från årets högsta"
    ]
   },
   "Räntefond": {
-   "score": 63,
+   "score": 64,
    "label": "Neutralt",
    "proxy": "Stabilitetspoängen (räntor & kredit)",
    "tickers": [],
    "change_1m": -2,
    "reasons_pos": [
-    "Stabilitetspoängen för räntor och kredit är 63/100"
+    "Stabilitetspoängen för räntor och kredit är 64/100"
    ],
    "reasons_neg": []
   },
@@ -2081,29 +2081,28 @@
    "etf": false,
    "region": null,
    "currency": "USD",
-   "price": 173.98,
-   "as_of": "2026-12-30",
-   "sma50": 187.37,
-   "sma200": 185.83,
+   "price": 172.63,
+   "as_of": "2026-12-31",
+   "sma50": 187.23,
+   "sma200": 185.86,
    "above_sma50": false,
    "above_sma200": false,
-   "sma50_vs_200_pct": 0.8,
+   "sma50_vs_200_pct": 0.7,
    "cross": "golden",
-   "rsi14": 33.5,
-   "sma200_dist_pct": -6.4,
-   "sma200_slope_pct": 1.29,
-   "ret_1m": -11.8,
-   "ret_3m": -6.8,
-   "ret_6m": -11.2,
-   "ret_1y": 4.3,
-   "ret_ytd": 5.0,
+   "rsi14": 32.4,
+   "sma200_dist_pct": -7.1,
+   "sma200_slope_pct": 1.22,
+   "ret_1m": -12.4,
+   "ret_3m": -5.5,
+   "ret_6m": -14.2,
+   "ret_1y": 4.6,
+   "ret_ytd": 4.2,
    "volatility_pct": 28.5,
    "max_drawdown_pct": -20.2,
-   "sharpe": -0.01,
+   "sharpe": 0.0,
    "fee_pct": 1.9,
    "fee_source": "Avanza (2026-09)",
    "price_history_1y": [
-    165.07,
     165.74,
     164.7,
     161.34,
@@ -2354,10 +2353,11 @@
     179.6,
     177.34,
     176.53,
-    173.98
+    173.98,
+    172.63
    ],
    "momentum_rank": "89 av 90",
-   "score": 21,
+   "score": 20,
    "score_parts": {
     "trend": 5.9,
     "momentum": 0.2,
@@ -2368,13 +2368,12 @@
    },
    "label": "Svag",
    "reasons_pos": [
-    "SMA200 stiger (+1.3 % senaste månaden)"
+    "SMA200 stiger (+1.2 % senaste månaden)"
    ],
    "reasons_neg": [
-    "Kursen 6.4 % under SMA200 – långsiktig nedtrend",
+    "Kursen 7.1 % under SMA200 – långsiktig nedtrend",
     "Kursen ligger under SMA50 – kortsiktig svaghet",
     "Svag avkastning jämfört med andra fonder (plats 89 av 90)",
-    "Sämre än riskfri ränta senaste året (Sharpe -0.01)",
     "Hög avgift (1.90%)",
     "Världsläget drar ner kategorin (-2.7 p: Fed och amerikanska långräntor -2.7)"
    ]
@@ -12236,18 +12235,18 @@
      "k": "trelleborg"
     },
     {
-     "s": "BALD-B.ST",
-     "n": "Fastighets AB Balder Class B",
-     "p": 0.0253,
-     "w": "BALD-B.ST",
-     "k": "fastighetsbalder"
-    },
-    {
      "s": "INDT.ST",
      "n": "Indutrade AB",
      "p": 0.0253,
      "w": null,
      "k": "indutrade"
+    },
+    {
+     "s": "BALD-B.ST",
+     "n": "Fastighets AB Balder Class B",
+     "p": 0.0253,
+     "w": "BALD-B.ST",
+     "k": "fastighetsbalder"
     },
     {
      "s": "SAGA B",
@@ -15558,7 +15557,7 @@
     "momentum": 20.0,
     "risk": 20,
     "cost": 10,
-    "macro": 14.4,
+    "macro": 14.6,
     "macro_geo": 0.0
    },
    "label": "Lovande",
@@ -15872,7 +15871,7 @@
     "momentum": 16.0,
     "risk": 20,
     "cost": 10,
-    "macro": 14.4,
+    "macro": 14.6,
     "macro_geo": 0.0
    },
    "label": "Neutral",
@@ -16187,7 +16186,7 @@
     "momentum": 8.0,
     "risk": 14.1,
     "cost": 10,
-    "macro": 14.4,
+    "macro": 14.6,
     "macro_geo": 0.0
    },
    "label": "Neutral",
@@ -16537,7 +16536,7 @@
     "momentum": 12.0,
     "risk": 6.8,
     "cost": 10,
-    "macro": 14.4,
+    "macro": 14.6,
     "macro_geo": 0.0
    },
    "label": "Neutral",
@@ -16859,7 +16858,7 @@
     "momentum": 4.0,
     "risk": 8.2,
     "cost": 4,
-    "macro": 14.4,
+    "macro": 14.6,
     "macro_geo": 0.0
    },
    "label": "Svag",
@@ -17205,7 +17204,7 @@
     "momentum": 0.0,
     "risk": 5.6,
     "cost": 5,
-    "macro": 14.4,
+    "macro": 14.6,
     "macro_geo": 0.0
    },
    "label": "Svag",
@@ -30238,7 +30237,7 @@
     108.23,
     108.31,
     109.61,
-    109.62,
+    109.63,
     111.61,
     112.11,
     109.49,
